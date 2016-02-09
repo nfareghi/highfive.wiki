@@ -1,1 +1,0 @@
-Wij weten vaak niet welke film we willen kijken. We besteden veel tijd aan het zoeken naar de juiste film door een beetje door netflix te scrollen. Dit is voor ons een probleem omdat we deze tijd beter kunnen spenderen aan het kijken van de film. Hoe kunnen wij dit makkelijker maken? Hoe kiezen mensen een film uit en waarom?
