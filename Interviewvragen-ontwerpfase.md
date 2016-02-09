@@ -48,15 +48,15 @@
 46: Wanneer kijk je liever een serie dan film?
 47: Wat vind je lastig bij het kiezen van een serie?
 48: Wat valt je op tijdens het kiezen van een serie?
-49:
-50:
-51:
-52:
-53:
-54:
-55:
-56:
-57:
-58:
-59:
-60:
+49: Wat zou je willen veranderen aan Popcorntime en Netflix?
+50: Wat zou je willen behouden aan Popcorntime en Netflix?
+51: Hoe ziet je ideale filmplatform eruit?
+52: Welke kleuren associeer je met je moods?
+53: Waarom kijk je films? 
+54: Hoelang kun je zonder een film?
+55: Wat maakt een film een goede film?
+56: In hoeverre wil je betalen om online films te kijken?
+57: Waar associeer je 'film kijken' mee?
+58: Waar associeer je 'serie kijken' mee?
+59: Wat helpt jou over het algemeen om keuzes te maken?
+60: Heb je voorkeur voor Netflix of Popcorntime? Waarom?
