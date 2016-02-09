@@ -14,3 +14,6 @@
 14.mensen ontwijken > mensen aanspreken  
 15.niet optijd naar bed gaan > op tijd naar bed gaan  
 16 van man naar vrouw (en andersom)  
+
+
+hieruit hebben we film kiezen > kijken en van man > vrouw gepakt en uit deze twee hebben we ervoor gekozen om verder te gaan met het film kiezen > film kijken omdat we allen dit probleem herkenden.
