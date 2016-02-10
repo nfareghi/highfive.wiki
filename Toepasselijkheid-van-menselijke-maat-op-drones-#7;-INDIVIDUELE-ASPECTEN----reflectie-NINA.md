@@ -11,3 +11,7 @@ objecten detecteren
 ruimtelijkheid  
 licht registreren  
 geluid registreren  
+
+Reflectie:
+Het verschil tussen perceptie en gewaarwording....
+
