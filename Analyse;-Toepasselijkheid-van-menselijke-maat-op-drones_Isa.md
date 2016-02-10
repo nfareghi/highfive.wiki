@@ -20,5 +20,5 @@ Patronen herkennen/onthouden
 Autonoom  
 Reageren op aangeleerde acties  
 
-Perceptie iets waarnemen en er een oordeel over vellen. Dit is per persoon anders. Gewaarwoording is voor iedereen hetzelfde, men wordt zich bewust van een gevoel, geluid, geur, beeld of smaak door sensoren die iets waarnemen. 
+Perceptie iets waarnemen en er een oordeel over vellen. Dit is per persoon anders. Over een perceptie kan je een beslissing nemen. Gewaarwoording is voor iedereen hetzelfde, men wordt zich bewust van een gevoel, geluid, geur, beeld of smaak door sensoren die iets waarnemen. Hier gaat het om meten en registreren. 
 
