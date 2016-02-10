@@ -1,6 +1,6 @@
 # ### The Scientific Method:
 
-1. Observatie bestaat uit twee onderdelen:
+1. Observatie:
 - meten 
 - notuleren
 
