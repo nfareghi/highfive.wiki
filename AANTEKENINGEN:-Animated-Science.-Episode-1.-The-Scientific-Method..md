@@ -4,7 +4,8 @@
 
 2. Hypothesis
 
-3. Experiment: testen en analyseren
+3. Experiment: testen en analyseren.
+
 _Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat je ze kunt vergelijken._ 
 
 4. Resultaten: analyseer de resultaten en trek conclusies
