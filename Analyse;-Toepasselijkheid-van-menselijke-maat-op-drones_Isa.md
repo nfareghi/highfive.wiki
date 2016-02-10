@@ -1,24 +1,24 @@
 beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
-Ruiken
-Balans
-Positie
-Motoriek
-Denken
+Ruiken  
+Balans  
+Positie  
+Motoriek  
+Denken  
 
 beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
-rekenen
-meten
-patronen herkennen
-bewegen
-gesplitste sensoren
+rekenen  
+meten  
+patronen herkennen  
+bewegen  
+gesplitste sensoren  
 
 welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
-Emoties
-Zien
-Perceptie
-Patronen herkennen/onthouden
-Autonoom
-Reageren op aangeleerde acties
+Emoties  
+Zien  
+Perceptie  
+Patronen herkennen/onthouden  
+Autonoom  
+Reageren op aangeleerde acties  
 
 Perceptie iets waarnemen en er een oordeel over vellen. Dit is per persoon anders. Gewaarwoording is voor iedereen hetzelfde, men wordt zich bewust van een gevoel, geluid, geur, beeld of smaak door sensoren die iets waarnemen. 
 
