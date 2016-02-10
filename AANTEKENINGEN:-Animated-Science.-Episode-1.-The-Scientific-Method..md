@@ -1,18 +1,13 @@
 # ### The Scientific Method:
 
-1. Observatie:
-- meten 
-- notuleren
+1. Observatie: meten en notuleren
 
 2. Hypothesis
 
-3. Experiment
-- testen
-- analyseren
-Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat je ze kunt vergelijken. 
+3. Experiment: testen en analyseren
+_Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat je ze kunt vergelijken._ 
 
-4. Resultaten
-Analyseer de resultaten en trek conclusies
+4. Resultaten: analyseer de resultaten en trek conclusies
 
 
 # ### Onderzoekfases (Katerina Schreben):
