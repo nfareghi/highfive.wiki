@@ -25,6 +25,6 @@ De condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander m
 
   _Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt._
 
-- Standaard
-- Opzettelijk veranderen
-- effect
+### Standaard
+### Opzettelijk veranderen
+### effect
