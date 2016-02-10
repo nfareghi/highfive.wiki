@@ -1,4 +1,21 @@
-### Onderzoekfases:
+# ### The Scientific Method:
+
+1. Observatie bestaat uit twee onderdelen:
+- meten 
+- notuleren
+
+2. Hypothesis
+
+3. Experiment
+- testen
+- analyseren
+Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat je ze kunt vergelijken. 
+
+4. Resultaten
+Analyseer de resultaten en trek conclusies
+
+
+# ### Onderzoekfases (Katerina Schreben):
 1. Stel een vraag
 2. Onderzoek
 3. Hypothesis
