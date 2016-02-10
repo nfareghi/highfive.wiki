@@ -1,4 +1,5 @@
 # ### The Scientific Method:
+https://www.youtube.com/watch?v=tUP8rFWzVt4 
 
 1. Observatie: meten en notuleren
 
@@ -12,6 +13,8 @@ _Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat
 
 
 # ### Onderzoekfases (Katerina Schreben):
+https://www.youtube.com/watch?v=46R7Tnz0Fno
+
 1. Stel een vraag
 2. Onderzoek
 3. Hypothesis
