@@ -12,7 +12,7 @@ Alles is constant, behalve 1 variabelen. Ook wel genoemd: fair test.
 Waarom het experiment een "Fair test" moet zijn
 De condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander moment zouden beginnen, zou de uitkomst ervan niet eerlijk zijn. Daarom beginnen ze allemaal op hetzelfde punt. De koploper is de variabelen.
 
-# Variabelen (zijn veranderbaar)
+### # Variabelen (zijn veranderbaar)
 - IV: onafhankelijke variabelen **(aanleiding)**
   _Wat ga ik opzettelijk veranderen?_
 - DV: afhankelijke variabelen **(gevolg)**
