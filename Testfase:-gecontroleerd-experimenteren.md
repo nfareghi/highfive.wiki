@@ -1,5 +1,5 @@
 ### Kijk deze twee filmpjes;
-We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken (zie vorig verslag voor aantekeningen)
+We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken (zie verhaal issue #9)
 
 ### Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment
 > Hypothese: "Is menselijke besturing beter dan zelfsturing van de Q Edison?
