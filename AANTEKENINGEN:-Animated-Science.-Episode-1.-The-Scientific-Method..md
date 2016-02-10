@@ -14,8 +14,13 @@ De condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander m
 
 ### # Variabelen (zijn veranderbaar)
 - IV: onafhankelijke variabelen **(aanleiding)**
-  _Wat ga ik opzettelijk veranderen?_
+
+  _Wat ga ik opzettelijk veranderen? _
+
 - DV: afhankelijke variabelen **(gevolg)**
+
   _Wat gaat er reageren op die verandering?_
+
 - CV: gecontroleerde variabelen **(contant)**
+
   _Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt._
