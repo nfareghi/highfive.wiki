@@ -24,3 +24,7 @@ De condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander m
 - CV: gecontroleerde variabelen **(contant)**
 
   _Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt._
+
+- Standaard
+- Opzettelijk veranderen
+- effect
