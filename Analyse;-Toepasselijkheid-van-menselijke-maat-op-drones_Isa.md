@@ -1,16 +1,16 @@
-beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf  
 Ruiken  
 Balans  
 Positie  
 Motoriek  
 Denken  
 
-beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
-rekenen  
-meten  
-patronen herkennen  
-bewegen  
-gesplitste sensoren  
+beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.  
+Rekenen  
+Meten  
+Patronen herkennen  
+Bewegen  
+Gesplitste sensoren  
 
 welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 Emoties  
