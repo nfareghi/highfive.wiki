@@ -1,5 +1,5 @@
-Week 1:  
-Ontwerp fase; brainstorm probleemovergangen:  
+# Week 1:  
+### Ontwerp fase; brainstorm probleemovergangen:  
 1.Van niet weten wat je wil eten > uitgebreide maaltijd  
 2.Van sleutels zoeken > de deur kunnen openen  
 3.Geen kleren om aan te trekken > een kast vol nieuwe kleren  
@@ -22,33 +22,33 @@ Ontwerp fase; brainstorm probleemovergangen:
 20.Café's die leeg zijn > volle gezellige café's  
 21.Je willen afzonderen in de trein > mensen die tegen je praten in de trein  
 
-interviewvragen
+### interviewvragen
 41: Maak je in gezelschap specifiek keuze voor een film/serie? 42: Wat beïnvloed je keuze voor een serie? 43: Kijk je meerdere afleveringen achter elkaar, waarom wel/niet? 44: Beïnvloed je gemoedstoestand je seriekeuze? 45: Wanneer kijk je liever een film dan serie? 46: Wanneer kijk je liever een serie dan film? 47: Wat vind je lastig bij het kiezen van een serie? 48: Wat valt je op tijdens het kiezen van een serie? 49: Wat zou je willen veranderen aan Popcorntime en Netflix? 50: Wat zou je willen behouden aan Popcorntime en Netflix? 51: Hoe ziet je ideale filmplatform eruit? 52: Welke kleuren associeer je met je moods? 53: Waarom kijk je films? 54: Hoelang kun je zonder een film? 55: Wat maakt een film een goede film? 56: In hoeverre wil je betalen om online films te kijken? 57: Waar associeer je 'film kijken' mee? 58: Waar associeer je 'serie kijken' mee? 59: Wat helpt jou over het algemeen om keuzes te maken? 60: Heb je voorkeur voor Netflix of Popcorntime? Waarom?  
 
-Prototypen  
-Testen   
+### Prototypen  
+### Testen   
 
-Analyseren Toepasselijkheid van menselijke maat op drones #7;  
-NIET:  
+### Analyseren Toepasselijkheid van menselijke maat op drones #7;  
+**NIET:**  
 Geweten  
 Perceptie  
 Geen mentale ruimte  
 besluit nemen  
 proeven  
 
-WEL:  
+**WEL: ** 
 geluid produceren  
 objecten detecteren  
 ruimtelijkheid  
 licht registreren  
 geluid registreren  
 
-Reflectie:
+### Reflectie:
 Het verschil tussen perceptie en gewaarwording....
 
-Week 2:  
-Ontwerpen  
-diagram huidige situatie: 
+# Week 2:  
+### Ontwerpen  
+### diagram huidige situatie: 
 diagram getekend is hier te zien zodat de volgorde wat duidelijker is;
 [https://www.dropbox.com/s/mgpzwnrfp9z4xsu/DSC_0807.JPG?dl=0](https://www.dropbox.com/s/mgpzwnrfp9z4xsu/DSC_0807.JPG?dl=0)
 
@@ -60,15 +60,15 @@ kan geen film kiezen > filtert opties > geen keuze > verder zoeken
                      > scrollt verder > geen keuze > stopt met zoeken    
                      > scrollt verder > wel keuze > kijkt film   
 
-Diagram toekomst situatie:    
+### Diagram toekomst situatie:    
 wilt film kijken > start netflix op > kijkt naar beschikbare opties >    
                                     > weet niet wat ze moet kijken > kiest op basis van suggestie > kijkt film  
 
 
-een omschrijving van een test die bewijst dat je het fout hebt:  
+### een omschrijving van een test die bewijst dat je het fout hebt:  
 Mijn aanname is dat mensen geen film kunnen kiezen door de hoeveelheid films die er in hun suggestielijst op netflix staat.(hoeveelheid films in het algemeen). 
 Dit wil testen door een klein aantal films te laten zien en dit te vergelijken met groot aantal films. Misschien staan er bij het kleine aantal films geen enkele film die de persoon leuk vindt en is de persoon nog langer bezig met zoeken.
  
-Prototypen  
-Testen  
-Analyseren  
+### Prototypen  
+### Testen  
+### Analyseren  
