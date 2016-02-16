@@ -24,7 +24,29 @@ Direct zijn -> afwachtend
 Geen geld -> veel geld hebben  
 Baby -> tiener   
 
-## ONDERZOEKSFASE
+## PROTOTYPE
+1: In welke situatie zoek je op regisseur?   
+2: Is je keuze afhankelijk van de ondertiteling?   
+3: Hoe beïnvloed het design van de filmcover jouw?   
+4: Hoe zou je je films het liefst gesorteerd willen zien? (bijv. populariteit, speelduur)   
+5: Kijk je van tevoren wat de speelduur is?   
+6: Let je op hoe recent de film is? Waarom?   
+7: Aan wie vraag je het liefst advies voor films? Waarom? 
+8: Wanneer kun je geen keuze maken? wanneer wel?    
+9: Hoe zou je het vinden als iemand anders een keuze voor je maakt? 
+10: Hoe uit je emotie zich wanneer er bepaalde gebeurtenissen voordoen in een film?   
+11: Welke criteria ontbreekt er nog om op te filteren? 
+12: Waar let je bij het kiezen van een film in een bioscoop?   
+13: Bekijk je een trailer voordat je een film kijkt? Waarom? 
+14: Wat bepaald of een film interessant is voor jou?    
+15: Op welke manier is het kiezen van een serie anders dan een film?    
+16: Wat triggert jou om door te kijken?   
+17: Op basis waarvan kies je een serie uit?    
+18: Heeft het aantal seizoenen invloed op je keuzes? 
+19: Wat biedt een serie meer dan een film?     
+20: Kijk je meerdere series tegelijk, waarom wel/niet?
+
+## ANALYSEFASE
 ## Toepasselijkheid van menselijke maat op drones #7
 
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**   
