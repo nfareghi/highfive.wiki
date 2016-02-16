@@ -50,7 +50,7 @@ Perceptie is het interpreteren van geregistreerde prikkels Gewaarwording is sens
 
 **Beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.**   
 Het doel is: de perfecte film vinden.   
-[https://www.dropbox.com/home/School/Arduino%20vak?preview=Snapchat-6423191465091848720.jpg](Activity diagram)  
+[https://www.dropbox.com/s/p2jfxjt2a21hnva/Snapchat-6423191465091848720.jpg?dl=0](Activity diagram) 
 
 **Aanname**   
 Op basis van mijn activity diagram stel ik de aanname dat hoe verder de gebruiker door de lijst scrolt, hoe meer onderzoek er gedaan wordt. De gebruiker gaat zich steeds meer verdiepen, omdat hij/zij steeds kritischer wordt. De verdieping uit zich door specifieker te zoeken middels recensies te lezen, te filteren op genre, details te lezen en de trailer te bekijken.
