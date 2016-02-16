@@ -54,7 +54,7 @@ Perceptie iets waarnemen en er een oordeel over vellen. Dit is per persoon ander
 
 # Ontwerpfase week 2
 
-![Transition diagram](https://www.dropbox.com/home?preview=IMG_3960.JPG)
+[https://www.dropbox.com/s/qy9o9bqdg3qh8r0/IMG_3960.JPG?dl=0](transition diagram)
 
 Ik ga ervan uit dat de gebruiker net zo lang scrolt tot hij/zij een geschikte film gevonden heeft.
 Het kiezen van de film kan op basis van een doorklik of het direct starten van een film. 
