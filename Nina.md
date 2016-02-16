@@ -24,7 +24,8 @@ wilt film kijken > start netflix op > kijkt naar beschikbare opties >
 
 
 een omschrijving van een test die bewijst dat je het fout hebt:  
- 
+Mijn aanname is dat mensen geen film kunnen kiezen door de hoeveelheid films die er in hun suggestielijst op netflix staat.(hoeveelheid films in het algemeen). 
+Dit wil testen door een klein aantal films te laten zien en dit te vergelijken met groot aantal films. Misschien staan er bij het kleine aantal films geen enkele film die de persoon leuk vindt en is de persoon nog langer bezig met zoeken.
  
 Prototypen  
 Testen  
