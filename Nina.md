@@ -24,7 +24,24 @@ Ontwerp fase; brainstorm probleemovergangen:
  
 Prototypen  
 Testen   
-Analyseren  
+
+Analyseren Toepasselijkheid van menselijke maat op drones #7;  
+NIET:  
+Geweten  
+Perceptie  
+Geen mentale ruimte  
+besluit nemen  
+proeven  
+
+WEL:  
+geluid produceren  
+objecten detecteren  
+ruimtelijkheid  
+licht registreren  
+geluid registreren  
+
+Reflectie:
+Het verschil tussen perceptie en gewaarwording....
 
 Week 2:  
 Ontwerpen  
