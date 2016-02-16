@@ -50,3 +50,23 @@ Autonoom
 Reageren op aangeleerde acties  
 
 Perceptie iets waarnemen en er een oordeel over vellen. Dit is per persoon anders. Over een perceptie kan je een beslissing nemen. Gewaarwoording is voor iedereen hetzelfde, men wordt zich bewust van een gevoel, geluid, geur, beeld of smaak door sensoren die iets waarnemen. Hier gaat het om meten en registreren.
+
+
+# Ontwerpfase week 2
+
+![Transition diagram](https://www.dropbox.com/home?preview=IMG_3960.JPG)
+
+Ik ga ervan uit dat de gebruiker net zo lang scrolt tot hij/zij een geschikte film gevonden heeft.
+Het kiezen van de film kan op basis van een doorklik of het direct starten van een film. 
+
+Bij een doorklik ziet de gebruiker meer details, aan de hand van deze details kan er gekozen worden om de film te starten of terug te gaan naar de lijst. Wanneer de gebruiker eerst de details bekijkt, duidt dit op een heel selectief proces. De gebruiker weet nog niets over de film en wil geen verkeerde beslissingen nemen. 
+
+Wanneer de film direct gestart worden er geen details getoond was naar mijn mening dus een bewuste keus is voor een titel/genre of cover. Deze aanname baseer ik op het feit dat de gebruiker in dit geval geen behoefte heeft/noodzaak ziet zich eerst verder te verdiepen in de film want de betreffende film wordt direct gestart. 
+
+
+Testopstelling:
+
+In eerste instantie kiest iemand een film uit een selectie van 5 films op basis van titel en cover. Verdere details worden  niet gegeven. De gebruiker kiest 1 film. 
+Vervolgens worden dezelfde 5 films getoond inclusief details. De gebruiker kiest aan de hand van deze details opnieuw. 
+
+Indien de keuze veranderd is worden beide trailers getoond. De trailer die de meest positieve reactie oproept, moet aantonen welke keus de beste was. Wanneer de respondent tweemaal dezelfde keuze maakt betekend dit dat de eerste ingeving een goede was, de reactie op de trailer toont aan of de eerste ingeving de juiste is. 
