@@ -75,7 +75,11 @@ Het doel is: de perfecte film vinden.
 [Activity diagram](https://www.dropbox.com/s/p2jfxjt2a21hnva/Snapchat-6423191465091848720.jpg?dl=0)
 
 **Aanname**   
-Op basis van mijn activity diagram stel ik de aanname dat hoe verder de gebruiker door de lijst scrolt, hoe meer onderzoek er gedaan wordt. De gebruiker gaat zich steeds meer verdiepen, omdat hij/zij steeds kritischer wordt. De verdieping uit zich door specifieker te zoeken middels recensies te lezen, te filteren op genre, details te lezen en de trailer te bekijken.
+Op basis van mijn activity diagram stel ik een aantal aannames.   
+1. De eerste aanname die ik stel is dat hoe verder de gebruiker door de lijst scrolt, hoe meer onderzoek er gedaan wordt. De gebruiker gaat zich steeds meer verdiepen, omdat hij/zij steeds kritischer wordt. De verdieping uit zich door specifieker te zoeken middels recensies te lezen, te filteren op genre, details te lezen en de trailer te bekijken.  
+
+2. De tweede aanname is dat filteren op genre niet specifiek genoeg is om een goede keuze te kunnen maken.
+3. 
 
 **Testopstelling**    
 Om mijn aanname te testen, ga ik een Paper prototype maken en een interview afnemen. Ik ga de test uitvoeren bij 2 testpersonen, zodat ik kan vergelijken en kan bewijzen dat ik het fout heb.
