@@ -20,4 +20,4 @@ Test 3 & 4: Q Edison
 Hindernisbaan is ontworpen. Test is uitgevoerd.
 
 ### Leg dit op video vast
-Zie filmpje.
+[Zie filmpje](https://www.youtube.com/watch?v=fYz4d1Y5H3A)
