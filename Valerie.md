@@ -98,14 +98,23 @@ De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat 
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-- Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?   
+**- Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?   **
+Zodat je gedragingen kunt verklaren, onderzoeken en cognitieve functies kunt aanspreken.
 
-- Is er een analogie met User Interface Design?   
+**- Is er een analogie met User Interface Design?   **
+Je kunt verklaren en voorspellen hoe een gebruiker met een interface omgaat.
 
 - Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
-belangrijkheid m.b.t. CMD? B.v.
+belangrijkheid m.b.t. CMD? B.v.    
+1. Waarnemen    
+2. Denken    
+3. Stemming    
+4. Beweging    
+5. Spraak   
+6. Proeven   
 
-- Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+**- Hoe verhoudt cognitie zicht tot zoiets als Product Design.**     
+Fysiek    
 
 - Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
 
