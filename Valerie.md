@@ -93,6 +93,27 @@ Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en g
 
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
 
+## ANALYSE
+**PERCEPTIE versus COGNITIE #14**
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
+- Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?   
+
+- Is er een analogie met User Interface Design?   
+
+- Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+
+- Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+
+- Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+
+- Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+
+- Geldt een dergelijk probleem ook voor onze cognitieve functies?
+
+- Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 
 # Week 3
 ## ONTWERPFASE
