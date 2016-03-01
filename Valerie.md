@@ -98,13 +98,13 @@ De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat 
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-**Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
+**Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**    
 Zodat je gedragingen kunt verklaren, onderzoeken en cognitieve functies kunt aanspreken.
 
-**Is er een analogie met User Interface Design?**
+**Is er een analogie met User Interface Design?**   
 Je kunt verklaren en voorspellen hoe een gebruiker met een interface omgaat.
 
-**Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?**
+**Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?**     
 1. Waarnemen    
 2. Denken    
 3. Stemming    
@@ -112,21 +112,22 @@ Je kunt verklaren en voorspellen hoe een gebruiker met een interface omgaat.
 5. Spraak   
 6. Proeven   
 
-**Hoe verhoudt cognitie zicht tot zoiets als Product Design?**
+**Hoe verhoudt cognitie zicht tot zoiets als Product Design?**  
 Fysiek    
 
-- Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+**Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**
+Het verschil is.
 
-- Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
 
-- Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Geldt een dergelijk probleem ook voor onze cognitieve functies?
 
-- Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 
 # Week 3
 ## ONTWERPFASE
 **Vul het vacuum #25**
 
-Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Je kunt zelf een comfortabele sfeer creëren met warm zonlicht of koel daglicht. Voor extra effecten kun je de app synchroniseren met jouw muziek, televisieprogramma's of games. Zo kun je elke beat van uw favoriete liedje laten oplichten. Door te synchroniseren met je televisieprogramma kun je de hele ruimte betrekken bij uw kijkervaring. 
+Ik koos IoT producht Philips Hue. Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Je kunt zelf een comfortabele sfeer creëren met warm zonlicht of koel daglicht. Voor extra effecten kun je de app synchroniseren met jouw muziek, televisieprogramma's of games. Zo kun je elke beat van uw favoriete liedje laten oplichten. Door te synchroniseren met je televisieprogramma kun je de hele ruimte betrekken bij uw kijkervaring. 
 
 Deze lichtbeleving verhoudt zich tot ons concept, omdat je keuze van een film grotendeels afhangt van sfeer en kleur van de omgeving. Deze bepalen namelijk je gevoel en stemming. Binnen ons concept hangt het genre en filmkeuze af van je stemming. De sferen en kleuren zouden we kunnen koppelen aan filmgenres, zodat je zelf kunt aangeven welke sfeer je wilt en dat je op basis daarvan gerelateerde films krijgt. De Philips Hue lampen zouden we kunnen koppelen aan laatst geluisterde muziek en een hartslag- en temperatuurmeter, zodat het licht/sfeer je stemming kan weergeven. Vervolgens zou je zelf je tussen sferen kunnen switchen en er eentje kunt kiezen waar je zin in hebt (stemming beïnvloeden). 
