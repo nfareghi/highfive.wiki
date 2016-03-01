@@ -115,4 +115,25 @@ Muziek kan iemand in een stemming brengen. Zo heb je spannende, rustige of juist
 
 De Apple Watch kan een tikje geven bij elke melding, hierdoor krijgt de gebruiker een seintje. Nu wordt dit seintje alleen nog gegeven voor wanneer de gebruiker een notificatie heeft. In de toekomst zou dit seintje ingezet kunnen worden voor ons concept, bijvoorbeeld om de gebruiker alert te maken en te stimuleren. 
 
+## PROTOTYPEN week 3    
+**Sensor, open u! #27**
+
+De _**Piezo speaker**_ heb ik werkend gemaakt. Door de code te laden, gaat de speaker aan.
+
+FILMPJE
+
+**Wat heb je nodig om de sensor te laten werken?**     
+- een speaker, om de actie uit te voeren
+- code, om in te stellen welk geluid je wilt.
+- GND (ground), om ervoor te zorgen dat het licht wordt afgevoerd
+- VOLT, elektriciteit
+
+**Hoe weet je dat je sensor werkt?**     
+Als je geluid hoort, door de code te laden. 
+
+**Beschrijf de technische eigenschappen van deze sensor**      
+Het mechanisme in de speaker (twee plaatjes) klappen tegen elkaar, waardoor er geluid ontstaan. 
+
+**Wat is een alternatief, als je het niet aan de praat krijgt?**     
+Goed controleren of je in de code wel de juiste variabelen hebt aangeroepen uit de Arduino. Of een andere technische opstellen toepassen of meer weerstand ertussen zetten. 
 
