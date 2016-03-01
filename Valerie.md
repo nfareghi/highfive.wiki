@@ -151,7 +151,7 @@ De _**LDR sensor**_ heb ik werkend gemaakt. De LDR sensor kan het licht meten. A
 
 FILMPJE
 
-**Wat heb je nodig om de sensor te laten werken?   **
+**Wat heb je nodig om de sensor te laten werken?**     
 - een lampje, het licht 
 - code om de actie te regelen   
 - weerstand, om erover te zorgen dat er niet te veel stroom naar het lampje gaat.
