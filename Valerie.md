@@ -93,6 +93,13 @@ Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en g
 
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
 
+## PROTOTYPEN
+**Arduino vs. Q Edison #12**  
+
+Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.
+
+Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
 
@@ -133,3 +140,15 @@ Ja, op het gebied van waarnemen kun je een FILTER hebben op je cognitieve functi
 Ik koos IoT producht Philips Hue. Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Je kunt zelf een comfortabele sfeer creëren met warm zonlicht of koel daglicht. Voor extra effecten kun je de app synchroniseren met jouw muziek, televisieprogramma's of games. Zo kun je elke beat van uw favoriete liedje laten oplichten. Door te synchroniseren met je televisieprogramma kun je de hele ruimte betrekken bij uw kijkervaring. 
 
 Deze lichtbeleving verhoudt zich tot ons concept, omdat je keuze van een film grotendeels afhangt van sfeer en kleur van de omgeving. Deze bepalen namelijk je gevoel en stemming. Binnen ons concept hangt het genre en filmkeuze af van je stemming. De sferen en kleuren zouden we kunnen koppelen aan filmgenres, zodat je zelf kunt aangeven welke sfeer je wilt en dat je op basis daarvan gerelateerde films krijgt. De Philips Hue lampen zouden we kunnen koppelen aan laatst geluisterde muziek en een hartslag- en temperatuurmeter, zodat het licht/sfeer je stemming kan weergeven. Vervolgens zou je zelf je tussen sferen kunnen switchen en er eentje kunt kiezen waar je zin in hebt (stemming beïnvloeden). 
+
+## PROTOTYPEN
+**Sensor, open u! #27**
+
+Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
+
+In je verslag zet je:
+
+wat heb je nodig om de sensor te laten werken?
+hoe weet je dat je sensor werkt?
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?
