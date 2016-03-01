@@ -115,14 +115,16 @@ Je kunt verklaren en voorspellen hoe een gebruiker met een interface omgaat.
 **Hoe verhoudt cognitie zicht tot zoiets als Product Design?**  
 Fysiek    
 
-**Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**
-Het verschil is.
+**Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**    
+* Cognitief-model gaat over cognitieve functies: spraakvermogen, spraakvermogen, lerend vermogen. Functionele beschrijving.    
+* Mentaal model is het beeld dat iemand heeft van zijn wereld aan de hand van psychologisch vlak. Hoe iemand de wereld ziet in sociale context.
 
-Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+**Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?**    
+Ja, op het gebied van waarnemen kun je een FILTER hebben op je cognitieve functies. Het kan namelijk zijn dat je iets wel waarneemt, maar niet begrijpt. 
 
-Geldt een dergelijk probleem ook voor onze cognitieve functies?
-
-Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+**Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**    
+- De muis fungeert als hand om een actie te voeren.
+- 
 
 # Week 3
 ## ONTWERPFASE
