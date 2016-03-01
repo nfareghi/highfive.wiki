@@ -72,7 +72,7 @@ Vervolgens worden dezelfde 5 films getoond inclusief details. De gebruiker kiest
 Indien de keuze veranderd is worden beide trailers getoond. De trailer die de meest positieve reactie oproept, moet aantonen welke keus de beste was. Wanneer de respondent tweemaal dezelfde keuze maakt betekend dit dat de eerste ingeving een goede was, de reactie op de trailer toont aan of de eerste ingeving de juiste is. 
 
 
-Analyseren week 2
+# Analyseren week 2
 
 1.	Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
 
