@@ -100,7 +100,7 @@ Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten 
 - 
 
 Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.   
-- 
+- Met de Arduino zijn meer mogelijkheden dan met Q Edison.
 
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
