@@ -77,3 +77,5 @@ Week 3:
 Ontwerpen:
 gebruik van geluid in het concept (beter film kiezen).
 Sifteo cubes - De sifteo cubes worden voornamelijk gebruikt voor spelletjes. Door dit toe te passen op het proces waarbij je films kiest. Door dit spelenderwijs te doen, maakt het het kiesproces leuker en het dwingt je om een film te kiezen. Daarbij is het draadloos en kun je het overal mee naar toe nemen, dus ook als je met mensen film wilt gaan kijken en niet kunt kiezen.
+
+Later zou men dit kunnen toepassen door een enkel kleur of geluidsboxje te gebruiken die je helpt met het kiezen door bijvoorbeeld geluid te maken als men op een film terecht te maken. De keuzes worden gemaakt op basis van verzamelde data. Ook zou het kunnen dienen als een soort timer, die je tijd geeft om iets uit te kiezen binnen een bepaalde selectie die al is gefilterd door de timer. Als de box (timer) stopt met knipperen en er geluid uit komt is je tijd om en speelt het de film waar je op staat af.
