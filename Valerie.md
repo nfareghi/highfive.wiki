@@ -96,9 +96,11 @@ De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat 
 ## PROTOTYPEN
 **Arduino vs. Q Edison #12**  
 
-Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.
+Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.    
+- 
 
-Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.   
+- 
 
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
@@ -145,11 +147,23 @@ Deze lichtbeleving verhoudt zich tot ons concept, omdat je keuze van een film gr
 ## PROTOTYPEN
 **Sensor, open u! #27**
 
-Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
+De _**LDR sensor**_ heb ik werkend gemaakt. De LDR sensor kan het licht meten. Als het licht boven een bepaalde waarde komt, zal het lampje uitgaan. 
 
-In je verslag zet je:
+FILMPJE
 
-wat heb je nodig om de sensor te laten werken?
-hoe weet je dat je sensor werkt?
-beschrijf de technische eigenschappen van deze sensor
-wat is een alternatief, als je het niet aan de praat krijgt?
+**Wat heb je nodig om de sensor te laten werken?   **
+- een lampje, het licht 
+- code om de actie te regelen   
+- weerstand, om erover te zorgen dat er niet te veel stroom naar het lampje gaat.
+- LDR, om het licht te meten
+- GND (ground), om ervoor te zorgen dat het licht wordt afgevoerd
+- VOLT, elektriciteit
+
+**Hoe weet je dat je sensor werkt?**     
+Door het lampje dat brand en de lichtwaarde geregistreerd wordt.
+
+**Beschrijf de technische eigenschappen van deze sensor**      
+De LDR (Light Dependent Resistor) is een variabele weerstand die wordt beïnvloed door licht. Met deze LDR kun je de lichtweerstand meten.
+
+**Wat is een alternatief, als je het niet aan de praat krijgt?**     
+Een andere sensor gebruiken of een andere technische opstellen toepassen
