@@ -96,7 +96,7 @@ De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat 
 
 # Week 3
 ## ONTWERPFASE
-Vul het vacuum #25
+**Vul het vacuum #25**
 
 Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Je kunt zelf een comfortabele sfeer creëren met warm zonlicht of koel daglicht. Voor extra effecten kun je de app synchroniseren met jouw muziek, televisieprogramma's of games. Zo kun je elke beat van uw favoriete liedje laten oplichten. Door te synchroniseren met je televisieprogramma kun je de hele ruimte betrekken bij uw kijkervaring. 
 
