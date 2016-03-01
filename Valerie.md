@@ -92,3 +92,13 @@ Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en g
 3. Ik ga de test uitvoeren in 3 verschillende ruimtes. In iedere ruimte wordt er twee keer getest: 1x is de testpersoon alleen en 1x is de testpersoon met meerdere mensen. Dit zou interessant zijn om te testen, omdat ik hieruit kan concluderen of de keuze afhangt van het gezelschap en omgeving.
 
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
+
+
+# Week 3
+## ONTWERPFASE
+Hoe concurrent van ons product
+
+Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen en kunt automatiseren door hem te synchroniseren met andere apps. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Binnen ons concept zou deze lichtbeleving erg interessant zijn, omdat bij het kiezen van een film de kleur en sfeer van de omgeving voor een groot deel je gevoel en stemming bepalen. 
+
+ 
+Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
