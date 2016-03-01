@@ -79,3 +79,26 @@ gebruik van geluid in het concept (beter film kiezen).
 Sifteo cubes - De sifteo cubes worden voornamelijk gebruikt voor spelletjes. Door dit toe te passen op het proces waarbij je films kiest. Door dit spelenderwijs te doen, maakt het het kiesproces leuker en het dwingt je om een film te kiezen. Daarbij is het draadloos en kun je het overal mee naar toe nemen, dus ook als je met mensen film wilt gaan kijken en niet kunt kiezen.
 
 Later zou men dit kunnen toepassen door een enkel kleur of geluidsboxje te gebruiken die je helpt met het kiezen door bijvoorbeeld geluid te maken als men op een film terecht te maken. De keuzes worden gemaakt op basis van verzamelde data. Ook zou het kunnen dienen als een soort timer, die je tijd geeft om iets uit te kiezen binnen een bepaalde selectie die al is gefilterd door de timer. Als de box (timer) stopt met knipperen en er geluid uit komt is je tijd om en speelt het de film waar je op staat af.
+
+## PROTOTYPEN week 3  
+**Sensor, open u! #27**
+
+De _**schakelaar**_ heb ik werkend gemaakt. Door op de schakelaar te drukken kun je bepalen of het lampje aan of uit gaat.
+
+FILMPJE
+
+**Wat heb je nodig om de sensor te laten werken?**     
+- een lampje, het licht 
+- weerstand, om erover te zorgen dat er niet te veel stroom naar het lampje gaat
+- Schakelaar, om het lampje aan en uit te zetten
+- GND (ground), om ervoor te zorgen dat het licht wordt afgevoerd
+- VOLT, elektriciteit
+
+**Hoe weet je dat je sensor werkt?**     
+Als het door de knop indrukken ervoor zorgt dat het lampje gaat branden.
+
+**Beschrijf de technische eigenschappen van deze sensor**      
+De schakelaar is een button die door een menselijke handeling tot actie wordt gezet. 
+
+**Wat is een alternatief, als je het niet aan de praat krijgt?**     
+Een andere technische opstellen toepassen of meer weerstand ertussen zetten.   
