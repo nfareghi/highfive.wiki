@@ -72,6 +72,35 @@ Vervolgens worden dezelfde 5 films getoond inclusief details. De gebruiker kiest
 Indien de keuze veranderd is worden beide trailers getoond. De trailer die de meest positieve reactie oproept, moet aantonen welke keus de beste was. Wanneer de respondent tweemaal dezelfde keuze maakt betekend dit dat de eerste ingeving een goede was, de reactie op de trailer toont aan of de eerste ingeving de juiste is. 
 
 
+Analyseren week 2
+
+1.	Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+
+Het is van belang om dingen te kunnen verklaren, zoals onderzoeks-/test resultaten. Daarnaast kan je cognitieve functies aanspreken om aan te sturen op een  bepaald resultaat. 
+
+2.	Is er een analogie met User Interface Design?
+Je kan verklaren en voorspellen hoe een gebruiker reageert en om gaat met een interface.
+3.	Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen onbelangrijkheid m.b.t. CMD? B.v. hoe verhoudt cognitie zicht tot zoiets als Product Design.
+
+4.	Waarnemen, denken, stemming, bewegen, spraak, proeven, fysiek. 
+
+Voor CMD zijn dit de belangrijkste cognitieve functies, omdat deze functies de gebruiker beïnvloeden tijdens het gebruiken van een multimedia product. Bijvoorbeeld hoe zij zich erbij voelen, hoe goed zij er mee om kunnen gaan en wat de impact er van is. 
+Bij product design gaat het om een fysiek tastbaar product, cognitieve functies als de zintuigen spelen hier een belangrijke rol in. Bijvoorbeeld hoe voelt of ruikt een product, deze factoren beïnvloeden het gevoel dat iemand bij het product heeft. 
+
+5.	Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+
+Een conceptueel model is gebasseerd op theorie, het vormt een model aan de hand van verschillende factoren die de werkelijkheid beïnvloeden. Een mentaal model is hoe de werkelijkeheid van de mens er echt uitziet, hoe iemand iets registreert en interpreteert. In CMD kan het conceptuele model, de voorspelling/aanname die er gedaan wordt, uiteindelijk toch anders zijn omdat het mentale model het anders interpreteert.
+
+6.	Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
+
+Ja dit geld ook voor onze cognitieve functies. Bijvoorbeeld wanneer men iets niet begrijpt, in dit geval krijgt de cognitieve functie denken niet alles goed door. 
+
+7.	Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+
+Alle multimedia devices die inspelen op de zintuigen, zoals zien, horen, voelen. Denk aan een telefoon, die toont een scherm, speelt muziek, trilt, heeft spraakbesturing en is tastbaar, 
+
+
+
 # Ontwerpen week 3
 
 Vul het vacuum: Apple Watch
@@ -85,3 +114,5 @@ Ook het meten van de hartslag kan worden ingezet binnen het concept. Bijvoorbeel
 Muziek kan iemand in een stemming brengen. Zo heb je spannende, rustige of juist romantische muziek, waardoor de gebruiker beïnvloed kan worden in het keuzeproces. 
 
 De Apple Watch kan een tikje geven bij elke melding, hierdoor krijgt de gebruiker een seintje. Nu wordt dit seintje alleen nog gegeven voor wanneer de gebruiker een notificatie heeft. In de toekomst zou dit seintje ingezet kunnen worden voor ons concept, bijvoorbeeld om de gebruiker alert te maken en te stimuleren. 
+
+
