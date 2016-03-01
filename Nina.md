@@ -72,3 +72,8 @@ Dit wil testen door een klein aantal films te laten zien en dit te vergelijken m
 ### Prototypen  
 ### Testen  
 ### Analyseren  
+
+Week 3:
+Ontwerpen:
+gebruik van geluid in het concept (beter film kiezen).
+Sifteo cubes - De sifteo cubes worden voornamelijk gebruikt voor spelletjes. Door dit toe te passen op het proces waarbij je films kiest. Door dit spelenderwijs te doen, maakt het het kiesproces leuker en het dwingt je om een film te kiezen. Daarbij is het draadloos en kun je het overal mee naar toe nemen, dus ook als je met mensen film wilt gaan kijken en niet kunt kiezen.
