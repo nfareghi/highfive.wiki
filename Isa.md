@@ -97,7 +97,7 @@ Ja dit geld ook voor onze cognitieve functies. Bijvoorbeeld wanneer men iets nie
 
 7.	Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 
-Alle multimedia devices die inspelen op de zintuigen, zoals zien, horen, voelen. Denk aan een telefoon, die toont een scherm, speelt muziek, trilt, heeft spraakbesturing en is tastbaar, 
+Alle multimedia devices die inspelen op de zintuigen, zoals zien, horen, voelen. Denk aan een telefoon, die toont een scherm, speelt muziek, trilt, heeft spraakbesturing en is tastbaar. 
 
 
 
