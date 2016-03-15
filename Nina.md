@@ -85,7 +85,7 @@ Later zou men dit kunnen toepassen door een enkel kleur of geluidsboxje te gebru
 
 De _**schakelaar**_ heb ik werkend gemaakt. Door op de schakelaar te drukken kun je bepalen of het lampje aan of uit gaat.
 
-FILMPJE
+[FILMPJE](https://www.dropbox.com/s/pihcpkp6lnn0zsf/VID_20160301_153235.mp4?dl=0)
 
 **Wat heb je nodig om de sensor te laten werken?**     
 - een lampje, het licht 
