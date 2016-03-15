@@ -120,7 +120,7 @@ De Apple Watch kan een tikje geven bij elke melding, hierdoor krijgt de gebruike
 
 De _**Piezo speaker**_ heb ik werkend gemaakt. Door de code te laden, gaat de speaker aan.
 
-FILMPJE
+[FILMPJE](https://www.dropbox.com/s/ubt3npl296bhd3l/VID_20160301_155335.mp4?dl=0)
 
 **Wat heb je nodig om de sensor te laten werken?**     
 - een speaker, om de actie uit te voeren
