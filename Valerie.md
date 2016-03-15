@@ -149,7 +149,7 @@ Deze lichtbeleving verhoudt zich tot ons concept, omdat je keuze van een film gr
 
 De _**LDR sensor**_ heb ik werkend gemaakt. De LDR sensor kan het licht meten. Als het licht boven een bepaalde waarde komt, zal het lampje uitgaan. 
 
-FILMPJE
+[FILMPJE](https://www.dropbox.com/s/4tgjfetlkhe1big/VID_20160301_151745.mp4?dl=0)
 
 **Wat heb je nodig om de sensor te laten werken?**     
 - een lampje, het licht 
