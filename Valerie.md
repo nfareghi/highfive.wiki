@@ -173,7 +173,8 @@ Een andere sensor gebruiken of een andere technische opstellen toepassen
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?   
+Zodat je 
 - Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
 - Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
 - Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
