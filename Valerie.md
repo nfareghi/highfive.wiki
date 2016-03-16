@@ -178,3 +178,25 @@ Zodat je
 - Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
 - Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
 - Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+# Week 4
+## ANALYSE FASE
+**Theory of Mind**
+
+Autisme (niet goed kunnen lezen van sociale interacties) hangt samen met theory of mind, omdat er bij hun iets sociaals ontbreekt. 
+
+Theory of mind = een psychologisch model voor ‘de menselijke maat’, is in een innerlijke behoefte van sociale factoren. 
+Theory of mind = Is een menselijke behoefte om de ‘gedachten’ van andere (mens of dier) te kunnen lezen. Dit vermogen is essentieel om sociale relaties te onderhouden. Het stelt je in staat om empathisch in te leven in een ander.
+
+Dagelijkse sociale interactie met andere mensen is essentieel voor ons mens-zijn. Mensen met een affectie ontwikkelen dit niet goed en kunnen niet goed meegaan in groepen. Hoe meer interactie iemand heeft, hoe gelukkiger iemand is. 
+
+Experiment met chimpansees wijst uit dat theory of mind vooral plaatsvind bij mensen.
+
+Theory of Mind oogbewegingen (Gaze = oogbeweging)
+Hangt af van de cultuur hoe iemand interpreteert hoe je kijkt.
+
+Positieve emotie= ontspannen ogen en in het gezicht
+Negatieve emotie = spanning ogen en in het gezicht
+
+Beter concentreren als je minder oogbewegingen hoeft te maken!!! Lees om de 10 minuten een stuk, beter voor je concentratie.
+
