@@ -200,3 +200,14 @@ Negatieve emotie = spanning ogen en in het gezicht
 
 Beter concentreren als je minder oogbewegingen hoeft te maken!!! Lees om de 10 minuten een stuk, beter voor je concentratie.
 
+Mensen kijken eerst naar de ogen en dan naar de neus, deze maken iemand herkenbaar.
+
+Meten/ testen of ToM een rol spelen:
+- ToM Stories: 
+- Mind in Eye: 
+- Heider-Simmel (like) animations: gedrag en interactie herkennen, doordat onze ToM sterk ontwikkeld is 
+- Faux pas: 
+- False-Belief-Task: 
+
+Hoe CMD gebruik kan maken van ToM?
+
