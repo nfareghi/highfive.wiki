@@ -1,0 +1,2 @@
+Bij de expo is het de bedoeling dat we mensen onze transitie van geen keuze naar wel keuze willen laten ervaren door middel van ons ontwerp. Dit willen we doen door een donkere ruimte te creeëren en hierin met licht en geluid te werken. Op deze manier is het licht en geluid beter waar te nemen en invloed hebben op de perceptie van de testpersoon.   
+Het donker maken door een grote doos te gebruiken waarin we de test gaan uitvoeren. Dit gaan we doen door ons product daar in te plaatsen.  
