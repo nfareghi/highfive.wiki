@@ -173,21 +173,29 @@ Een andere sensor gebruiken of een andere technische opstellen toepassen
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-**- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie? **   
-Zodat je als designer daarop in kan spelen met je ontwerp. 
+**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?**   
+Wij als designers zijn verantwoordelijk voor het goed overbrengen van de boodschap door middel van het ontwerpen van een helder medium. Op deze manier kunnen wij als designers inspelen de functies van "menselijke" communicatie. 
+
 Het is afhankelijk van de context, maar binnen de CMD-vakgebieden zijn de vakgebieden: 
 - interaction design (UX), omdat zij zich bezig houden met 
 - researchers
 - copy righters
+- concepter
 - webdevelopers
 
-**- Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**   
+**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**   
 Het zender-ontvanger model gaat over het uitwisselen en interpreteren van signalen van de zender naar de ontvanger. De zender heeft een boodschap en verpakt deze in een medium. Dit medium brengt de boodschap naar de ontvanger, pakt het uit en ontvangt het. De communicatie verloopt goed wanneer er een klein verschil is tussen wat de zender bedoeld en wat de ontvanger interpreteert. 
 
-**- Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**    
+**Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**    
 Een voorbeeld van RUIS komt naar voren in de problematische situatie bij dit vak Ubipshy. Wat school School is de zender en verstuurt kennis (boodschap) via sheets (medium) naar de studenten. Wanneer de sheets niet duidelijk zijn, kan de kennis (boodschap) niet goed geïnterpreteerd worden door de CMD-studenten. Dit leidt tot grote problemen. 
 
-- Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+**Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
+Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Er is geen perceptie aanwezig. Sensory Gap is het waarnemen van een object waarbij je geen interpretatie hebt van het signaal.
+
+There is a gap between an object and a computer's ability to sense and describe the object 
+
+Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door geautomatiseerde mechanismen kunnen worden toegewezen of die anderszins ingebouwd zijn in de opslagformaat. De presentatie van het object kan makkelijk worden geïnterpreteerd en begrepen wat het object betekent. De semantische gap kan daarom het best aan de communicatieve aspecten worden gekoppeld. 
+De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal is.  
 
 # Week 4
 ## ANALYSE FASE
