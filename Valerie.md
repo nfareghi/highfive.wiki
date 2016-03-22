@@ -173,10 +173,20 @@ Een andere sensor gebruiken of een andere technische opstellen toepassen
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?   
-Zodat je 
-- Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
-- Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+**- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie? **   
+Zodat je als designer daarop in kan spelen met je ontwerp. 
+Het is afhankelijk van de context, maar binnen de CMD-vakgebieden zijn de vakgebieden: 
+- interaction design (UX), omdat zij zich bezig houden met 
+- researchers
+- copy righters
+- webdevelopers
+
+**- Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**   
+Het zender-ontvanger model gaat over het uitwisselen en interpreteren van signalen van de zender naar de ontvanger. De zender heeft een boodschap en verpakt deze in een medium. Dit medium brengt de boodschap naar de ontvanger, pakt het uit en ontvangt het. De communicatie verloopt goed wanneer er een klein verschil is tussen wat de zender bedoeld en wat de ontvanger interpreteert. 
+
+**- Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**    
+Een voorbeeld van RUIS komt naar voren in de problematische situatie bij dit vak Ubipshy. Wat school School is de zender en verstuurt kennis (boodschap) via sheets (medium) naar de studenten. Wanneer de sheets niet duidelijk zijn, kan de kennis (boodschap) niet goed geïnterpreteerd worden door de CMD-studenten. Dit leidt tot grote problemen. 
+
 - Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
 
 # Week 4
@@ -215,4 +225,3 @@ Thinking bubble
 De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Peer social skills, zijn de ontwikkeling van ToM. Dit is interessant, omdat je als CMD-er emoties kunt begrijpen en op in kunt spelen. Als je interactie wilt ontwerpen moet je kennis hebben van ToM. zintuigen prikkelen: neus, mond, oren. 
 
 Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
-
