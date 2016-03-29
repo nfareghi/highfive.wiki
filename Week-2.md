@@ -16,7 +16,7 @@ De gebruiker wil film kijken en start Netflix op. Dit keer wordt de gebruiker zo
 
 **Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino**
 
-Zie filmpje
+[Zie filmpje](https://www.dropbox.com/s/pktxfsnixyk7f04/MOV_0829.mp4?dl=0)
 
 **Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.**  
 - In beide codes een tijd instellen, zodat ze op exact het zelfde moment geactiveerd worden. Er dient evenveel tijd te zitten tussen de momenten van activatie. 
