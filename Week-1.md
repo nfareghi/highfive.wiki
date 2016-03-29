@@ -30,7 +30,7 @@ Proeven
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**   
 Horen    
 Fysieke ruimte  
-Autonoom 
+Autonoom  
 Onthouden  
 Reageren op aangeleerde acties  
 Rekenen  
@@ -43,7 +43,6 @@ Objecten detecteren
 Ruimtelijkheid  
 Licht registreren  
 Geluid registreren  
-Warmte
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
 Emoties  
