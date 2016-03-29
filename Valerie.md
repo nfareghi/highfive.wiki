@@ -52,7 +52,7 @@ Baby -> tiener
 ## TEST
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
 
-[In team uitgevoerd](https://github.com/nfareghi/highfive/wiki/Week-1)
+[In team uitgevoerd](https://github.com/nfareghi/highfive/wiki/Week-1)    
 Reflecteren
 
 ## ANALYSE
