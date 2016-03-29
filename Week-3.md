@@ -14,4 +14,6 @@
 
 
 # ANALYSE
-### #23 Communicatie als zuivere vorm van informatiedracht
+### #23 Communicatie als zuivere vorm van informatiedracht  
+   
+[Schets het verschil tussen communicatie gericht op informatieoverdracht (zender-ontvanger model) & gedrag nodig voor inter-menselijke communicatie. ](https://www.dropbox.com/s/idrthe3b6kc717b/IMG_20160315_125545.jpg?dl=0)
