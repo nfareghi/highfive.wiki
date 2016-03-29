@@ -3,11 +3,14 @@ Het donker maken door een grote doos te gebruiken waarin we de test gaan uitvoer
 
 **Concept naam**    
 Verlicht.  
-Verlicht staat voor ons
+Verlicht is afgeleid van het verlichte gevoel van snel een keuze maken. Niet hoeven twijfelen en geen frustraties meer. De naam is dubbelzinnig, omdat onze ontwerplossing ook 'licht' geeft.
 
-**Logo**   
-[Bekijk ons logo hier](https://www.dropbox.com/s/zedjzxz255557vc/Verlicht_logo.eps?dl=0)
-Het logo is ontworpen door Valerie, in samenwerking met Isa.
+**Slogan**    
+Verlicht.  
+
+**Logo**      
+[Bekijk ons logo hier](https://www.dropbox.com/s/zedjzxz255557vc/Verlicht_logo.eps?dl=0)   
+Het logo is ontworpen door Valerie, in samenwerking met Isa.  
 
 **Doelgroep omschrijving**
 De doelgroep bestaat uit Netflix- en popcorntime gebruikers, die moeite hebben met het kiezen
