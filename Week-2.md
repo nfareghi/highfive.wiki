@@ -3,7 +3,7 @@
 
 **Heldere begin- en doelsitatie van het probleem op de teampagina:**
 
-**Beginpunt: **
+**Beginpunt:**
 De gebruiker wil film kijken en start netflix op. De gebruiker kijkt naar de beschikbare films maar kan niet kiezen uit de vele opties.
 
 **Doel:**
