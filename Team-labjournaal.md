@@ -1,13 +1,13 @@
 # TEST 1
 
-**Breng de volgende aspecten van je gecontroleerde gedragsexperiment visueel in kaart:**  
-1.	Facts / Cognitive Theory
-2.	Hypothesis
-3.	independant variable
-4.	dependant variable
-5.	constant variable
+**Breng de volgende aspecten van je gecontroleerde gedragsexperiment visueel in kaart:**    
+1.	Facts / Cognitive Theory  
+2.	Hypothesis  
+3.	independant variable  
+4.	dependant variable  
+5.	constant variable  
 
-**Hypothese **  
+**Hypothese**     
 Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. 
 
 Deze hypothese testen wij aan de hand van twee verschillende testopstellingen. Het doel van deze tests is het achterhalen of de gestelde hypothese waar is en hoe wij hiervoor een toepassing kunnen ontwerpen. De gecontroleerde variabele zijn de films wij de respondent voorleggen, de grootte van het gezelschap en de testruimte. 
@@ -20,7 +20,7 @@ De eerste test is gericht op het maken van een individuele keuze voor een film. 
 **Testopstelling 2**  
 In de tweede test wordt de respondent in dezelfde testomgeving gezet, maar dan met een groter gezelschap. In deze testopstelling gaat het niet om een individuele keuze, maar om het maken van een groepskeuze en hoe zij het keuzeproces doorlopen. Dit gezelschap is de indepentent variabele, omdat wij de hoeveel mensen opzettelijk hebben veranderd. De dependent variable (DV) is de respondent, omdat de independent variable, namelijk het gezelschap, van invloed zijn op de respondent. Aan de hand van observatie van de uitdrukking en houding van de respondent kunnen wij de impact van de groep op de respondent en keuze zien. Daarnaast kunnen wij meten of de gebruiker in deze testopstelling sneller een filmkeuze kan maken dan in de voorgaande testopstelling. Deze test moet aantonen wat de invloed en impact van de groepsdruk is op het keuzeproces van de respondent.
 
-**Design psychologie **  
+**Design psychologie**    
 
 _Cognitieve functies_  
 Cognitieve functies worden aangesproken voor het oplossen van problemen. In deze testopstelling worden cognitieve functies aangesproken om tot een keuze voor een film te komen, dit is in deze situatie het ‘probleem’ dat moet worden opgelost. Met deze testopstellingen spreken wij de verschillende cognitieve vaardigheden aan. De cognitieve vaardigheid die voornamelijk wordt aangesproken is waarnemen. Waarnemen in de vorm van zien en horen. De vaardigheid zien wordt aangesproken doormiddel van het zien van de filmscovers. Horen door middel van de meningen van anderen. De belangrijkste cognitieve functie in dit onderzoek is ‘besluitvorming’. Zonder deze cognitieve functie zou het experiment en het concept irrelevant zijn. 
