@@ -72,13 +72,19 @@ In iedere testopstelling krijgt de respondent 3 filmkeuzes voorgelegd, afhankeli
 **Testopstelling 1**  
 De eerste test is om een ‘0 meting’ te doen. Hoe verloopt het keuzeproces zonder dat de respondent prikkels vanuit de omgeving ervaart. In deze testopstelling wordt de gebruiker niet blootgesteld aan prikkels van buitenaf, er worden enkel keuzes voorgelegd. 
 
+[Testopstelling 1 filmpje](https://www.dropbox.com/s/stwig0n0z67ckbl/VID_20160315_143832.mp4?dl=0)  
+  
 **Testopstelling 2**  
 In de tweede test krijgt de respondent in dezelfde testomgeving, prikkels die door ons geregisseerd worden. Deze prikkels bestaan uit geluidsprikkels, die iedere minuut een sein geven. Dit sein heeft als doeleinde dat de respondent zich bewust wordt van de tijdsduur van het keuzeproces. Deze test moet aantonen wat de impact van bewustwording van tijdsdruk op de respondent is. Aan de hand van observatie van de uitdrukking en houding van de respondent kunnen wij de impact zien. Daarnaast kunnen wij meten of de gebruiker in deze testopstelling sneller een film keuze kan maken dan in de voorgaande testopstelling. 
 
 In deze testopstelling is het patroon van de gebruiker hetgeen dat wij opzettelijk veranderen, dit is de independent variable (IV). De dependent variable is de respondent, omdat de independent variable van invloed zijn op de respondent. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit.
 
+[Testopstelling 2 filmpje](https://www.dropbox.com/s/02n64v2xeis7c33/VID_20160315_144647.mp4?dl=0)   
+
 **Testopstelling 3**  
-In de derde testopstelling wordt er gebruik gemaakt van een kleur aanduiding, de kleuren geven een tijdsspan aan. In deze situatie is groen licht ‘veilig’, men is nog niet al te lang bezig met het keuzenproces. Oranje licht geeft de respondent een ‘waarschuwing’, het keuzeproces moet sneller vorderen. Rood licht geeft aan dat de respondent te lang bezig is in het keuzeproces. De transities van de 3 gekleurde lichtjes zijn gekoppeld aan tijdsduur. Het groene licht geeft de respondent 3 minuten, het oranje licht 2 minuten en in de laatste fase krijgt de respondent nog 1 minuut. Deze test zorgt wederom voor bewustwording, maar zet de respondent in mindere mate onderdruk. Het is een subtiele manier om de respondent te attenderen op het verloop van het keuzeproces. Daarnaast heeft deze testopstelling een stimulerende werking, omdat de respondent bewust wordt of hij/zij snel, langzaam, of extreem langzaam is. In deze testopstelling gaat het wederom om het doorbreken van het patroon van de respondent. Dit maakt dat de independent variabel hetzelfde is als in testopstelling 2, namelijk het opzettelijk veranderen van het patroon. En de gebruiker is wederom de dependent variable. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit. 
+In de derde testopstelling wordt er gebruik gemaakt van een kleur aanduiding, de kleuren geven een tijdsspan aan. In deze situatie is groen licht ‘veilig’, men is nog niet al te lang bezig met het keuzenproces. Oranje licht geeft de respondent een ‘waarschuwing’, het keuzeproces moet sneller vorderen. Rood licht geeft aan dat de respondent te lang bezig is in het keuzeproces. De transities van de 3 gekleurde lichtjes zijn gekoppeld aan tijdsduur. Het groene licht geeft de respondent 3 minuten, het oranje licht 2 minuten en in de laatste fase krijgt de respondent nog 1 minuut. Deze test zorgt wederom voor bewustwording, maar zet de respondent in mindere mate onderdruk. Het is een subtiele manier om de respondent te attenderen op het verloop van het keuzeproces. Daarnaast heeft deze testopstelling een stimulerende werking, omdat de respondent bewust wordt of hij/zij snel, langzaam, of extreem langzaam is. In deze testopstelling gaat het wederom om het doorbreken van het patroon van de respondent. Dit maakt dat de independent variabel hetzelfde is als in testopstelling 2, namelijk het opzettelijk veranderen van het patroon. En de gebruiker is wederom de dependent variable. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit.   
+
+[Testopstelling 3 filmpje  ](https://www.dropbox.com/s/vktpv3ta3do4gy1/VID_20160315_144314.mp4?dl=0)  
 
 **Design psychologie** 
 
@@ -101,8 +107,6 @@ Het gecontroleerde experiment is uitgevoerd in een rustige ruimte waar een tafel
 Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. De conclusies die wij kunnen trekken aan de hand van het experiment is, dat geluid en lichttransities het keuzeprocessen wel degelijk beïnvloeden. De respondent irriteerde zich aan het geluidsignaal en maakte daarom sneller een keuze om van het geluid af te zijn. Ook bleek dat het geluidsignaal afleidend was voor de respondent, omdat hij vaker zinnen van de filminformatie overnieuw moest lezen waardoor het kiezen langer duurde. Het lichtsignaal was helaas niet goed testbaar in de gekozen setting, omdat er in de omgeving veel licht aanwezig was en de lichttransitie niet goed zichtbaar was. Voor de volgende keer zouden we de lichttransities beter in een donkerdere ruimte kunnen testen of het licht moeten vergroten door een ombouw te maken waarin het ligt groter wordt. 
 
 Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
-
-
 
 
 
