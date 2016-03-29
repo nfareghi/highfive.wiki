@@ -11,5 +11,5 @@ Vier weken lang hebben wij deelgenomen aan het ontwerpproces:
 - [Week 3](https://github.com/nfareghi/highfive/wiki/Week-3)
 - [Week 5](https://github.com/nfareghi/highfive/wiki/Week-5)
 
-Tijdens UbiPschy hebben we meerdere testen uitgevoerd:
+Tijdens UbiPschy hebben we meerdere testen uitgevoerd:   
 [Bekijk onze Team Labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal)
