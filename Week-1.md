@@ -21,6 +21,9 @@ We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker
 # PROTOTYPE
 ### #5 werken testen met Q Edison
 
+# TEST
+### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
+
 
 
 # ANALYSE
