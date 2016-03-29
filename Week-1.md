@@ -90,7 +90,7 @@ Hindernisbaan is ontworpen. Test is uitgevoerd.
 
 **Leg dit op video vast**
 
-Zie filmpje
+[zie filmpje](https://www.youtube.com/watch?v=fYz4d1Y5H3A)
 
 # ANALYSE
 ### #7 Toepasselijkheid van menselijke maat op drones
