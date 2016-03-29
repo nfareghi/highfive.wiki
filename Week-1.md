@@ -43,6 +43,7 @@ Objecten detecteren
 Ruimtelijkheid  
 Licht registreren  
 Geluid registreren  
+Warmte
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
 Emoties  
