@@ -49,6 +49,12 @@ Baby -> tiener
 19: Wat biedt een serie meer dan een film?     
 20: Kijk je meerdere series tegelijk, waarom wel/niet?
 
+## TEST
+### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
+
+[In team uitgevoerd](https://github.com/nfareghi/highfive/wiki/Week-1)
+Reflecteren
+
 ## ANALYSE
 ### #7 Toepasselijkheid van menselijke maat op drones
 
@@ -97,7 +103,7 @@ Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en g
 
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
 
-## PROTOTYPEN
+## PROTOTYPE
 ### #12 Arduino vs. Q Edison 
 
 Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.    
@@ -105,6 +111,10 @@ Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten 
 
 Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.   
 - Met de Arduino zijn meer mogelijkheden dan met Q Edison.
+
+## TEST
+### #16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop    
+Reflecteer in je persoonlijk lab-journaal op het waarom van deze keuze en welke verwachting je daarbij hebt.
 
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
