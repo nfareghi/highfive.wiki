@@ -7,7 +7,6 @@
 4.	dependant variable  
 5.	constant variable  
 
-[Zie visualisatie](https://www.dropbox.com/s/tgc2peuyug3oli9/IMG-20160302-WA0002.jpg?dl=0)
 
 **Hypothese**     
 Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. 
@@ -62,6 +61,8 @@ De conclusies die wij uit deze testopstellingen hebben getrokken kunnen worden v
 
 # TEST 2
 
+[Zie visualisatie](https://www.dropbox.com/s/tgc2peuyug3oli9/IMG-20160302-WA0002.jpg?dl=0)
+
 **Hypothese**  
 Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. 
 
@@ -107,7 +108,6 @@ Het gecontroleerde experiment is uitgevoerd in een rustige ruimte waar een tafel
 Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. De conclusies die wij kunnen trekken aan de hand van het experiment is, dat geluid en lichttransities het keuzeprocessen wel degelijk beïnvloeden. De respondent irriteerde zich aan het geluidsignaal en maakte daarom sneller een keuze om van het geluid af te zijn. Ook bleek dat het geluidsignaal afleidend was voor de respondent, omdat hij vaker zinnen van de filminformatie overnieuw moest lezen waardoor het kiezen langer duurde. Het lichtsignaal was helaas niet goed testbaar in de gekozen setting, omdat er in de omgeving veel licht aanwezig was en de lichttransitie niet goed zichtbaar was. Voor de volgende keer zouden we de lichttransities beter in een donkerdere ruimte kunnen testen of het licht moeten vergroten door een ombouw te maken waarin het ligt groter wordt. 
 
 Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
-
 
 
 
