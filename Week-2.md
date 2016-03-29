@@ -27,11 +27,11 @@ https://www.dropbox.com/s/88v7opo5more5bx/DSC_0808.JPG?dl=0
 
 **Schetsen het verschil tussen gewaarwording / perceptie & cognitie verschil gewaarwording/cognitie & perceptie**
 
-**Verschil Cognitief-model en een Mentaal-Model**
+**Verschil Cognitief-model en een Mentaal-Model**  
 Cognitief-model gaat over cognitieve functies: spraakvermogen, spraakvermogen, lerend vermogen. Functionele beschrijving.
 Mentaal model is het beeld dat iemand heeft van zijn wereld aan de hand van psychologisch vlak. Hoe iemand de wereld ziet in sociale context.
 
-**Relatie tussen Human-Centerd-Design en Semiotiek: **
+**Relatie tussen Human-Centerd-Design en Semiotiek:**  
 Human-Centerd-Design gaat er vanuit dat gebruikers de semiotiek begrijpen en weten dit toe te passen. De kern van Human-Centerd-Design is het user interface.
 
 AFFORDANCE concept Het object moet de vorm van het object uitdragen. "Form follows function". Op deze manier weet de gebruiker welke handelingen er uitgevoerd moeten worden. Affordance schets
