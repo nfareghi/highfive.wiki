@@ -24,7 +24,77 @@ We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker
 # TEST
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
 
+**The Scientific Method:**
+https://www.youtube.com/watch?v=tUP8rFWzVt4
 
+_Observatie:_ Meten en notuleren  
+
+_Hypothesis:_ Veronderstelling  
+
+_Experiment:_ Testen en analyseren  
+
+_Resultaten: _Analyseer de resultaten en trek conclusies  
+
+**Onderzoekfases (Katerina Schreben):**
+https://www.youtube.com/watch?v=46R7Tnz0Fno
+
+- Stel een vraag  
+- Onderzoek  
+- Hypothesis  
+- Test je hypothesis  
+- Verzamel en analyseer data  
+- Trek conclusies en deel je inzichten  
+- Controlled Experiment  
+
+Alles is constant, behalve 1 variabelen. Ook wel genoemd: fair test.
+
+Waarom het experiment een "Fair test" moet zijn, de condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander moment zouden beginnen, zou de uitkomst ervan niet eerlijk zijn. Daarom beginnen ze allemaal op hetzelfde punt. De koploper is de variabelen.
+
+**Variabelen** (zijn veranderbaar)
+
+IV: onafhankelijke variabelen (aanleiding)  
+Wat ga ik opzettelijk veranderen?
+
+DV: afhankelijke variabelen (gevolg)  
+Wat gaat er reageren op die verandering?
+
+CV: gecontroleerde variabelen (contant)  
+Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt.
+
+Standaard
+
+Opzettelijk veranderen
+
+effect
+
+**Kijk deze twee filmpjes;**
+We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken (zie verhaal issue #9)
+
+**Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment**
+
+Hypothese: "Is menselijke besturing beter dan zelfsturing van de Q Edison?
+
+Test 1 & 2: menselijke besturing
+
+1: Hand stuurt in de richting van de parkeerplaats door middel van een obstakel te vormen
+
+2: Zaklamp stuurt in de richting van de parkeerplaats door middel van licht
+
+
+Test 3 & 4: Q Edison
+
+3: Strakke scherpe lijn stuurt in de richting van de parkeerplaats
+
+4: Vloeiende ronde lijn stuurt in de richting van de parkeerplaats
+
+
+**Maak dit aanschouwelijk met behulp van de Q Edison**
+
+Hindernisbaan is ontworpen. Test is uitgevoerd.
+
+**Leg dit op video vast**
+
+Zie filmpje
 
 # ANALYSE
 ### #7 Toepasselijkheid van menselijke maat op drones
