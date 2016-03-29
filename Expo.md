@@ -9,9 +9,6 @@ Verlicht staat voor ons
 [Bekijk ons logo hier](https://www.dropbox.com/s/zedjzxz255557vc/Verlicht_logo.eps?dl=0)
 Het logo is ontworpen door Valerie, in samenwerking met Isa.
 
-**Conceptposter**   
-Isa
-
 **Doelgroep omschrijving**
 De doelgroep bestaat uit Netflix- en popcorntime gebruikers, die moeite hebben met het kiezen
 van een film. Dit kan zowel een groep zijn als een individuele gebruiker.  
@@ -27,4 +24,5 @@ Doordat men wordt beïnvloedt door de momenten waarop het licht verandert, kan m
   
 Men wordt bewust gemaakt van de fase waarin hij/zij zich bevindt binnen het keuzeproces door middel van lichttransities.   
   
-
+**Conceptposter**   
+[Bekijk onze conceptposter](https://www.dropbox.com/s/qn4lzujml8xrakk/poster%20ubi.pdf?dl=0)
