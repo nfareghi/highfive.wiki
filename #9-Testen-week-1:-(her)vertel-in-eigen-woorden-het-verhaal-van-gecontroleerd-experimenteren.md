@@ -1,4 +1,4 @@
-# ### The Scientific Method:
+## The Scientific Method:
 https://www.youtube.com/watch?v=tUP8rFWzVt4 
 
 1. Observatie: meten en notuleren
