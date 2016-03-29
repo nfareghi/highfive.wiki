@@ -2,7 +2,9 @@
 ### #18 Probleem opdelen   
 
 **Heldere begin- en doelsitatie van het probleem op de teampagina:**
-Beginpunt: De gebruiker wil film kijken en start netflix op. De gebruiker kijkt naar de beschikbare films maar kan niet kiezen uit de vele opties.
+
+**Beginpunt: **
+De gebruiker wil film kijken en start netflix op. De gebruiker kijkt naar de beschikbare films maar kan niet kiezen uit de vele opties.
 
 **Doel:**
 De gebruiker wil film kijken en start Netflix op. Dit keer wordt de gebruiker zo geholpen waardoor de keuze snel is gemaakt.
