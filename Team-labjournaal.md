@@ -7,6 +7,8 @@
 4.	dependant variable  
 5.	constant variable  
 
+Zie visualisatie
+
 **Hypothese**     
 Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. 
 
@@ -14,7 +16,7 @@ Deze hypothese testen wij aan de hand van twee verschillende testopstellingen. H
 
 In iedere testopstelling krijgt de respondent dezelfde films voorgelegd en hetzelfde aantal. Deze films worden getoond, doormiddel van cover en titel via PopcornTime. Daarnaast heeft de respondent de mogelijkheid om verdere informatie te bekijken, zoals speelduur, jaar van uitkomst, rating en informatie over de film, door middel van een doorklik. Wij houden de tijd bij hoelang de respondent doet over het maken van een keuze, zodat wij een vergelijking kunnen maken. Daarnaast observeren wij hoe het keuzeproces doorlopen wordt in beide testopstellingen. De observatie wordt uitgevoerd aan de hand van ‘wizard of oz’ techniek, waardoor wij achter de gedachten, gevoelens en overwegingen van de respondent komen.
 
-**Testopstelling 1**
+**Testopstelling 1**  
 De eerste test is gericht op het maken van een individuele keuze voor een film. Hoe verloopt het keuzeproces zonder dat de respondent beïnvloed wordt door de meningen vanuit de omgeving. In deze testopstelling wordt de gebruiker niet blootgesteld aan de meningen van het gezelschap. In deze testopstelling is het aantal personen hetgeen dat wij opzettelijk veranderen, dit is de independent variable (IV). De dependent variable (DV) is de respondent, omdat de independent variable van invloed zijn op de respondent. 
 
 **Testopstelling 2**  
