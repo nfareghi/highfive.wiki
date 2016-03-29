@@ -62,22 +62,21 @@ Wat gaat er reageren op die verandering?
 CV: gecontroleerde variabelen (contant)  
 Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt.
 
-**Kijk deze twee filmpjes;**
-We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken (zie verhaal issue #9)
+**Kijk deze twee filmpjes;**    
+We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken ([zie verhaal issue #9](https://github.com/nfareghi/highfive/wiki/Week-1))
 
 **Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment**
 
-Hypothese: "Is menselijke besturing beter dan zelfsturing van de Q Edison?
+> Hypothese: "Is menselijke besturing beter dan zelfsturing van de Q Edison?
 
-
-Test 1 & 2: menselijke besturing
+**Test 1 & 2: menselijke besturing**
 
 1: Hand stuurt in de richting van de parkeerplaats door middel van een obstakel te vormen
 
 2: Zaklamp stuurt in de richting van de parkeerplaats door middel van licht
 
 
-Test 3 & 4: Q Edison
+**Test 3 & 4: Q Edison**
 
 3: Strakke scherpe lijn stuurt in de richting van de parkeerplaats
 
