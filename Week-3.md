@@ -1,5 +1,10 @@
 # ONTWERP
-### #25 Vul het vacuum - individueel  
+### #25 Vul het vacuum - individueel    
+
+Zie individuele blog:    
+[Isa](https://github.com/nfareghi/highfive/wiki/Isa)
+[Valerie](https://github.com/nfareghi/highfive/wiki/Valerie)
+[Nina](https://github.com/nfareghi/highfive/wiki/Nina)
 
 # PROTOTYPE
 ### #27 sensor, open u! - individueel   
