@@ -9,8 +9,7 @@ De gebruiker wil film kijken en start netflix op. De gebruiker kijkt naar de bes
 **Doel:**
 De gebruiker wil film kijken en start Netflix op. Dit keer wordt de gebruiker zo geholpen waardoor de keuze snel is gemaakt.
 
-per student: een diagram om van A naar B te komen
-per student: een omschrijving van een test die bewijst dat je het fout hebt
+
 
 # PROTOTYPE
 ### #12 Arduino vs. Q Edison   
