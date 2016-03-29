@@ -9,6 +9,11 @@ Zie individuele blog:
 # PROTOTYPE
 ### #27 sensor, open u! - individueel   
 
+Zie individuele blog:    
+[Isa](https://github.com/nfareghi/highfive/wiki/Isa)   
+[Valerie](https://github.com/nfareghi/highfive/wiki/Valerie)   
+[Nina](https://github.com/nfareghi/highfive/wiki/Nina)  
+
 # TEST
 ### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service  
   
