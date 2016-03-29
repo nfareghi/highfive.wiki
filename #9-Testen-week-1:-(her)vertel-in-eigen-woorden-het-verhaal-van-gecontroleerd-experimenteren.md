@@ -12,7 +12,7 @@ _Voer het experiment uit over een langere periode. bijv. een aantal dagen, zodat
 4. Resultaten: analyseer de resultaten en trek conclusies
 
 
-# ### Onderzoekfases (Katerina Schreben):
+### Onderzoekfases (Katerina Schreben):
 https://www.youtube.com/watch?v=46R7Tnz0Fno
 
 1. Stel een vraag
@@ -28,7 +28,7 @@ Alles is constant, behalve 1 variabelen. Ook wel genoemd: fair test.
 Waarom het experiment een "Fair test" moet zijn
 De condities beginnen allemaal op hetzelfde punt. Als ze allemaal op een ander moment zouden beginnen, zou de uitkomst ervan niet eerlijk zijn. Daarom beginnen ze allemaal op hetzelfde punt. De koploper is de variabelen.
 
-### # Variabelen (zijn veranderbaar)
+### Variabelen (zijn veranderbaar)
 - IV: onafhankelijke variabelen **(aanleiding)**
 
  _Wat ga ik opzettelijk veranderen?_
