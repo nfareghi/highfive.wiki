@@ -59,3 +59,52 @@ Beide testpersonen hadden een ander keuzeproces. De ene testpersoon bekijkt alle
 Het keuzeproces ging sneller doordat er gezamenlijk gekozen werd, wat komt doordat er een dominant iemand was en anderen daarin meegaan. De gezamenlijke keuze duurde 1 minuut en 59 seconden. Wanneer er een individuele keuze gemaakt moest worden, werd er meer tijd genomen voor het kiezen van een film. Er zit minder druk achter en er zijn geen meningen van anderen waar een keuze op gebaseerd kan worden. Omdat er geen sociaal psychologische ruis is, voelt men geen druk snel tot een keuze te komen.  De individuele keuze duurde namelijk 3 minuten en 22 seconden. 
 
 De conclusies die wij uit deze testopstellingen hebben getrokken kunnen worden vertaald naar een conceptueel model. In dit conceptuele model worden er principes en verklaringen vastgelegd over hoe de mens-machine interactie eruit moet komen te zien. Dit zullen wij verwerken in een uiteindelijk prototype. 
+
+# TEST 2
+
+**Hypothese**  
+Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. 
+
+Deze hypothese testen wij aan de hand van drie verschillende testopstellingen. Het doel van deze test is het achterhalen of de gestelde hypothese waar is en hoe wij hiervoor een toepassing kunnen ontwerpen. De gecontroleerde variabele zijn de films die wij de respondent voorleggen en de testruimte. 
+
+In iedere testopstelling krijgt de respondent 3 filmkeuzes voorgelegd, afhankelijk van het favoriete genre. Deze films worden getoond, doormiddel van cover en titel. Daarnaast heeft de respondent de mogelijkheid om verdere informatie te bekijken, zoals speelduur, jaar van uitkomst, rating en informatie over de film. 
+
+**Testopstelling 1**  
+De eerste test is om een ‘0 meting’ te doen. Hoe verloopt het keuzeproces zonder dat de respondent prikkels vanuit de omgeving ervaart. In deze testopstelling wordt de gebruiker niet blootgesteld aan prikkels van buitenaf, er worden enkel keuzes voorgelegd. 
+
+**Testopstelling 2**
+In de tweede test krijgt de respondent in dezelfde testomgeving, prikkels die door ons geregisseerd worden. Deze prikkels bestaan uit geluidsprikkels, die iedere minuut een sein geven. Dit sein heeft als doeleinde dat de respondent zich bewust wordt van de tijdsduur van het keuzeproces. Deze test moet aantonen wat de impact van bewustwording van tijdsdruk op de respondent is. Aan de hand van observatie van de uitdrukking en houding van de respondent kunnen wij de impact zien. Daarnaast kunnen wij meten of de gebruiker in deze testopstelling sneller een film keuze kan maken dan in de voorgaande testopstelling. 
+
+In deze testopstelling is het patroon van de gebruiker hetgeen dat wij opzettelijk veranderen, dit is de independent variable (IV). De dependent variable is de respondent, omdat de independent variable van invloed zijn op de respondent. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit.
+
+**Testopstelling 3**  
+In de derde testopstelling wordt er gebruik gemaakt van een kleur aanduiding, de kleuren geven een tijdsspan aan. In deze situatie is groen licht ‘veilig’, men is nog niet al te lang bezig met het keuzenproces. Oranje licht geeft de respondent een ‘waarschuwing’, het keuzeproces moet sneller vorderen. Rood licht geeft aan dat de respondent te lang bezig is in het keuzeproces. De transities van de 3 gekleurde lichtjes zijn gekoppeld aan tijdsduur. Het groene licht geeft de respondent 3 minuten, het oranje licht 2 minuten en in de laatste fase krijgt de respondent nog 1 minuut. Deze test zorgt wederom voor bewustwording, maar zet de respondent in mindere mate onderdruk. Het is een subtiele manier om de respondent te attenderen op het verloop van het keuzeproces. Daarnaast heeft deze testopstelling een stimulerende werking, omdat de respondent bewust wordt of hij/zij snel, langzaam, of extreem langzaam is. In deze testopstelling gaat het wederom om het doorbreken van het patroon van de respondent. Dit maakt dat de independent variabel hetzelfde is als in testopstelling 2, namelijk het opzettelijk veranderen van het patroon. En de gebruiker is wederom de dependent variable. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit. 
+
+**Design psychologie** 
+
+_Cognitie theorie_  
+Met deze testopstellingen spreken wij de verschillende cognitieve vaardigheden aan. De cognitieve vaardigheid die voornamelijk wordt aangesproken is waarnemen. Waarnemen in de vorm van zien en horen. De vaardigheid zien wordt aangesproken doormiddel van licht en kleur. Horen doormiddel van geluidsseintjes. Wederom is ook ‘besluitvorming’ een belangrijke cognitieve functie die wordt aangesproken. 
+
+_Gewaarwording en perceptie_  
+De gewaarwording is in dit geval dat men het geluid en licht registreert. De perceptie is de impact die deze registraties op het keuzeproces hebben, ‘stimuleert het men om een beslissing te maken?’. Daarnaast kan men doormiddel van perceptie een oordeel vellen over de betekenis van de betreffende kleur, groen is positief, rood negatief. 
+
+_Cognitief fenomeen_  
+Het cognitieve fenomeen ‘autisme’ is het uitgangspunt voor onze tests. Het doeleinde van onze test is het dempen van dit fenomeen, doormiddel van het doorbreken van een patroon. Doormiddel van prikkels wordt iemand uit zijn ‘ritueel’ gehaald, wat het keuzeproces dan wel positief als negatief kan beïnvloeden. Om dit doel te bereiken spelen wij in op de cognitieve functie ‘bewustzijn’. Bewustzijn zorgt ervoor dat iemand bij de les blijft, het kan zorgen voor verhoogde of juist verminderde concentratie. Door in te spelen op bewustzijn van tijd, kan men getriggerd worden sneller een keuze te maken. Door bewustzijn te triggeren kan de cognitieve functie psychomotoriek naar voren. Dit kan tot uiting komen door onrust bij de respondent of zelfs agressie. 
+
+_Communicatie_  
+In alle drie de testopstellingen communiceert de testpersoon zijn gedachtes en gevoelens, door deze hardop uit te spreken. Dit vanwege de wizard of ozz onderzoeksmethode. Daarnaast kunnen signalen als houding, gezichtsuitdrukking worden geïnterpreteerd. Door onze theory of mind te gebruiken kunnen wij proberen vast te stellen hoe iemand zich voelt en wat iemand denkt. Voornamelijk de ogen en verdere gelaatsuitdrukking kunnen hier iets over duidelijk maken. Door diepere gevoelens en gedachte te achterhalen verkrijgen wij meer inzicht over het mentale model van de testpersoon. 
+
+**Gecontroleerd experiment uitvoering**  
+Het gecontroleerde experiment is uitgevoerd in een rustige ruimte waar een tafel en een stoel aanwezig waren. Dit zodat de testpersoon zich in een comfortabele setting bevindt, zodat het past binnen de context van gebruik. Daarnaast was de tafel functioneel voor het neerleggen van de films. Per ronde hebben we drie films geselecteerd vanuit hetzelfde genre. Per ronde hebben wij daarom drie films op tafel neergelegd. Nina was verantwoordelijk voor het regelen van het geluid en Arduino. Valerie was verantwoordelijk voor het vastleggen van het experiment middels video opnames. Isa hield per testronde bij hoelang het keuzeproces van de testpersoon duurde. 
+
+**Hypothese testen/ conclusie**
+Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. De conclusies die wij kunnen trekken aan de hand van het experiment is, dat geluid en lichttransities het keuzeprocessen wel degelijk beïnvloeden. De respondent irriteerde zich aan het geluidsignaal en maakte daarom sneller een keuze om van het geluid af te zijn. Ook bleek dat het geluidsignaal afleidend was voor de respondent, omdat hij vaker zinnen van de filminformatie overnieuw moest lezen waardoor het kiezen langer duurde. Het lichtsignaal was helaas niet goed testbaar in de gekozen setting, omdat er in de omgeving veel licht aanwezig was en de lichttransitie niet goed zichtbaar was. Voor de volgende keer zouden we de lichttransities beter in een donkerdere ruimte kunnen testen of het licht moeten vergroten door een ombouw te maken waarin het ligt groter wordt. 
+
+Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
+
+
+
+
+
+
+
