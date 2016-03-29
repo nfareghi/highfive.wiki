@@ -61,3 +61,8 @@ Deadline:
 
 # ANALYSE
 ### #29 Theory of Mind & Sociale Intelligentie 
+
+Zie individuele blog:    
+[Isa](https://github.com/nfareghi/highfive/wiki/Isa)   
+[Valerie](https://github.com/nfareghi/highfive/wiki/Valerie)   
+[Nina](https://github.com/nfareghi/highfive/wiki/Nina)  
