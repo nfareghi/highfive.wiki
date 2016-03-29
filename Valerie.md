@@ -197,9 +197,16 @@ There is a gap between an object and a computer's ability to sense and describe 
 Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door geautomatiseerde mechanismen kunnen worden toegewezen of die anderszins ingebouwd zijn in de opslagformaat. De presentatie van het object kan makkelijk worden geïnterpreteerd en begrepen wat het object betekent. De semantische gap kan daarom het best aan de communicatieve aspecten worden gekoppeld. 
 De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal is.  
 
-# Week 4
-## ANALYSE FASE
-**Theory of Mind**
+# Week 5
+
+## ANALYSE
+### #29 Theory of Mind & Sociale Intelligentie
+
+**Reflecteer op de volgende vragen in je persoonlijke Labjournaal:**   
+**1. Waarom is het van belang om kennis te hebben over ToM?**   
+**2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**     
+**3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**   
+**4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**   
 
 Autisme (niet goed kunnen lezen van sociale interacties) hangt samen met theory of mind, omdat er bij hun iets sociaals ontbreekt. 
 
