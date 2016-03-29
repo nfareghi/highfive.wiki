@@ -77,13 +77,13 @@ Indien de keuze veranderd is worden beide trailers getoond. De trailer die de me
 # Analyseren week 2: 
 ### #14 Perceptie versus cognitie
 
-**1.	Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  **
+**1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
 Het is van belang om dingen te kunnen verklaren, zoals onderzoeks-/test resultaten. Daarnaast kan je cognitieve functies aanspreken om aan te sturen op een  bepaald resultaat.   
 
-**2.	Is er een analogie met User Interface Design?  **
+**2. Is er een analogie met User Interface Design?**
 Je kan verklaren en voorspellen hoe een gebruiker reageert en om gaat met een interface.  
 
-**3.	Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen onbelangrijkheid m.b.t. CMD? B.v. hoe verhoudt cognitie zicht tot zoiets als Product Design.**       
+**3. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen onbelangrijkheid m.b.t. CMD? B.v. hoe verhoudt cognitie zicht tot zoiets als Product Design.**       
 Waarnemen, denken, stemming, bewegen, spraak, proeven, fysiek.       
 Voor CMD zijn dit de belangrijkste cognitieve functies, omdat deze functies de gebruiker beïnvloeden tijdens het gebruiken van een multimedia product. Bijvoorbeeld hoe zij zich erbij voelen, hoe goed zij er mee om kunnen gaan en wat de impact er van is. Bij product design gaat het om een fysiek tastbaar product, cognitieve functies als de zintuigen spelen hier een belangrijke rol in. Bijvoorbeeld hoe voelt of ruikt een product, deze factoren beïnvloeden het gevoel dat iemand bij het product heeft. 
 
