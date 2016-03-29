@@ -24,6 +24,7 @@ We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker
 # TEST
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
 
+
 **The Scientific Method:**
 https://www.youtube.com/watch?v=tUP8rFWzVt4
 
@@ -33,7 +34,7 @@ _Hypothesis:_ Veronderstelling
 
 _Experiment:_ Testen en analyseren  
 
-_Resultaten: _Analyseer de resultaten en trek conclusies  
+_Resultaten:_ Analyseer de resultaten en trek conclusies  
 
 **Onderzoekfases (Katerina Schreben):**
 https://www.youtube.com/watch?v=46R7Tnz0Fno
@@ -61,18 +62,13 @@ Wat gaat er reageren op die verandering?
 CV: gecontroleerde variabelen (contant)  
 Welke andere variabelen kunnen meespelen in het experiment? Variabelen starten op een gelijk punt.
 
-Standaard
-
-Opzettelijk veranderen
-
-effect
-
 **Kijk deze twee filmpjes;**
 We hebben de filmpjes 'The scientific method' en 'Test your hypothesis' bekeken (zie verhaal issue #9)
 
 **Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment**
 
 Hypothese: "Is menselijke besturing beter dan zelfsturing van de Q Edison?
+
 
 Test 1 & 2: menselijke besturing
 
