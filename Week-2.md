@@ -14,6 +14,31 @@ De gebruiker wil film kijken en start Netflix op. Dit keer wordt de gebruiker zo
 # PROTOTYPE
 ### #12 Arduino vs. Q Edison   
 
+**Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino**
+
+Zie filmpje
+
+**Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.**  
+- In beide codes een tijd instellen, zodat ze op exact het zelfde moment geactiveerd worden. Er dient evenveel tijd te zitten tussen de momenten van activatie. 
+- Beide apparaten laten reageren op geluid. Bijvoorbeeld wanneer men klapt gaat het licht aan, hierdoor starten ze tegelijk met branden. 
+-  Beide laten reageren op licht, zodra het licht uitgaat gaan beide apparaten aan. Hierdoor reageren ze beide op hetzelfde moment. 
+
+**Wat zijn de verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomst.**
+
+_Overeenkomsten:_  
+- Beide apparaten kunnen geprogrammeerd worden doormiddel van software.   
+- Beide apparaten maken gebruik van sensoren.   
+- Beide apparaten registreren activiteiten in hun omgeving.   
+
+_Verschillen:_  
+- Een Arduino kan worden uitgebreid met extra sensoren. Omdat er niks ingebouwd is.  
+- De Q Edison heeft wielen, waardoor deze gelijk mobiel is.   
+- Bij een Arduino dient men eerst zelf alles aan te sluiten, om vervolgend te coderen. Bij een Q Edison kan men direct beginnen met het installeren van software. 
+
+**In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?**  
+De Q Edison zullen wij gebruiken voor simpele basis testjes. Wanner wij een beter beeld hebben van waar we heen willen, kunnen wij Arduino gebruiken voor tests met specifieke sensoren. Onze voorkeur gaat uit naar de Arduino, omdat hier meer sensoren voor beschikbaar zijn. 
+
+
 # TEST
 ### #16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop   
 https://www.dropbox.com/s/xn2wotedl03z8cl/DSC_0810.JPG?dl=0    
