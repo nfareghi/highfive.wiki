@@ -1,5 +1,6 @@
 # Week 1
 ## ONTWERPFASE
+### #3 ontwerpuitdagingen, vragen, testontwerp 
 
 **Brainstormen voor problematische overgangen:**
 
@@ -25,6 +26,8 @@ Geen geld -> veel geld hebben
 Baby -> tiener   
 
 ## PROTOTYPE
+### #5 werken testen met Q Edison 
+
 1: In welke situatie zoek je op regisseur?   
 2: Is je keuze afhankelijk van de ondertiteling?   
 3: Hoe beïnvloed het design van de filmcover jouw?   
@@ -46,8 +49,8 @@ Baby -> tiener
 19: Wat biedt een serie meer dan een film?     
 20: Kijk je meerdere series tegelijk, waarom wel/niet?
 
-## ANALYSEFASE
-## Toepasselijkheid van menselijke maat op drones #7
+## ANALYSE
+### #7 Toepasselijkheid van menselijke maat op drones
 
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**   
 Gevoel   
@@ -68,7 +71,8 @@ Perceptie is het interpreteren van geregistreerde prikkels Gewaarwording is sens
 
 
 # Week 2
-## ONTWERPFASE
+## ONTWERP
+### #18 Probleem opdelen 
 
 **Beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.**   
 Het doel is: de perfecte film vinden.   
@@ -94,7 +98,7 @@ Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en g
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
 
 ## PROTOTYPEN
-**Arduino vs. Q Edison #12**  
+### #12 Arduino vs. Q Edison 
 
 Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.    
 - 
@@ -138,14 +142,14 @@ Ja, op het gebied van waarnemen kun je een FILTER hebben op je cognitieve functi
 
 # Week 3
 ## ONTWERPFASE
-**Vul het vacuum #25**
+### #25 Vul het vacuum
 
 Ik koos IoT producht Philips Hue. Philips Hue is een innovatief draadloos verlichtingssysteem en bestaat uit Hue lampen en een bridge. Philips Hue bestuur je met de Hue app, waarin je zelf het licht kunt instellen. Philips Hue zorgt voor verrassende lichtbelevingen die je gemoedstoestand, gevoel en verbeelding verrijken. Je kunt zelf een comfortabele sfeer creëren met warm zonlicht of koel daglicht. Voor extra effecten kun je de app synchroniseren met jouw muziek, televisieprogramma's of games. Zo kun je elke beat van uw favoriete liedje laten oplichten. Door te synchroniseren met je televisieprogramma kun je de hele ruimte betrekken bij uw kijkervaring. 
 
 Deze lichtbeleving verhoudt zich tot ons concept, omdat je keuze van een film grotendeels afhangt van sfeer en kleur van de omgeving. Deze bepalen namelijk je gevoel en stemming. Binnen ons concept hangt het genre en filmkeuze af van je stemming. De sferen en kleuren zouden we kunnen koppelen aan filmgenres, zodat je zelf kunt aangeven welke sfeer je wilt en dat je op basis daarvan gerelateerde films krijgt. De Philips Hue lampen zouden we kunnen koppelen aan laatst geluisterde muziek en een hartslag- en temperatuurmeter, zodat het licht/sfeer je stemming kan weergeven. Vervolgens zou je zelf je tussen sferen kunnen switchen en er eentje kunt kiezen waar je zin in hebt (stemming beïnvloeden). 
 
 ## PROTOTYPEN
-**Sensor, open u! #27**
+### #27 Sensor, open u! 
 
 De _**LDR sensor**_ heb ik werkend gemaakt. De LDR sensor kan het licht meten. Als het licht boven een bepaalde waarde komt, zal het lampje uitgaan. 
 
