@@ -1,5 +1,5 @@
 # ONTWERP
-### #25 Vul het vacuum
+### #25 Vul het vacuum - individueel  
 
 # PROTOTYPE
 ### #27 sensor, open u! - individueel   
