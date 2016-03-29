@@ -21,6 +21,41 @@ We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker
 # PROTOTYPE
 ### #5 werken testen met Q Edison
 
+**Wat kan hij zoal?**
+Een Q Edision kan dingen uit de omgeving registreren. Met behulp van de sensoren kan er geluid, obstakels, licht en lijnen geregistreerd worden. 
+
+**Welke zintuigen heeft een Q Edison?**  
+Een Q Edison heeft sensoren die horen en zien. 
+
+**Welke actuatoren? (efferent, outputs)**  
+Een Q Edison beschikt over een infrarood lezer, hierdoor kan de omgeving worden geregistreerd en kan er op gereageerd worden. De Q Edison kan rijden, dit wordt aangestuurd door een motortje. De Q Edison heeft 2 red leds, hier kan een signaal mee worden afgegeven. En een Q Edison beschikt over een speaker die geluiden kan afspelen. 
+
+**Hoe kan ik programmeren?**  
+De Q Edison kan worden geprogrammeerd middels barcodes die je kunt uitprinten, door de Q Edison de code te laten scannen leert hij een taak uit te voeren. Daarnaast kunnen er doormiddel van een programma taken worden geprogarmeerd in de software.
+
+**Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?** 
+1. Aandacht trekken  
+2. Negeren  
+3. Irriteren  
+4. Lachen  
+5. Enthousiasmeren  
+6. Interactie   
+7. Kijken  
+8. Luisteren  
+9. Verbazen  
+10. Focussen  
+11. Opwekken  
+12. Nieuwsgierigheid  
+13. Handgebaren (klappen)  
+14. Zenuwachtigheid     
+15. Boos  
+
+**Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison? **
+- Voelen  
+- Zien  
+- Horen  
+
+
 # TEST
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
 
