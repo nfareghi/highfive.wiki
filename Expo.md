@@ -2,21 +2,15 @@ Op dinsdag 5 april 2016 is de Expo van UbiPschy. Bij deze expo is het de bedoeli
 Het donker maken door een grote doos te gebruiken waarin we de test gaan uitvoeren. Dit gaan we doen door ons product daar in te plaatsen.  
 
 **Concept naam**    
-Verlicht. 
+Verlicht.  
 Verlicht staat voor ons
 
 **Logo**   
 [Bekijk ons logo hier](https://www.dropbox.com/s/zedjzxz255557vc/Verlicht_logo.eps?dl=0)
 Het logo is ontworpen door Valerie, in samenwerking met Isa.
 
-**Concept**   
-Allen. Valerie heeft het beschreven.  
-
 **Conceptposter**   
 Isa
-
-**Ontwerpuitdaging**
-Wij weten vaak niet welke film we willen kijken. We besteden veel tijd aan het zoeken naar de juiste film door een beetje door netflix te scrollen. Dit is voor ons een probleem omdat we deze tijd beter kunnen spenderen aan het kijken van de film. Hoe kunnen wij dit makkelijker maken? Hoe kiezen mensen een film uit en waarom?
 
 **Doelgroep omschrijving**
 De doelgroep bestaat uit Netflix- en popcorntime gebruikers, die moeite hebben met het kiezen
