@@ -169,7 +169,7 @@ De LDR (Light Dependent Resistor) is een variabele weerstand die wordt beïnvloe
 Een andere sensor gebruiken of een andere technische opstellen toepassen
 
 ## TEST
-#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service   
+### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service   
 _Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is._
 Het gecontroleerde experiment is uitgevoerd in een rumoerige ruimte op een bank met een tafel. De rumoerige ruimte was achteraf geen goede keuze, omdat het erg afleidend was en wij niet goed konden verstaan wat de testpersoon(en) zeiden, er was sprake van ruis overload.  
 Ik was verantwoordelijk voor het verzorgen van PopcornTime en het bijhouden van de tijd. Na de test stelden we nog een aantal vragen om een verklaring te krijgen van het vertoonde gedrag en gemaakte keuzes.
