@@ -1,7 +1,7 @@
 # ONTWERP  
 ### #33 stip aan de horizon 1   
 
-## Zeven abilities van een enchanted object  
+**Zeven abilities van een enchanted object**  
 Ons concept is een enchanted object, omdat de technologie verder gaat dan apps, het concept wordt toegepast in objecten die in het dagelijks leven gebruikt worden. Namelijk een lamp.   
 
 Ons concept voldoet aan ‘glanceability’, dit omdat de informatie die wordt overgebracht wordt gelimiteerd naar enkel een licht- en geluidsignaal. Er worden geen overbodige details getoont. Hierdoor wordt de cognitieve lading zo minimaal mogelijk, waardoor men snel een beslissing voor een film kan maken.   
@@ -19,7 +19,7 @@ De ‘usability’ voor ons concept is vereenvoudigd. Men hoeft het product enke
 Ons product is ‘loveable’ omdat men met het concept wordt geholpen in het maken van beslissingen. Het product wordt dagelijks gebruikt en neemt daarmee ook dagelijkse frustraties weg.   
 
   
-## Ladder of enchantment    
+**Ladder of enchantment**    
 Het concept voldoet aan augmentation, omdat het product data verzameld. Het product registreert hoe lang de gebruiker doet over het maken van een keuze. Aan de hand van deze data wordt er een algoritme opgesteld, wat ervoor zorgt dat de tijden tussen de licht transitie wordt aangepast aan de gebruiker.   
   
 Het concept is gepersonaliseerd doormiddel van vingerscan. Het product is gekoppeld aan een afstandsbediening, waar vingerafdruk herkenning op zit. Doormiddel van de vingerafdruk wordt het juiste algoritme ingesteld. Hierdoor kan men in zijn/haar eigen tempo het keuzeproces doorlopen.   
