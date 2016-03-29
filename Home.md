@@ -1,4 +1,5 @@
 Hi, wij zijn team Highfive. 
+
 Team High five bestaat uit drie enthousiaste meiden:
 - Isa van der Brugge 0883812
 - Valerie Zuijdgeest 0877411
