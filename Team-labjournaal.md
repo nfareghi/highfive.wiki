@@ -72,7 +72,7 @@ In iedere testopstelling krijgt de respondent 3 filmkeuzes voorgelegd, afhankeli
 **Testopstelling 1**  
 De eerste test is om een ‘0 meting’ te doen. Hoe verloopt het keuzeproces zonder dat de respondent prikkels vanuit de omgeving ervaart. In deze testopstelling wordt de gebruiker niet blootgesteld aan prikkels van buitenaf, er worden enkel keuzes voorgelegd. 
 
-**Testopstelling 2**
+**Testopstelling 2**  
 In de tweede test krijgt de respondent in dezelfde testomgeving, prikkels die door ons geregisseerd worden. Deze prikkels bestaan uit geluidsprikkels, die iedere minuut een sein geven. Dit sein heeft als doeleinde dat de respondent zich bewust wordt van de tijdsduur van het keuzeproces. Deze test moet aantonen wat de impact van bewustwording van tijdsdruk op de respondent is. Aan de hand van observatie van de uitdrukking en houding van de respondent kunnen wij de impact zien. Daarnaast kunnen wij meten of de gebruiker in deze testopstelling sneller een film keuze kan maken dan in de voorgaande testopstelling. 
 
 In deze testopstelling is het patroon van de gebruiker hetgeen dat wij opzettelijk veranderen, dit is de independent variable (IV). De dependent variable is de respondent, omdat de independent variable van invloed zijn op de respondent. In deze testopstelling is er een extra gecontroleerde variabele, namelijk de tijdsspan die er tussen de prikkels zit.
@@ -97,7 +97,7 @@ In alle drie de testopstellingen communiceert de testpersoon zijn gedachtes en g
 **Gecontroleerd experiment uitvoering**  
 Het gecontroleerde experiment is uitgevoerd in een rustige ruimte waar een tafel en een stoel aanwezig waren. Dit zodat de testpersoon zich in een comfortabele setting bevindt, zodat het past binnen de context van gebruik. Daarnaast was de tafel functioneel voor het neerleggen van de films. Per ronde hebben we drie films geselecteerd vanuit hetzelfde genre. Per ronde hebben wij daarom drie films op tafel neergelegd. Nina was verantwoordelijk voor het regelen van het geluid en Arduino. Valerie was verantwoordelijk voor het vastleggen van het experiment middels video opnames. Isa hield per testronde bij hoelang het keuzeproces van de testpersoon duurde. 
 
-**Hypothese testen/ conclusie**
+**Hypothese testen/ conclusie**  
 Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. De conclusies die wij kunnen trekken aan de hand van het experiment is, dat geluid en lichttransities het keuzeprocessen wel degelijk beïnvloeden. De respondent irriteerde zich aan het geluidsignaal en maakte daarom sneller een keuze om van het geluid af te zijn. Ook bleek dat het geluidsignaal afleidend was voor de respondent, omdat hij vaker zinnen van de filminformatie overnieuw moest lezen waardoor het kiezen langer duurde. Het lichtsignaal was helaas niet goed testbaar in de gekozen setting, omdat er in de omgeving veel licht aanwezig was en de lichttransitie niet goed zichtbaar was. Voor de volgende keer zouden we de lichttransities beter in een donkerdere ruimte kunnen testen of het licht moeten vergroten door een ombouw te maken waarin het ligt groter wordt. 
 
 Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
