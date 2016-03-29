@@ -10,7 +10,7 @@
 ### #7 Toepasselijkheid van menselijke maat op drones
 
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) 
--elke student ten minste vijf**
+-elke student ten minste vijf**   
 Gevoel  
 Emoties  
 Pijn  
@@ -27,7 +27,7 @@ Geen mentale ruimte
 Besluit nemen  
 Proeven    
 
-**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**   
 Horen    
 Fysieke ruimte  
 Autonoom 
