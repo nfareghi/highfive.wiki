@@ -2,7 +2,7 @@
 ### #25 Vul het vacuum
 
 # PROTOTYPE
-### #27 sensor, open u!
+### #27 sensor, open u! - individueel   
 
 # TEST
 ### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service  
