@@ -7,7 +7,7 @@
 4.	dependant variable  
 5.	constant variable  
 
-Zie visualisatie
+[Zie visualisatie](https://www.dropbox.com/s/tgc2peuyug3oli9/IMG-20160302-WA0002.jpg?dl=0)
 
 **Hypothese**     
 Ons concept gaat over de transitie van ‘film kiezen’ naar ‘film kijken’. Binnen dit concept stellen wij de volgende hypothese: “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. 
