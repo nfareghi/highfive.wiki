@@ -2,15 +2,15 @@
 ### #3 Ontwerpuitdagingen, vragen, testontwerp
 
 
-**Ontwerpuitdaging**
+**Ontwerpuitdaging**  
 Wij weten vaak niet welke film we willen kijken. We besteden veel tijd aan het zoeken naar de juiste film door een beetje door netflix te scrollen. Dit is voor ons een probleem omdat we deze tijd beter kunnen spenderen aan het kijken van de film. Hoe kunnen wij dit makkelijker maken? Hoe kiezen mensen een film uit en waarom?
 
-**Doelgroep**
+**Doelgroep**  
 De doelgroep bestaat hier uit gebruikers van programma's Netflix en Popcorn time die daarop films kijken.
 
 We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker maken waardoor ze minder tijd besteden aan het zoeken en meer tijd besteden aan het kijken.
 
-**Vragen**
+**Vragen**  
 1: Hoelang doe je erover om een film te kiezen? 2: Wat beïnvloed je keuze voor een specifieke film? 3: Op wat voor momenten of gelegenheden kijk je een film? 4: In hoeverre beïnvloed het gezelschap je filmkeuze? 5: Wat vind je lastig bij het kiezen van een film? 6: Wat valt je op tijdens het kiezen van een film? 7: Hoe ga je om met recensies en aanbevelingen? 8: Hoe vaak maak je gebruik van Netflix/Popcorntime? 9: Wat vind je prettig aan Netflix? 10: Wat vind je prettig aan Popcorntime? 11: Wat vind je minder prettig aan Netflix? 12: Wat vind je minder prettig aan Popcorntime? 13: Wat trekt je aandacht? 14: Wat zijn je zoekcriteria? 15: Beïnvloed je gemoedstoestand je filmkeuze? 16: Beïnvloed de film je gemoedstoestand? 17: In wat voor omgeving/setting kijk je een film? 18: Wat mag niet ontbreken tijdens het kijken van een film? 19: In welke situatie zoek je op titel? 20: In welke situatie zoek je op acteur/actrice?
 
 21: In welke situatie zoek je op regisseur? 22: Is je keuze afhankelijk van de ondertiteling? 23: Hoe beïnvloed het design van de filmcover jouw? 24: Hoe zou je je films het liefst gesorteerd willen zien? (bijv. populariteit, speelduur) 25: Kijk je van tevoren wat de speelduur is? 26: Let je op hoe recent de film is? Waarom? 27: Aan wie vraag je het liefst advies voor films? Waarom? 28: Wanneer kun je geen keuze maken? wanneer wel? 29: Hoe zou je het vinden als iemand anders een keuze voor je maakt? 30: Hoe uit je emotie zich wanneer er bepaalde gebeurtenissen voordoen in een film? 31: Welke criteria ontbreekt er nog om op te filteren? 32: Waar let je bij het kiezen van een film in een bioscoop? 33: Bekijk je een trailer voordat je een film kijkt? Waarom? 34: Wat bepaald of een film interessant is voor jou? 35: Op welke manier is het kiezen van een serie anders dan een film? 36: Wat triggert jou om door te kijken? 37: Op basis waarvan kies je een serie uit? 38: Heeft het aantal seizoenen invloed op je keuzes? 39: Wat biedt een serie meer dan een film? 40: Kijk je meerdere series tegelijk, waarom wel/niet?
