@@ -37,5 +37,27 @@ Story-fication komt niet terug in het concept.
 ### #31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service   
 [Ga naar Team Labjournaal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal)
 
+**Plan van aanpak week 06 - 08**  
+
+Maak een plan van Aanpak voor week 06 t/m 08. Toon dit aan de docent.  
+
+**Week 6**  
+Wat: opdrachten aanvullen, laatste test uitvoeren, lab journal aanvullen  
+Wie: Isa, Valerie, Nina  
+Wanneer: dinsdag 22 maart  
+Deadline: woensdag 23 maart  
+  
+**Week 7**  
+Wat: Beginnen aan verslagen  
+Wie: Isa, Valerie, Nina  
+Wanneer:   
+Deadline:   
+  
+**Week 8**  
+Wat: Voorbereiding op expo  
+Wie: Isa, Valerie, Nina  
+Wanneer:   
+Deadline:   
+
 # ANALYSE
 ### #29 Theory of Mind & Sociale Intelligentie 
