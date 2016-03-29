@@ -28,7 +28,7 @@ Besluit nemen
 Proeven    
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
-Horen  
+Horen    
 Fysieke ruimte  
 Autonoom 
 Onthouden  
