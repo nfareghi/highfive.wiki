@@ -101,7 +101,7 @@ Alle multimedia devices die inspelen op de zintuigen, zoals zien, horen, voelen.
 
 
 
-# Ontwerpen week 3
+# Ontwerpen week 3: #25 Vul het vacuum 
 
 Vul het vacuum: Apple Watch
 
@@ -115,8 +115,7 @@ Muziek kan iemand in een stemming brengen. Zo heb je spannende, rustige of juist
 
 De Apple Watch kan een tikje geven bij elke melding, hierdoor krijgt de gebruiker een seintje. Nu wordt dit seintje alleen nog gegeven voor wanneer de gebruiker een notificatie heeft. In de toekomst zou dit seintje ingezet kunnen worden voor ons concept, bijvoorbeeld om de gebruiker alert te maken en te stimuleren. 
 
-## PROTOTYPEN week 3    
-**Sensor, open u! #27**
+## Prototypen week 3: #27 sensor, open u!   
 
 De _**Piezo speaker**_ heb ik werkend gemaakt. Door de code te laden, gaat de speaker aan.
 
