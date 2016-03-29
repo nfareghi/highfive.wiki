@@ -5,8 +5,13 @@
 ### #27 sensor, open u!
 
 # TEST
-### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service
+### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service  
+  
+[Test scenario 1](https://www.dropbox.com/s/k7uzo4m5lcwcoqn/MOV_0889.mp4?dl=0)  
+[Test scenario 1 - vervolg](https://www.dropbox.com/s/nbvs1cbphseojhi/MOV_0890%20%281%29.mp4?dl=0)  
+  
+[Test scenario 2](https://www.dropbox.com/s/9uax9kv5f64mba7/VID_20160322_113117.mp4?dl=0)  
+
 
 # ANALYSE
 ### #23 Communicatie als zuivere vorm van informatiedracht
-
