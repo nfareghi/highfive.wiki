@@ -25,8 +25,18 @@
 ### interviewvragen
 41: Maak je in gezelschap specifiek keuze voor een film/serie? 42: Wat beïnvloed je keuze voor een serie? 43: Kijk je meerdere afleveringen achter elkaar, waarom wel/niet? 44: Beïnvloed je gemoedstoestand je seriekeuze? 45: Wanneer kijk je liever een film dan serie? 46: Wanneer kijk je liever een serie dan film? 47: Wat vind je lastig bij het kiezen van een serie? 48: Wat valt je op tijdens het kiezen van een serie? 49: Wat zou je willen veranderen aan Popcorntime en Netflix? 50: Wat zou je willen behouden aan Popcorntime en Netflix? 51: Hoe ziet je ideale filmplatform eruit? 52: Welke kleuren associeer je met je moods? 53: Waarom kijk je films? 54: Hoelang kun je zonder een film? 55: Wat maakt een film een goede film? 56: In hoeverre wil je betalen om online films te kijken? 57: Waar associeer je 'film kijken' mee? 58: Waar associeer je 'serie kijken' mee? 59: Wat helpt jou over het algemeen om keuzes te maken? 60: Heb je voorkeur voor Netflix of Popcorntime? Waarom?  
 
-### Prototypen  
+### Prototypen    
+
+Waarneembare gedragingen van een Q-edison:  
+Opwekken  
+Nieuwsgierigheid  
+Handgebaren (klappen)  
+Zenuwachtigheid  
+Boos  
+
 ### Testen   
+
+niet van toepassing.
 
 ### Analyseren Toepasselijkheid van menselijke maat op drones #7;  
 **NIET:**  
@@ -70,11 +80,37 @@ Mijn aanname is dat mensen geen film kunnen kiezen door de hoeveelheid films die
 Dit wil testen door een klein aantal films te laten zien en dit te vergelijken met groot aantal films. Misschien staan er bij het kleine aantal films geen enkele film die de persoon leuk vindt en is de persoon nog langer bezig met zoeken.
  
 ### Prototypen  
-### Testen  
+
+Wanneer zou jij voor een Arduino kiezen en waarom?  
+Een arduino zou ik kiezen in situatie wanneer ik iets wil testen waarbij ik meerdere sensoren nodig heb.
+Daarbij gebruik je dat ook als je concrete data terug wil krijgen van het apparaat.   
+
+### Testen   
+
+Ik heb me voor de LoRa workshop ingeschreven omdat ik daar nog niet mee bekend was en daar meer over wilde leren. Ik verwacht hiervan dat ik wat basis informatie over de LoRa krijg en misschien ook te weten komen hoe we de LoRa in ons scenario kunnen gebruiken, als dit mogelijk is. Daarbij lijkt het me ook leuk als ik de kans krijg om zo'n LoRa uit te testen om te kijken hoe het werkt.  
+ 
 ### Analyseren  
 
-Week 3:
-Ontwerpen:
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+Als CMD'er is het belangrijk om te weten over welke cognitieve functies mensen beschikken omdat je dan weet op welke functies je als ontwerper invloed kunt hebben. Je kunt dan dieper inspelen om de achterliggende waarden en gedragingen die bij mensen spelen.  
+  
+Is er een analogie met User Interface Design?
+
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+  
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+  
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+
+
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
+  
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+  
+
+## Week 3:
+## Ontwerpen:
 gebruik van geluid in het concept (beter film kiezen).
 Sifteo cubes - De sifteo cubes worden voornamelijk gebruikt voor spelletjes. Door dit toe te passen op het proces waarbij je films kiest. Door dit spelenderwijs te doen, maakt het het kiesproces leuker en het dwingt je om een film te kiezen. Daarbij is het draadloos en kun je het overal mee naar toe nemen, dus ook als je met mensen film wilt gaan kijken en niet kunt kiezen.
 
@@ -101,4 +137,44 @@ Als het door de knop indrukken ervoor zorgt dat het lampje gaat branden.
 De schakelaar is een button die door een menselijke handeling tot actie wordt gezet. 
 
 **Wat is een alternatief, als je het niet aan de praat krijgt?**     
-Een andere technische opstellen toepassen of meer weerstand ertussen zetten.   
+Een andere technische opstellen toepassen of meer weerstand ertussen zetten. 
+
+## Testen   
+Het experiment dat we hebben uitgevoerd is over het algemeen goed verlopen. We hebben twee testjes gedaan waarbij de respondenten een film moesten kiezen. Het probleem bij deze test was dat de locatie niet echt optimaal was. Er was sprake van veel afleiding waardoor het lastig was voor de respondent om gefocust te blijven op de opdracht.  Bij de tweede test was het ook zo dat de respondenten elkaar al vrij goed kennen waardoor het keuzeproces makkelijker verliep dan we hadden gedacht. Ik had vooral gehoopt dat de twee respondenten in de tweede test met elkaar in discussie zouden gaan over welke film ze wel of niet willen kijken. In plaats daarvan waren ze het heel snel met elkaar eens. Echter was dit wel een hele leerzame ervaring geweest. We hebben hieruit kunnen dat vrouwen met gevoel kiezen en mannen meer rationelere keuzes maken bij het kiezen van een film en daarbij ook vaker binnen een bepaald genre blijven hangen.   
+
+Wat ik denk dat de volgende keer anders moet is dat we een betere ruimte nodig hebben om te testen. Het liefst een ruimte waarin geen geluid of afleiding aanwezig is.   
+
+## Analyse
+
+**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  **  
+Als je kennis hebt over de functies van menselijke communicatie kun je ervoor zorgen dat het ontworpen product past bij de mens omdat je weet hoe je deze bij hen moet overbrengen.  
+Het verschilt per context maar binnen cmd vakgebieden zijn het de mensen die informatie over brengen naar de mens. Interactie designers bijvoorbeeld maar ook concepters, copy writers.   
+ 
+**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?  **
+Het model laat het communicatieproces tussen de zender en ontvanger zien. De boodschap die de zender wil overbrengen wordt bepaald door de situatie, de kanalen(de manier waarop) en ruis en kan dus verschillen met wat de ontvanger interpreteert.   
+
+**Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?  **
+Door rekening te houden met ruis kan men problemen met een prima product vermijden. Als men telefoneert in een drukke omgeving, krijgt de persoon aan de andere kant van de lijn de boodschap nauwelijks over en kan dit verkeerd verstaan. Door in een rustige omgeving te bellen, is de kans dat de persoon de boodschap goed verstaat veel groter. Een ander voorbeeld is wat wij hebben bij Ubipsych. De informatie wordt op een rumoerige plek gedeeld en door paniek en onrust, komt deze informatie niet goed over bij de studenten die het vak volgen waardoor deze geïrriteerd raken omdat ze niet weten wat ze uiteindelijk moeten opleveren.
+
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+## Week 5:  
+## Ontwerpen:  
+N.v.t.  
+  
+## Prototypen:  
+N.V.T.  
+
+## Testen:  
+  
+Voor onze tweede test hebben we gebruik gemaakt van de arduino om de testomgeving te manipuleren. Zo hebben we geprobeerd om de keuzes van de respondent te beinvloeden door middel van lichten die hem mogelijk een vorm van druk zouden geven. Dit hebben we gedaan door filmcovers uit te printen waarbij de beschrijving op de achterkant stond. De respondent las dit en maakt op basis daarvan een keuze, dit wordt getimed. Dit hebben we nog twee keer uitgevoerd, een keer met geluid en een keer zonder afleidende factoren. Uit de test bleek dat de lichtjes van de arduino in deze context niet fel genoeg waren. De respondent werd vrijwel niet beinvloedt door deze lichtjes maar gaf wel aan dat hij denkt dat het invloed zou hebben als een gehele ruimte die kleur zou hebben. Het geluid werd vervelend gevonden maar stimuleert wel om snellere keuzes te maken zodat men sneller van het geluid af komt.
+De testcontext was dit keer wel wat beter omdat er minder sprake was van afleiding maar de ruimte was alsnog niet geschikt voor de test omdat het te fel was.  
+
+## Analyse:  
+  
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:  
+1. Waarom is het van belang om kennis te hebben over ToM?  
+2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
+3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  
+4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?   
+
