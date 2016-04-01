@@ -17,14 +17,14 @@ We willen het zoeken van de "juiste" film voor dat specifieke moment makkelijker
 
 41: Maak je in gezelschap specifiek keuze voor een film/serie? 42: Wat beïnvloed je keuze voor een serie? 43: Kijk je meerdere afleveringen achter elkaar, waarom wel/niet? 44: Beïnvloed je gemoedstoestand je seriekeuze? 45: Wanneer kijk je liever een film dan serie? 46: Wanneer kijk je liever een serie dan film? 47: Wat vind je lastig bij het kiezen van een serie? 48: Wat valt je op tijdens het kiezen van een serie? 49: Wat zou je willen veranderen aan Popcorntime en Netflix? 50: Wat zou je willen behouden aan Popcorntime en Netflix? 51: Hoe ziet je ideale filmplatform eruit? 52: Welke kleuren associeer je met je moods? 53: Waarom kijk je films? 54: Hoelang kun je zonder een film? 55: Wat maakt een film een goede film? 56: In hoeverre wil je betalen om online films te kijken? 57: Waar associeer je 'film kijken' mee? 58: Waar associeer je 'serie kijken' mee? 59: Wat helpt jou over het algemeen om keuzes te maken? 60: Heb je voorkeur voor Netflix of Popcorntime? Waarom?
 
-**Planning voor dit ontwerpblok**
-Week 1: onderwerp kiezen, kennis maken met Q-Edison 
-Week 2: Arduino regelen, Arduino uitproberen, mogelijkheden onderzoeken
-Week 3: eerste test voorbereiden, labjournal schrijven en test uitvoeren, reflecteren hierop, conclusies schrijven
-Week 5: tweede test voorbereiden, labjournal schrijven en test uitvoeren, reflecteren hierop, conclusies schrijven
-Week 6: theorie toevoegen aan labjournal
-Week 7: workshop volgen, voorbereidingen op de expo treffen, gezamenlijk werken aan het afronden van de labjournal en issues.
-Week 8: expo voorbereiden en op de expo staan
+**Planning voor dit ontwerpblok**   
+Week 1: onderwerp kiezen, kennis maken met Q-Edison    
+Week 2: Arduino regelen, Arduino uitproberen, mogelijkheden onderzoeken    
+Week 3: eerste test voorbereiden, labjournal schrijven en test uitvoeren, reflecteren hierop, conclusies schrijven  
+Week 5: tweede test voorbereiden, labjournal schrijven en test uitvoeren, reflecteren hierop, conclusies schrijven   
+Week 6: theorie toevoegen aan labjournal   
+Week 7: workshop volgen, voorbereidingen op de expo treffen, gezamenlijk werken aan het afronden van de labjournal en issues.   
+Week 8: expo voorbereiden en op de expo staan  
 
 
 # PROTOTYPE
