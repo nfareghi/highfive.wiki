@@ -2,7 +2,7 @@
 ## ONTWERPFASE
 ### #3 ontwerpuitdagingen, vragen, testontwerp 
 
-**Brainstormen voor problematische overgangen:**
+**20 problematische overgangen:**
 
 Smakkende en stinkende mensen -> lekkere geur   
 Lopen over straat -> lastig gevallen worden   
@@ -25,8 +25,7 @@ Direct zijn -> afwachtend
 Geen geld -> veel geld hebben  
 Baby -> tiener   
 
-## PROTOTYPE
-### #5 werken testen met Q Edison 
+**20 vragen aan de doelgroep:**
 
 1: In welke situatie zoek je op regisseur?   
 2: Is je keuze afhankelijk van de ondertiteling?   
@@ -48,6 +47,9 @@ Baby -> tiener
 18: Heeft het aantal seizoenen invloed op je keuzes? 
 19: Wat biedt een serie meer dan een film?     
 20: Kijk je meerdere series tegelijk, waarom wel/niet?
+
+## PROTOTYPE
+### #5 werken testen met Q Edison 
 
 ## TEST
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
