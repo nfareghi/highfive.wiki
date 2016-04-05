@@ -109,6 +109,23 @@ Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakke
 
 Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
 
+Netflix en PopcornTime hebben een breed aanbod maar het kiezen wil niet altijd lukken. Door “Verlicht” wordt dit keuzeproces veel gemakkelijker gemaakt waardoor je een
+film kunt kiezen binnen enkele minuten. Zo houd je meer tijd over om andere films te kijken.
+
+
+DOELGROEP
+Verlicht richt zich op de kijkers van Netflix en Popcorntime die moeite hebben met het kiezen van een film. Verlicht is zowel voor de individuele- als groepsgebruiker. Deze doelgroep ervaart problemen in de besluitvorming. 
+
+
+CONCEPT
+Verlicht speelt in op de besluitvormingsvermogen van de mens. Dit doen wij door de cognitieve functie waarnemen te prikkelen. Dit doen wij aan de hand van licht, wat het zintuig zien prikkelt. De gebruiker neemt het licht waar, maar wordt hier niet zoveel door afgeleid, dan wanneer wij gehoor of geur zouden prikkelen. Hier kiezen wij bewust voor omdat wij men in zijn concentratie willen houden. Doormiddel van prikkels wordt iemand uit zijn ‘ritueel’ gehaald, hiermee spelen wij in op het cognitieve fenomeen autisme. 
+
+Wij creëren bewustwording aan de hand van drie verschillende kleuren licht. Groen, oranje, rood, er is specifiek voor deze kleuren gekozen omdat de betekenis van deze kleuren binnen verschillende kleuren dezelfde betekenis hebben. Rood staat voor gevaar, oranje voor een waarschuwing en groen voor positief. 
+
+
+Aan de hand van de snelheid van je keuzeproces wordt een algoritme gecreëerd waardoor de snelheid van de veranderende kleuren worden aangepast. Doordat men wordt beïnvloedt door de momenten waarop het licht verandert, kan men sneller een keuze maken. Men wordt bewust gemaakt van de fase waarin hij/zij zich bevindt binnen het keuzeproces door de lichttransities.
+
+
 
 
 
