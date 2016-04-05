@@ -107,6 +107,8 @@ Het gecontroleerde experiment is uitgevoerd in een rustige ruimte waar een tafel
 **Hypothese testen/ conclusie**  
 Onze geformuleerde hypothese was: “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”. De conclusies die wij kunnen trekken aan de hand van het experiment is, dat geluid en lichttransities het keuzeprocessen wel degelijk beïnvloeden. De respondent irriteerde zich aan het geluidsignaal en maakte daarom sneller een keuze om van het geluid af te zijn. Ook bleek dat het geluidsignaal afleidend was voor de respondent, omdat hij vaker zinnen van de filminformatie overnieuw moest lezen waardoor het kiezen langer duurde. Het lichtsignaal was helaas niet goed testbaar in de gekozen setting, omdat er in de omgeving veel licht aanwezig was en de lichttransitie niet goed zichtbaar was. Voor de volgende keer zouden we de lichttransities beter in een donkerdere ruimte kunnen testen of het licht moeten vergroten door een ombouw te maken waarin het ligt groter wordt. 
 
+# Conceptomschrijving
+
 Daarnaast was het voorleggen van drie films per testronde te weinig om een goede weergave te krijgen van het keuzeproces. De tijd tussen de lichttransities waren te ruim geprogrammeerd, waardoor er al een filmkeuze was gemaakt binnen de groene fase. 
 
 Netflix en PopcornTime hebben een breed aanbod maar het kiezen wil niet altijd lukken. Door “Verlicht” wordt dit keuzeproces veel gemakkelijker gemaakt waardoor je een
