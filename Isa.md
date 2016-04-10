@@ -44,21 +44,22 @@ https://github.com/nfareghi/highfive/wiki/Week-1
 ## Analyseren week 1: 
 ### #7 Toepasselijkheid van menselijke maat op drones
 
-Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
 Ruiken  
 Balans  
 Positie  
 Motoriek  
 Denken  
 
-beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 Rekenen  
 Meten  
 Patronen herkennen  
 Bewegen  
 Gesplitste sensoren  
 
-welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet? Emoties
+**Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?** 
+Emoties
 Zien  
 Perceptie  
 Patronen herkennen/onthouden  
@@ -213,6 +214,6 @@ False Belief Tasks, ToM Stories, Mind in Eye (Interpretation), Tasks Heider-Simm
 
 **3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**  Onder gaze verstaan we oogbewegingen & blikrichting / kijkrichting. Voor een chimpansee is dit niet relevant omdat de chimpansee er niet bewust van is dat iemand hem aankijkt. De chimpansee geeft er niet om dat een ander bewustzijn heeft. 
 
-**4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. **Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
+**4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**
 Wanneer ToM niet volledig ontwikkeld is kan men alsnog sociaal intelligent zijn. 
 
