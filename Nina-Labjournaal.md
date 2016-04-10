@@ -18,9 +18,13 @@ Bij analyseren hebben we het gehad over menselijke maat, een begrip waar ik niks
   
 # Les 3 - 16 februari 2016    
   
-## Ontwerpen    
+## Ontwerpen     
+  
+Bij de ontwerples hebben we een beginsituatie en een eindsituatie uitgeschreven zodat we inzicht konden krijgen in wat het doel van onze ontwerpoplossing zou zijn. Daarbij hebben we per persoon ook een state activity diagram gemaakt. Mijn state activity diagram is te vinden op mijn persoonlijke wiki en was bedoeld om mij inzicht te geven in wat de gebruiker doorloopt bij het kiezen van een film. Ik vond dat dit een goede manier was om inzicht te krijgen op welke plaats wij een ontwerp zouden kunnen maken die als oplossing kan werken.    
 
-## Prototypen    
+## Prototypen      
+
+
 
 # Les 4 - 17 februari 2016          
 
