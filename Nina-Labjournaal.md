@@ -40,9 +40,11 @@ Bij het analyseren kregen we veel theorie over het cognitief model en het mentaa
   
 ## Ontwerpen  
 
-
+Tijdens deze les hebben we gezamenlijk gekeken naar de periodieke tabel van enchanted objects en hebben daar elk 1 object van gekozen om te onderzoeken en te kijken hoe dit verhoudt tot ons concept. Ik heb tijdens deze les gekeken naar Sifteo Cubes, een object dat op dit moment nog niet veel te maken heeft met ons concept. Het object bestaat uit verschillende blokjes en wordt vaak gebruikt voor spelletjes. Zo zou dit bij ons concept gebruikt kunnen worden om spelenderwijs tot een filmkeuze te komen. Het zorgt er namelijk voor dat het keuzeproces leuker wordt en het dwingt je uiteindelijk om een film te kiezen. Daarbij is het ook nog eens draadloos waardoor je het overal mee naar toe kunt nemen en het dus ook bij vrienden thuis kunt doen. Ik heb ook gekeken hoe hier in de toekomst mee gewerkt kan worden. Zo zou een blokje al genoeg kunnen zijn om iemand te helpen met het kiezen van een film door bijvoorbeeld alleen van kleur te veranderen over door een timer na te bootsen. Deze les leerde me op een andere manier kijken naar objecten waar je normaal gezien niet mee zou werken en hoe je deze kunt toepassen op je huidige concept. 
   
 ## Protoypen  
+
+Dit was de eerste les waarbij we de arduino echt mee hadden en waarmee ik daadwerkelijk heb kunnen werken. In deze les hebben we elk een sensor uit geprobeerd en gekeken wat deze kan. Omdat ik zelf nog niet wist hoe een arduino echt werkte, heb ik voorbeelden gezocht op 123 circuits waarop online voorbeelden van arduino 'installaties' te vinden zijn. Ik wilde een schakelaar uittesten dus heb op de site een voorbeeld gezocht en heb dit nagebouwd. Uiteindelijk merkte ik dat het niet werkte dus heb ik uitleg gevraagd en na een korte uitleg over de arduino begreep ik dat het een grote serie schakeling is en dat het dus ook ergens terug gekoppeld moest worden aan een arduino. Toen ik dit eenmaal had gedaan kon je de schakelaar indrukken en ging het led lampje, dat eraan zat gekoppeld, aan en weer uit als je het weer indrukte. 
   
 # Les 6 - 2 maart 2016          
   
