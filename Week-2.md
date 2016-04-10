@@ -16,6 +16,21 @@ De gebruiker wil film kijken en start Netflix op. Dit keer wordt de gebruiker zo
 
 **Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino**
 
+De code voor een knipperend lampje:  
+  
+// the setup function runs once when you press reset or power the board  
+void setup() {  
+  // initialize digital pin 13 as an output.  
+  pinMode(13, OUTPUT);  
+}  
+  
+// the loop function runs over and over again forever  
+void loop() {  
+  digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)  
+  delay(1000);              // wait for a second  
+              // wait for a second  
+}  
+  
 [Zie filmpje](https://www.dropbox.com/s/pktxfsnixyk7f04/MOV_0829.mp4?dl=0)
 
 **Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.**  
