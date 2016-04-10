@@ -170,16 +170,16 @@ https://github.com/nfareghi/highfive/wiki/Team-labjournaal
 ## Analyse week 3: 
 ### #23 Communicatie als zuivere vorm van informatiedracht
 
-_Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_
+_Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_  
 Communicatie zorgt voor controle, geeft je een identiteit, maakt sociale interactie mogelijk en draagt bij aan emotionele expressies. Deze functies zijn voor de mens van groot belang, om hier mee om te gaan is het belangrijk kennis te hebben over deze functies. Vakgebieden waarin de mens centraal staat, zoals de zorg of ontwerpen houden zich bezig met communicatie.  Een ontwerper is bezig met het communiceren van een boodschap, met een emotionele expressie, een eigen identiteit en stuurt misschien wel aan op sociale interactie middels het ontwerp. 
 
-_Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_
+_Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_  
 Het zender-ontvanger model houdt in dat men een boodschap stuurt, door een kanaal, deze boodschap wordt gedecodeerd en geïnterpreteerd. Het signaal-ruis model toont wat er mis kan gaan in het zenden en ontvangen van een boodschap. Verschillende vormen ruis kunnen hieraan ten grondslag liggen. Door ruis in het signaal kan de boodschap geïnterpreteerd worden of niet overkomen. 
 
-_Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_
+_Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_  
 Het concept ruis biedt mogelijkheden om op in te spelen als CMD’er. Je moet er rekening mee houden dat iemand ruis ervaart tijdens het gebruiken van media. Daarnaast kan de ruis een uitgangspunt zijn voor een concept, bijvoorbeeld wanneer iemand psychologische ruis ervaart, kan men misschien wel middels een multimediaal product geholpen worden. 
 
-_Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA._
+_Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA._  
 De semantic gap van multimedia heeft te maken met de communicatie tussen mens en computer. De computer decodeerd communicatie op een andere manier dan een mens. 
 De sensory gap van multimedia is dat een computer enkel iets kan registreren, een mens kan hier een perceptie over hebben. Deze gaps maken dat de mens en computer (waarschijnlijk) nooit op dezelfde manier zullen communiceren.
 
