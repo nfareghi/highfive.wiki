@@ -222,6 +222,18 @@ De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal i
 
 # Week 5
 
+## ONTWERP
+### #33 stip aan de horizon 1   
+
+https://github.com/nfareghi/highfive/wiki/Week-5 
+
+
+## PROTOTYPE
+### #35 arduino - pc interface #35   
+
+Deze opdracht is niet van toepassing
+
+
 ## ANALYSE
 ### #29 Theory of Mind & Sociale Intelligentie
 
@@ -231,6 +243,7 @@ De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal i
 **3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**   
 **4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**   
 
+**Aantekeningen Theory of Mind**
 Autisme (niet goed kunnen lezen van sociale interacties) hangt samen met theory of mind, omdat er bij hun iets sociaals ontbreekt. 
 
 Theory of mind = een psychologisch model voor ‘de menselijke maat’, is in een innerlijke behoefte van sociale factoren. 
@@ -264,7 +277,3 @@ De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Pe
 
 Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
 
-## PROTOTYPE
-### #35 arduino - pc interface #35
-
-Deze opdracht is niet van toepassing
