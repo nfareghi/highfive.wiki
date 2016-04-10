@@ -24,19 +24,23 @@ Bij de ontwerples hebben we een beginsituatie en een eindsituatie uitgeschreven 
 
 ## Prototypen      
   
-In de leze hebben we gekeken naar de verschillen tussen de arduino en de q-edison. Omdat we deze les geen arduino mee hadden, hebben we gebruik gemaakt van een online arduino. Ik begreep in het begin niks van die arduino en wist niet zo goed wat ik er mee moest omdat we nog geen enkele uitleg over dat ding hadden gekregen. Na een korte uitleg kwam ik erachter dat arduino een prototyping tool is waarmee je veel meer kan dan alleen met een q-edison. Het was overduidelijk ook veel bruikbaarder voor ons concept omdat we hiermee met sensoren konden experimenten terwijl een q-edison vrij gelimiteerd is. 
-
-
-
-# Les 4 - 17 februari 2016          
+In de leze hebben we gekeken naar de verschillen tussen de arduino en de q-edison. Omdat we deze les geen arduino mee hadden, hebben we gebruik gemaakt van een online arduino. Ik begreep in het begin niks van die arduino en wist niet zo goed wat ik er mee moest omdat we nog geen enkele uitleg over dat ding hadden gekregen. Na een korte uitleg kwam ik erachter dat arduino een prototyping tool is waarmee je veel meer kan dan alleen met een q-edison. Het was overduidelijk ook veel bruikbaarder voor ons concept omdat we hiermee met sensoren konden experimenten terwijl een q-edison vrij gelimiteerd is. Voor kleine experimenten waarbij er geen uitgebreide sensoren nodig zijn, kan de q-edison wel van pas komen maar wij hebben besloten om met de arduino verder te gaan ondanks dat we er geen ervaring mee hebben.   
+  
+# Les 4 - 17 februari 2016            
 
 ## Testen    
 
+In deze les hebben we een testopzet geschetst. We hebben eerst besproken wat we wilden bereiken met de eerste test en hebben asl volgt gekeken welke materialen we hiervoor nodig hadden. Zo hebben we besloten om bij onze eerste test de gebruiker een film te laten kiezen waarbij hij of zij getimed wordt en hardop verteld wat hij of zij aan het doen is. Als volgt doen we nog een test met een groepje om te kijken of groepsdruk een rol speelt. We hebben hiervoor gekozen omdat het ons inzicht geeft in hoe lang de persoon doet over het kiezen van een film, welke factoren hierbij een rol spelen en waardoor hij of zij wordt beinvloedt. Pas als we dit weten, komen we erachter waar het grootste probleem ligt en waar ons concept een grotere rol kan spelen. Voor deze test wilden we gebruik maken van netflix maar omdat netflix gebruik maakt van voorkeuren en gepersonaliseerde profielen, hebben we besloten om voor popcorn time te gaan als testplatform. De schetsen hiervan zijn terug te vinden op onze teamwiki.   
+  
 ## Analyseren  
+
+Bij het analyseren kregen we veel theorie over het cognitief model en het mentaal model en de verschillen daartussen. Daarbij kregen we ook veel informatie over cognitieve functies, semiotiek en affordance. Ik heb geleerd dat een lerend vermogen onder cognitie valt maar ik vind het nog altijd lastig om al deze begrippen uit elkaar te houden omdat veel van te betekenissen met elkaar te maken hebben en samenhangen. Semiotiek is symbolenleer maar om dat te kunnen begrijpen moet je deze eerst leren, waarna je dus weet wat het betekent (ookwel cognitie). Affordance daarentegen weet ik wel te onderscheiden omdat het neer komt op 'form follows function'. Ook gingen we kijken naar het verschil tussen cognitie en perceptie. Dat waar je je zintuigen voor gebruikt valt onder perceptie.   
 
 # Les 5 - 1 maart 2016          
   
 ## Ontwerpen  
+
+
   
 ## Protoypen  
   
