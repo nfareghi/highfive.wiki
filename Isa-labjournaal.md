@@ -20,11 +20,11 @@ Onze modaliteiten nemen onze externe omgeving waar, hier spreken we van gewaarwo
 
 “Perceptie is het proces in ons brein waarbij de waarnemer prikkels (stimuli) vanuit de (uitwendige & inwendige) omgeving selecteert, organiseert en interpreteert, zodat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam ontstaat.”
 
-__Wijsman, E. (2009). Psychologie & Sociologie: Basiscursus (5 ed.). __
-__Groningen/Houten: Wolters-Noordhoff.__
+Wijsman, E. (2009). Psychologie & Sociologie: Basiscursus (5 ed.). 
+Groningen/Houten: Wolters-Noordhoff.
 
 
-Deel 2 gewaarwording en perceptie__
+Deel 2 gewaarwording en perceptie
 
 Gewaarwording houdt in dat de hersenen externe prikkels registreren.
 Perceptie houdt in dat men de geregistreerde prikkels interpreteert. Op dit moment wordt er betekenis aangegeven. De perceptie wordt sterk beïnvloed door psychologische processen, zoals bijvoorbeeld herinneringen.
@@ -45,11 +45,11 @@ Tijdens het testen hebben wij het concept voor de test uitgewerkt. Nagedacht ove
 
 Tijdens het analyseren hebben wij verder gekeken naar psychologische aspecten die gedrag van de mens kunnen beïnvloeden. Bijvoorbeeld het stroop effect, dit houdt in dat je verschillende informatie doorkrijgt. Bijvoorbeeld de kleur ‘rood’ geschreven in het geel. Hierdoor duurt het langer voor je een oordeel kan vellen. Ook hebben wij het gehad over lateralisatie, dat inhoud dat een van de hersenhelften dominanter is. Aan de hand van een test kwam naar voren dat mijn rechterhersenhelft dominanter is. Deze helft bevat het creatieve deel van de hersenen. Ik heb zelf ook een test uitgevoerd om te ontdekken welke hersenhelft dominanter is. De uitkomst van de test was dat mijn rechterhersenhelft dominanter is. Hieronder leest u mijn aantekeningen van de analyse les:
 
-_Cognitie refereert aan ons vermogen te abstraheren, rationaliseren & te onthouden. _
+Cognitie refereert aan ons vermogen te abstraheren, rationaliseren & te onthouden.  
 
-_Cognitieve functies zijn aangeleerd. De functies zijn gericht op de mentale afwegingen die een rol spelen bij informatieverwerking en bij het oplossen van problemen. Onder cognitieve functies vallen alle psychologische processen waarmee men waarneemt, informatie verwerkt, leert, rekent, analyseert, maar ook taalvermogen, geheugen en besluitvorming. _
+Cognitieve functies zijn aangeleerd. De functies zijn gericht op de mentale afwegingen die een rol spelen bij informatieverwerking en bij het oplossen van problemen. Onder cognitieve functies vallen alle psychologische processen waarmee men waarneemt, informatie verwerkt, leert, rekent, analyseert, maar ook taalvermogen, geheugen en besluitvorming.
 
-_Men maakt onderscheid in verschillende menselijke intellectuele & onderscheidende vermogens, namelijk: _
+_Men maakt onderscheid in verschillende menselijke intellectuele & onderscheidende vermogens, namelijk:
 _-	Taalvaardigheden_
 _-	Logisch redeneren_
 _-	Ruimtelijk inzicht_
@@ -58,16 +58,14 @@ _-	Muzikaliteit_
 _-	Sociale vaardigheden_
 _-	Natuurgerichte intelligentie_
 
-_Als ontwerper heb je niet alleen te maken met het cognitieve vermogen van de gebruiker. Maar ieder persoon heeft ook een mentaal model. Het mentale model bestaat uit iemands gedachteproces. Het mentale model is iemands begrip van de wereld om zich heen. Als ontwerper kan je hier gebruik van maken, bijvoorbeeld door herkenbare elementen te gebruiken zodat iemands mentale model dit direct begrijpt. Doormiddel van observatie kan men erachter komen hoe iemand mentale model werkt. _
-_Een cognitief model is minder persoonlijk, het is een abstract model over hoe en denkt dat mensen zich gaan gedragen bijvoorbeeld aan de hand van een ontwerp, In een conceptueel model staan enkel de bedenksels van de ontwerper vastgelegd. Het is een verklarend model. _
+Als ontwerper heb je niet alleen te maken met het cognitieve vermogen van de gebruiker. Maar ieder persoon heeft ook een mentaal model. Het mentale model bestaat uit iemands gedachteproces. Het mentale model is iemands begrip van de wereld om zich heen. Als ontwerper kan je hier gebruik van maken, bijvoorbeeld door herkenbare elementen te gebruiken zodat iemands mentale model dit direct begrijpt. Doormiddel van observatie kan men erachter komen hoe iemand mentale model werkt. _
+Een cognitief model is minder persoonlijk, het is een abstract model over hoe en denkt dat mensen zich gaan gedragen bijvoorbeeld aan de hand van een ontwerp, In een conceptueel model staan enkel de bedenksels van de ontwerper vastgelegd. Het is een verklarend model.
 
-_Deel 2 Cognitie en semiotiek_
+Deel 2 Cognitie en semiotiek
 
-_Ons brein is in 2 helften gedeeld en kruislings verbonden door het optic chiasm. Het brein is in 2 hemisferen gedeeld, de linker en rechter hersenhelft. De hersenbalk (corpus callosum) verbind de twee delen met elkaar. _
+Ons brein is in 2 helften gedeeld en kruislings verbonden door het optic chiasm. Het brein is in 2 hemisferen gedeeld, de linker en rechter hersenhelft. De hersenbalk (corpus callosum) verbind de twee delen met elkaar.
 
-_Middels experimenten is aangetoond dat specifieke cognitieve functies worden gedomineerd door een van beide hersenhelften. De brein lateralisatie theorie  is hiervan afgeleid. Deze theorie stelt dat het genereren van_
-_taal (spraak & grammatica) voornamelijk plaats vindt in de linker hersenhelft. Daarentegen wordt intonatie en klemtoon (prosodie) gedomineerd door de rechter hersenhelft. Deze theorie wordt als onjuist gezien, omdat het _
-_eigenlijk een asymmetrie in informatie verwerkende capaciteit tussen de beide hersenhelften is. Beide hersenhelften kunnen hetzelfde, maar de ene hersenhelft is eerder en sneller in het oplossen van een specifiek probleem. _
+Middels experimenten is aangetoond dat specifieke cognitieve functies worden gedomineerd door een van beide hersenhelften. De brein lateralisatie theorie  is hiervan afgeleid. Deze theorie stelt dat het genereren van taal (spraak & grammatica) voornamelijk plaats vindt in de linker hersenhelft. Daarentegen wordt intonatie en klemtoon (prosodie) gedomineerd door de rechter hersenhelft. Deze theorie wordt als onjuist gezien, omdat het eigenlijk een asymmetrie in informatie verwerkende capaciteit tussen de beide hersenhelften is. Beide hersenhelften kunnen hetzelfde, maar de ene hersenhelft is eerder en sneller in het oplossen van een specifiek probleem.
 
 Aan de hand van een test kan je uitproberen welk deel van de hersenen het meest overheerst. In mijn geval was dit de rechterhersenhelft met een percentage van (69%). De rechterhersenhelft staat voornamelijk voor creativiteit.
 
@@ -83,12 +81,11 @@ Voor een human-machine-interaction dient er semitotiek gebruikt te worden die be
 
 In deze derde week zijn we verder aan de slag met ons concept. In deze week kregen wij binnen de opdrachten voor de verschillende fases de kans om ze toe te passen binnen het concept. 
 
-Tijdens het ontwerpen hebben wij ons verdiept in een IoT prodcut. Ik heb hiervoor onderzoek gedaan naar de smart watch. Hiervoor heb ik gekozen omdat ik een wearable product wilde onderzoeken. Ons concept zou in de toekomst ook wearable kunnen worden, waardoor het product niet alleen voor het kiezen van een film van pas kan komen maar ook voor andere keuzes kan worden gebruikt. 
+Tijdens het ontwerpen hebben wij ons verdiept in een IoT product. Ik heb hiervoor onderzoek gedaan naar de smart watch. Hiervoor heb ik gekozen omdat ik een wearable product wilde onderzoeken. Ons concept zou in de toekomst ook wearable kunnen worden, waardoor het product niet alleen voor het kiezen van een film van pas kan komen maar ook voor andere keuzes kan worden gebruikt. 
 
 Bij prototyping zijn wij deze week aan de slag gegaan met arduino, wij hebben verschillende sensoren getest. Zo hebben wij met een licht sensor gewerkt, aan de hand van de hoeveelheid licht ging het lampje aan en uit. Ook hebben wij een speaker aangesloten. Deze twee onderdelen zijn het uitgangspunt voor ons concept, daarom was het belangrijk hier mee aan de slag te gaan. Aan de hand van het oefenen hebben wij een testopstelling bedacht, die als uitgangspunt voor de ‘test’ fase diende. 
 
-In de testfase hebben wij een test uitgevoerd. Hierbij hebben wij gekeken naar de invloed van licht en geluid op het keuze gedrag. In het labjournaal leest u meer over deze test. Wij hebben de test fase gebruikt om de testopstelling klaar te zetten en de test zelf uit te voeren. 
-Daarnaast hebben wij een begin gemaakt aan ons labjournaal, hierin hebben wij de testopstelling uitgeschreven en de cognitie theorie uitgeschreven. 
+In de testfase hebben wij een test uitgevoerd. Hierbij hebben wij gekeken naar de invloed van licht en geluid op het keuze gedrag. In het labjournaal leest u meer over deze test. Wij hebben de test fase gebruikt om de testopstelling klaar te zetten en de test zelf uit te voeren. Daarnaast hebben wij een begin gemaakt aan ons labjournaal, hierin hebben wij de testopstelling uitgeschreven en de cognitie theorie uitgeschreven. 
 
 Tijdens het analyseren zijn we ingegaan op het onderwerp communicatie. Tijdens deze les zag ik in dat de mens altijd communiceert, zelfs als er niet gesproken wordt. Dit omdat het een signaal afgeeft dat je niks zegt, hierdoor communiceert men onbewust. Aan de hand van deze nieuwe theorie heb ik een toevoeging gedaan aan de psychologie theorie in ons labjournaal. Ik kwam namelijk tot de conclusie dat de eerste test sterk afhankelijk is van communicatie. Men moet namelijk overleggen, kan onbewuste signalen afgeven en daarnaast is er sprake van ruis. Deze theorie was interessant om toe te voegen, omdat het van grote invloed is op de besluitvorming van de mens. Hieronder leest u mijn aantekeningen van de analyse les:
 
