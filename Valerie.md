@@ -108,11 +108,10 @@ De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat 
 ## PROTOTYPE
 ### #12 Arduino vs. Q Edison 
 
-Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.    
-- 
+https://github.com/nfareghi/highfive/wiki/Week-2 
 
-Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.   
-- Met de Arduino zijn meer mogelijkheden dan met Q Edison.
+**Een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom?**   
+Ik zou voor een toepassing van Arduino kiezen, omdat Arduino meerdere mogelijkheden heeft en je daarmee dus beter kunt prototypen. Met Arduino kun je je prototype namelijk zelf een eigen vorm geven doordat je hem letterlijk kunt bouwen met specifieke sensoren. De Q-Edison zie ik meer als een oefen-robot om alvast kennis te maken met Arduino, omdat hij simpeler is.
 
 ## TEST
 ### #16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop    
