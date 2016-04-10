@@ -113,13 +113,13 @@ Je kan verklaren en voorspellen hoe een gebruiker reageert en om gaat met een in
 Waarnemen, denken, stemming, bewegen, spraak, proeven, fysiek.       
 Voor CMD zijn dit de belangrijkste cognitieve functies, omdat deze functies de gebruiker beïnvloeden tijdens het gebruiken van een multimedia product. Bijvoorbeeld hoe zij zich erbij voelen, hoe goed zij er mee om kunnen gaan en wat de impact er van is. Bij product design gaat het om een fysiek tastbaar product, cognitieve functies als de zintuigen spelen hier een belangrijke rol in. Bijvoorbeeld hoe voelt of ruikt een product, deze factoren beïnvloeden het gevoel dat iemand bij het product heeft. 
 
-**5.	Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**  
+**5. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**  
 Een conceptueel model is gebasseerd op theorie, het vormt een model aan de hand van verschillende factoren die de werkelijkheid beïnvloeden. Een mentaal model is hoe de werkelijkeheid van de mens er echt uitziet, hoe iemand iets registreert en interpreteert. In CMD kan het conceptuele model, de voorspelling/aanname die er gedaan wordt, uiteindelijk toch anders zijn omdat het mentale model het anders interpreteert.
 
 **6. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?**  
 Ja dit geld ook voor onze cognitieve functies. Bijvoorbeeld wanneer men iets niet begrijpt, in dit geval krijgt de cognitieve functie denken niet alles goed door. 
 
-**7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**   
+**7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**  
 Alle multimedia devices die inspelen op de zintuigen, zoals zien, horen, voelen. Denk aan een telefoon, die toont een scherm, speelt muziek, trilt, heeft spraakbesturing en is tastbaar. 
 
 # Week 3
@@ -170,16 +170,16 @@ https://github.com/nfareghi/highfive/wiki/Team-labjournaal
 ## Analyse week 3: 
 ### #23 Communicatie als zuivere vorm van informatiedracht
 
-_Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_  
+**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?** 
 Communicatie zorgt voor controle, geeft je een identiteit, maakt sociale interactie mogelijk en draagt bij aan emotionele expressies. Deze functies zijn voor de mens van groot belang, om hier mee om te gaan is het belangrijk kennis te hebben over deze functies. Vakgebieden waarin de mens centraal staat, zoals de zorg of ontwerpen houden zich bezig met communicatie.  Een ontwerper is bezig met het communiceren van een boodschap, met een emotionele expressie, een eigen identiteit en stuurt misschien wel aan op sociale interactie middels het ontwerp. 
 
-_Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_  
+**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**  
 Het zender-ontvanger model houdt in dat men een boodschap stuurt, door een kanaal, deze boodschap wordt gedecodeerd en geïnterpreteerd. Het signaal-ruis model toont wat er mis kan gaan in het zenden en ontvangen van een boodschap. Verschillende vormen ruis kunnen hieraan ten grondslag liggen. Door ruis in het signaal kan de boodschap geïnterpreteerd worden of niet overkomen. 
 
-_Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_  
+**Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**  
 Het concept ruis biedt mogelijkheden om op in te spelen als CMD’er. Je moet er rekening mee houden dat iemand ruis ervaart tijdens het gebruiken van media. Daarnaast kan de ruis een uitgangspunt zijn voor een concept, bijvoorbeeld wanneer iemand psychologische ruis ervaart, kan men misschien wel middels een multimediaal product geholpen worden. 
 
-_Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA._  
+**Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
 De semantic gap van multimedia heeft te maken met de communicatie tussen mens en computer. De computer decodeerd communicatie op een andere manier dan een mens. 
 De sensory gap van multimedia is dat een computer enkel iets kan registreren, een mens kan hier een perceptie over hebben. Deze gaps maken dat de mens en computer (waarschijnlijk) nooit op dezelfde manier zullen communiceren.
 
@@ -205,14 +205,14 @@ https://github.com/nfareghi/highfive/wiki/Team-labjournaal
 ## Analyse week 5:  
 ### #29 Theory of Mind & Sociale Intelligentie
 
-_1. Waarom is het van belang om kennis te hebben over ToM?_
+**1. Waarom is het van belang om kennis te hebben over ToM?**
 Kennis over ToM zorgt ervoor dat men zich beter kan inleven in een ander. Empathie is een belagrijke kern competentie voor een ontwerper. Door ToM toe te passen sluit een ontwerp beter aan op wat een gebruiker kent, wat het gebruik makkelijker en prettiger maakt. 
 
-_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
+**2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**
 False Belief Tasks, ToM Stories, Mind in Eye (Interpretation), Tasks Heider-Simmel (like) animations, Faux pas
 
-_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_ Onder gaze verstaan we oogbewegingen & blikrichting / kijkrichting. Voor een chimpansee is dit niet relevant omdat de chimpansee er niet bewust van is dat iemand hem aankijkt. De chimpansee geeft er niet om dat een ander bewustzijn heeft. 
+**3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**  Onder gaze verstaan we oogbewegingen & blikrichting / kijkrichting. Voor een chimpansee is dit niet relevant omdat de chimpansee er niet bewust van is dat iemand hem aankijkt. De chimpansee geeft er niet om dat een ander bewustzijn heeft. 
 
-_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
+**4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. **Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
 Wanneer ToM niet volledig ontwikkeld is kan men alsnog sociaal intelligent zijn. 
 
