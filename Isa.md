@@ -287,7 +287,7 @@ Onze eerste test leest u terug op onze gezamenlijke labjournal pagina.
 https://github.com/nfareghi/highfive/wiki/Team-labjournaal
 
 ## Analyse week 3: 
- ### #23 Communicatie als zuivere vorm van informatiedracht
+### #23 Communicatie als zuivere vorm van informatiedracht
 
 _Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_
 Communicatie zorgt voor controle, geeft je een identiteit, maakt sociale interactie mogelijk en draagt bij aan emotionele expressies. Deze functies zijn voor de mens van groot belang, om hier mee om te gaan is het belangrijk kennis te hebben over deze functies. Vakgebieden waarin de mens centraal staat, zoals de zorg of ontwerpen houden zich bezig met communicatie.  Een ontwerper is bezig met het communiceren van een boodschap, met een emotionele expressie, een eigen identiteit en stuurt misschien wel aan op sociale interactie middels het ontwerp. 
