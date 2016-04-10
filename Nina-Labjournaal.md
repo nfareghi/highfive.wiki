@@ -49,17 +49,38 @@ Dit was de eerste les waarbij we de arduino echt mee hadden en waarmee ik daadwe
 # Les 6 - 2 maart 2016          
   
 ## Testen  
+
+Voor deze les hebben de test, die we vorige week hebben beschreven, uitgevoerd. Het experiment dat we hebben uitgevoerd is over het algemeen goed verlopen. We hebben twee testjes gedaan waarbij de respondenten een film moesten kiezen. Het probleem bij deze test was dat de locatie niet echt optimaal was. Er was sprake van veel afleiding waardoor het lastig was voor de respondent om gefocust te blijven op de opdracht. Bij de tweede test was het ook zo dat de respondenten elkaar al vrij goed kennen waardoor het keuzeproces makkelijker verliep dan we hadden gedacht. Ik had vooral gehoopt dat de twee respondenten in de tweede test met elkaar in discussie zouden gaan over welke film ze wel of niet willen kijken. In plaats daarvan waren ze het heel snel met elkaar eens. Echter was dit wel een hele leerzame ervaring geweest. We hebben hieruit kunnen dat vrouwen met gevoel kiezen en mannen meer rationelere keuzes maken bij het kiezen van een film en daarbij ook vaker binnen een bepaald genre blijven hangen.  
+Wat ik denk dat de volgende keer anders moet is dat we een betere ruimte nodig hebben om te testen. Het liefst een ruimte waarin geen geluid of afleiding aanwezig is. Dit hadden we van te voren denk ik ook wat beter meoten uitzoeken maar het is een goed leer moment voor de volgende keer. 
   
 ## Analyseren  
+
+Tijdens deze les hebben we gekeken naar het zender-ontvanger model, de menselijke communicatie en vormen van ruis. Het zender-ontvanger model was iets waar ik al eerder van heb gehoord. Ik heb zelf een tijdje maatschappijwetenschappen gevolgd, waar dit ook vaak in voor kwam. Bij het zender-ontvanger model moet men rekening houden met de manier waarop de boodschap bij de ander overkomt, door cultuurverschillen en andere manieren van denken kan een boodschap iets heel anders betekenen voor de ander waardoor de kern van het verhaal niet overkomt bij de ander. Daarbij heb je ook andere soorten ruis zoals taalgebrek of gewoonweg een slechte verbinding. We hebben het gehad over verbale en non verbale communicatie en op welke manieren men zonder woorden kan communiceren en dat dit vaak meer zegt dan de woorden. Ook hebben we het gehad over sensory gap en semantic gap, twee termen die ik niet helemaal begreep. Ik heb het achteraf nog eens opgezocht maar alle informatie die ik hierover vond, stond op academisch engels niveau wat nogal lastig te vertalen is als je niet weet wat het inhoudt.   
   
 # Les 7 - 15 maart 2016          
   
 ## Ontwerpen   
   
+Tijdens deze les hebben we gekeken hoe ons concept voldoet aan de Ladder of enchantment. We hebben in feite gewoon gewerkt aan de opdrachten die bij de issues stonden.
+
 ## Protoypen  
-  
+
+In deze les heb ik de arduino klaar gemaakt voor onze tweede testronde. Omdat we wilden gaan testen of gekleurd licht invloed zou hebben op het keuzeproces hebben we besloten op dat te testen met behulp van de arduino. Ik heb een stoplicht opstelling gemaakt waarbij het groene licht 2 minuten aan stond, het gele licht een minuut en het rode licht een halve minuut. Ik heb dit gedaan aan de hand van een voorbeeld dat ik had gevonden op 123 circuits. Ik merkte hier al dat de lichtjes niet veel licht gaven maar omdat we geen betere lampjes hadden besloot ik om dit maar even zo te laten voor de test. 
+
 # Les 8 - 16 maart 2016          
   
 ## Testen  
+
+Voor onze tweede test hebben we gebruik gemaakt van de arduino om de testomgeving te manipuleren. Zo hebben we geprobeerd om de keuzes van de respondent te beinvloeden door middel van lichten die hem mogelijk een vorm van druk zouden geven. Dit hebben we gedaan door filmcovers uit te printen waarbij de beschrijving op de achterkant stond. De respondent las dit en maakt op basis daarvan een keuze, dit wordt getimed. Dit hebben we nog twee keer uitgevoerd, een keer met geluid en een keer zonder afleidende factoren. Uit de test bleek dat de lichtjes van de arduino in deze context niet fel genoeg waren. De respondent werd vrijwel niet beinvloedt door deze lichtjes maar gaf wel aan dat hij denkt dat het invloed zou hebben als een gehele ruimte die kleur zou hebben. Het geluid werd vervelend gevonden maar stimuleert wel om snellere keuzes te maken zodat men sneller van het geluid af komt. De testcontext was dit keer wel wat beter omdat er minder sprake was van afleiding maar de ruimte was alsnog niet geschikt voor de test omdat het te fel was. Ik denk dat de lichtjes veel meer invleod zouden hebben in een donkere ruimte en als de lichtjes veel feller en groter zouden zijn. Als de lichtjes de hele ruimte zouden vullen zou dit veel meer invloed hebben.
   
 ## Analyseren  
+
+In deze les hebben we gekeken naar 'Theory of Mind'. We hebben een testje gedaan waarbij we keken naar de ogen van personen en moesten daar begrippen aan koppelen. Ik kwam er zo achter dat we eigenlijk heel veel al kunnen aflezen aan iemands ogen, maar hoe goed je dat kan ligt eigenlijk aan jou als persoon. Zo had ik 28 van de 36 vragen goed beantwoord. Wel denk ik dat een groot deel ook ligt aan of je termen begrijpt, ik had namelijk dat ik sommige termen niet begreep en niet wist of ik deze goed of fout had beantwoord. Wel vond ik dit een leuke manier om inzicht te krijgen in een psychologisch aspect dat eigenlijk heel complex is maar door zo'n test wordt het toch nog leuk uitgelegd.
+
+# LoRa Workshop  
+  
+Tijdens deze LoRa Workshop hebben we kort uitleg gekregen over wat LoRa is en wat het doet en we kregen vervolgens de tijd om het aan te sluiten en het uit te proberen. Het lukte me om de LoRa aan te sluiten maar kreeg het niet aan de praat op mijn laptop, wat wel jammer was.   
+
+# Expo  
+
+We hebben de expo gebruikt als een nieuw testmoment omdat we onze testopstelling heel graag in het donker wilden testen. Dit keer hebben we gebruik gemaakt van een dvd's waarbij men de voorkant kon bekijken en de achterkant kon lezen. De stoplicht opstelling hebben we versneld omdat we merkten dat mensen te lang de tijd kregen. We hebben het versneld naar 30 sec rood, 15 sec geel en 5 sec rood. Op rood moesten mensen een keuze maken. Om het donker te krijgen, hebben we doos geplaatst waarin de lampjes en de dvd's lagen en hebben mensen gevraagd om hierin te kijken. Na het testen hebben de respondenten nog gevraagd om kort uit te leggen hoe ze het hebben ervaren en of het hun heeft geholpen. 
