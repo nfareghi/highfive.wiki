@@ -10,27 +10,28 @@ In de test fase hebben wij de mogelijkheden getest, om op deze manier te ontdekk
 
 Tijdens het analyseren hebben wij meer achtergrond gekregen over hoe sensoren van een ‘robot/drone’ werken en hoe die van een mens werken. Welke sensoren kunnen worden geprikkeld en wat de gevolgen hier van zijn. Daarnaast hebben wij ingezoomd op de termen ‘gewaarwording’ en ‘perceptie. In de opdrachten hebben wij de menselijke maat vergelijken met die van een robot als de Q Edison. Hierdoor kwam ik erachter dat er maar weinig echte verschillen zijn, omdat een robot heel veel aangeleerd kan worden. Hieronder leest u mijn aantekeningen van de analyse lessen. 
 
-_“De menselijke maat” wordt voor een groot deel bepaald door selecteren, organiseren en interpreteren van zintuigelijke prikkels_
+“De menselijke maat” wordt voor een groot deel bepaald door selecteren, organiseren en interpreteren van zintuigelijke prikkels
 
-_Sensorische systemen, ofwel zintuigen, zijn meetsystemen. We kennen 5 basale: sensorische modaliteiten, namelijk horen, zien, voelen, ruiken en proeven. Maar er zijn meer modaliteiten; positie, warmte en elektriciteit. _
+Sensorische systemen, ofwel zintuigen, zijn meetsystemen. We kennen 5 basale: sensorische modaliteiten, namelijk horen, zien, voelen, ruiken en proeven. Maar er zijn meer modaliteiten; positie, warmte en elektriciteit.  
 
-_Het sensorische systeem zit complex in elkaar. Zo worden bij horen en zien bijvoorbeeld ongelijksoortige stimuli omgevormd in zenuwimpulsen. De informatie van zien en horen worden op andere plekken in de hersenen gelokaliseerd en opgeslagen. Dit is dan ook de reden dat we licht anders ervaren dan geluid. _
+Het sensorische systeem zit complex in elkaar. Zo worden bij horen en zien bijvoorbeeld ongelijksoortige stimuli omgevormd in zenuwimpulsen. De informatie van zien en horen worden op andere plekken in de hersenen gelokaliseerd en opgeslagen. Dit is dan ook de reden dat we licht anders ervaren dan geluid. 
 
-_Onze modaliteiten nemen onze externe omgeving waar, hier spreken we van gewaarwording. Onze perceptie zorgt ervoor dat wij deze gewaarwording interpreteren. _
+Onze modaliteiten nemen onze externe omgeving waar, hier spreken we van gewaarwording. Onze perceptie zorgt ervoor dat wij deze gewaarwording interpreteren.
 
-_“Perceptie is het proces in ons brein waarbij de waarnemer prikkels (stimuli) vanuit de (uitwendige & inwendige) omgeving selecteert, organiseert en interpreteert, zodat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam ontstaat.”	_
-_Wijsman, E. (2009). Psychologie & Sociologie: Basiscursus (5 ed.). _
-_Groningen/Houten: Wolters-Noordhoff._
+“Perceptie is het proces in ons brein waarbij de waarnemer prikkels (stimuli) vanuit de (uitwendige & inwendige) omgeving selecteert, organiseert en interpreteert, zodat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam ontstaat.”
+
+__Wijsman, E. (2009). Psychologie & Sociologie: Basiscursus (5 ed.). __
+__Groningen/Houten: Wolters-Noordhoff.__
 
 
-_Deel 2 gewaarwording en perceptie_
+Deel 2 gewaarwording en perceptie__
 
-_Gewaarwording houdt in dat de hersenen externe prikkels registreren. _
-_Perceptie houdt in dat men de geregistreerde prikkels interpreteert. Op dit moment wordt er betekenis aangegeven. De perceptie wordt sterk beïnvloed door psychologische processen, zoals bijvoorbeeld herinneringen. _
+Gewaarwording houdt in dat de hersenen externe prikkels registreren.
+Perceptie houdt in dat men de geregistreerde prikkels interpreteert. Op dit moment wordt er betekenis aangegeven. De perceptie wordt sterk beïnvloed door psychologische processen, zoals bijvoorbeeld herinneringen.
 
-_Sensorische leemte maakt perceptie gevoelig voor bedrog. Sensorische leemte houdt in dat men iets anders waarneemt dan dat het er daadwerkelijk uitziet, een vorm van gezichtsbedrog. Sensorische leemte komt op verschillende manieren voor. Bijvoorbeeld door filterwerking, Door de fysieke eigenschappen van de ooglens is hoog contrast nodig om snel veranderende patronen te kunnen waarnemen. Maar ook in 2D en 3D waarnemingen kunnen mis interpretaties worden gedaan door sensorische leemte. Het afbeeldingsproces in ons oog van 3D naar 2D zorgt ervoor dat het brein gevoelig wordt voor misinterpretatie.  _
+Sensorische leemte maakt perceptie gevoelig voor bedrog. Sensorische leemte houdt in dat men iets anders waarneemt dan dat het er daadwerkelijk uitziet, een vorm van gezichtsbedrog. Sensorische leemte komt op verschillende manieren voor. Bijvoorbeeld door filterwerking, Door de fysieke eigenschappen van de ooglens is hoog contrast nodig om snel veranderende patronen te kunnen waarnemen. Maar ook in 2D en 3D waarnemingen kunnen mis interpretaties worden gedaan door sensorische leemte. Het afbeeldings proces in ons oog van 3D naar 2D zorgt ervoor dat het brein gevoelig wordt voor misinterpretatie.
 
-_Gestaltpsychologie beïnvloed de perceptie van de mens sterk. Het belangrijkste principe binnen de getaltheorie is dat men je geen losse elementen waarneemt, maar losse elementen groepeert en als geheel ziet. Wat men ziet is gebaseerd op een verwachting of eerder ervaring.  De Gestalt zegt dat mensen visueel waarnemen volgens een aantal (rationele) groepering principes. Vanuit deze opvatting zijn er gestalt principes opgesteld. Deze principes zijn; Geslotenheid , nabijheid, continuïteit, gelijkheid, reïficatie, multistabiliteit  , invariantie. _
+Gestaltpsychologie beïnvloed de perceptie van de mens sterk. Het belangrijkste principe binnen de getaltheorie is dat men je geen losse elementen waarneemt, maar losse elementen groepeert en als geheel ziet. Wat men ziet is gebaseerd op een verwachting of eerder ervaring.  De Gestalt zegt dat mensen visueel waarnemen volgens een aantal (rationele) groepering principes. Vanuit deze opvatting zijn er gestalt principes opgesteld. Deze principes zijn; Geslotenheid , nabijheid, continuïteit, gelijkheid, reïficatie, multistabiliteit  , invariantie.
 
 In deze eerste week hebben wij alle fases doorlopen, het was nog wat lastig om de verbanden tussen de fases te achterhalen. Dit voornamelijk omdat wij ons concept en het einddoel nog niet duidelijk voor ogen hadden. 
 
@@ -355,5 +356,4 @@ _3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groo
 
 _4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
 Wanneer ToM niet volledig ontwikkeld is kan men alsnog sociaal intelligent zijn. 
-
 
