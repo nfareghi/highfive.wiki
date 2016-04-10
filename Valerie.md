@@ -263,3 +263,8 @@ Thinking bubble
 De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Peer social skills, zijn de ontwikkeling van ToM. Dit is interessant, omdat je als CMD-er emoties kunt begrijpen en op in kunt spelen. Als je interactie wilt ontwerpen moet je kennis hebben van ToM. zintuigen prikkelen: neus, mond, oren. 
 
 Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
+
+## PROTOTYPE
+### #35 arduino - pc interface #35
+
+Deze opdracht is niet van toepassing
