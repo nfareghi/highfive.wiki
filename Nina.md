@@ -53,8 +53,8 @@ ruimtelijkheid
 licht registreren  
 geluid registreren  
 
-### Reflectie:
-Het verschil tussen perceptie en gewaarwording....
+### Reflectie:  
+Het verschil tussen perceptie en gewaarwording is dat je bij perceptie geregistreerde prikkels intepreteert terwijl je bij gewaarwording door middel van je zintuigen, sensorisch, waarneemt door dingen te registreren.  
 
 # Week 2:  
 ### Ontwerpen  
@@ -92,21 +92,26 @@ Ik heb me voor de LoRa workshop ingeschreven omdat ik daar nog niet mee bekend w
 ### Analyseren  
 
 Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
-Als CMD'er is het belangrijk om te weten over welke cognitieve functies mensen beschikken omdat je dan weet op welke functies je als ontwerper invloed kunt hebben. Je kunt dan dieper inspelen om de achterliggende waarden en gedragingen die bij mensen spelen.  
+Als CMD'er is het belangrijk om te weten over welke cognitieve functies mensen beschikken omdat je dan weet op welke functies je als ontwerper invloed kunt hebben. Je kunt dan dieper inspelen op de achterliggende waarden en gedragingen die bij mensen spelen.  
   
 Is er een analogie met User Interface Design?
+Doordat je kunt inspelen op de achterliggende waarden en gedragingen van mensen, kun je inschatten hoe een interface in een bepaalde context wordt gebruikt.  
 
 Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
-belangrijkheid m.b.t. CMD? B.v.
+belangrijkheid m.b.t. CMD? B.v.  
+Waarnemen, stemming, denken, beweging, spraak, proeven.   
+    
+Hoe verhoudt cognitie zicht tot zoiets als Product Design?  
+Cognitie zorgt ervoor dat men de functie van een fysiek product kan herkennen aan de vorm van het product.  
   
-Hoe verhoudt cognitie zicht tot zoiets als Product Design.
-  
-Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?    
+Bij een Mentaal Model gaat het om het beeld dat iemand heeft van de wereld om zich heen. Op CMD vlak gaat het om hoe men een doel opstelt en welke stappen deze doorloopt om dat doel te halen en welke verwachtingen daarbij een rol spelen. Het Conceptuele Model staat voor het idee dat men heeft van hoe ze de verwachtingen van een bepaald persoon tegemoet gaan komen.   
 
-
-Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?   
+Dat probleem bestaat ook bij onze cognitieve functies omdat we dingen kunnen waarnemen maar niet altijd kunnen begrijpen.   
   
-Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?    
+Het onthouden van bepaalde woorden die men typt in zoekbalken en daardoor vaker als eerste opkomen als men de eerste letter van het woord in typt. Dit omdat ze de letters met die woorden gaan associeren.  
   
 
 ## Week 3:
@@ -158,6 +163,8 @@ Door rekening te houden met ruis kan men problemen met een prima product vermijd
 
 Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
 
+Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Het gaat hierbij om het waarnemen van een object waarbij je het signaal dat wordt verzonden niet kunt intepreteren. Bij een semantic gap is de kloof tussen de beschrijvingen die mensen toewijzen en de beschrijvingen die door geautomatiseerde objecten kunnen worden toegewezen. De manier waarop het object wordt gepresenteert is makkelijk te intepreteren en er wordt begrepen wat het object inhoud. Als het gaan om communicatieve aspecten is er bij een sensory gap sprake van de mogelijkheid om iets te herkennen maar het niet te begrijpen terwijl het bij een semantic gap de inhoud van het object begrepen kan worden.  
+
 ## Week 5:  
 ## Ontwerpen:  
 N.v.t.  
@@ -173,8 +180,11 @@ De testcontext was dit keer wel wat beter omdat er minder sprake was van afleidi
 ## Analyse:  
   
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:  
-1. Waarom is het van belang om kennis te hebben over ToM?  
-2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
-3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  
-4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?   
-
+_1. Waarom is het van belang om kennis te hebben over ToM?    _
+Door kennis te hebben over Theory of Mind weet je waarom je de houding van iemand op een bepaalde manier intepreteert. Je leert bepaalde houdingen en emoties aan elkaar te koppelen waardoor je daar op kunt inspelen.  
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_    
+Theory of Mind kun je testen door men gezichtsuitdrukkingen te tonen en te kijken welke emoties en termen zij daaraan koppelen. Zo kun je zien hoeveel inzicht zij hebben.  
+_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  _  
+Gaze staat voor een blik, oogbeweging, die vaak voorkomt bij mensen. De manier waarop een mens kijkt, zegt veel over de houding die de persoon op dat moment heeft en welke emoties op dat moment een rol spelen. Daarbij hangt dit samen met culturele verschillen en de normen en waarden waarmee die persoon is opgevoed.  
+_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?   _  
+Theory of mind staat voor het vermogen om interactie aan te gaan met anderen. Bij mensen is interactie essentieel om onze sociale factoren te ontwikkelen. Dieren hebben een andere vorm van interactie, niet zo zeer sociale intelligentie maar een overlevingsfactor dat op speelt en het dierlijke instinct dat invloed heeft.   
