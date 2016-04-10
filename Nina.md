@@ -88,6 +88,8 @@ Daarbij gebruik je dat ook als je concrete data terug wil krijgen van het appara
 ### Testen   
 
 Ik heb me voor de LoRa workshop ingeschreven omdat ik daar nog niet mee bekend was en daar meer over wilde leren. Ik verwacht hiervan dat ik wat basis informatie over de LoRa krijg en misschien ook te weten komen hoe we de LoRa in ons scenario kunnen gebruiken, als dit mogelijk is. Daarbij lijkt het me ook leuk als ik de kans krijg om zo'n LoRa uit te testen om te kijken hoe het werkt.  
+
+[LoRa Workshop](https://www.dropbox.com/s/vdfjdxx8pgtmyfe/IMG-20160330-WA0001.jpg?dl=0)
  
 ### Analyseren  
 
