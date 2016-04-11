@@ -9,17 +9,17 @@ Vervolgens moesten we per persoon 20 vragen voor de doelgroep formuleren. Het fo
 Om het project in goede banen te leiden hebben we een planning gemaakt voor dit ontwerpblok. Deze planning hebben we gemaakt aan de hand van de issues in Github. Deze hebben we globaal doorgenomen. Ik heb de planning geschreven. De planning was prettig om te hebben, zodat we weten waar we ongeveer aan toe zijn. Tot slot hebben we de ontwerpuitdaging beschreven inclusief een doelgroepbeschrijving. Dit bedachten we gezamenlijk, waarbij een teamlid het noteerde op de Wiki. Ik vond het prettig met deze beschrijvingen te starten, omdat je dan een lijndraad hebt en je project duidelijk inkadert. 
 
 ### Prototypen
-**#5 werken testen met Q Edison**    
+**#5 werken testen met Q Edison**     
 Ik had nog geen kennis van de Q Edison, daarom vroeg ik mij op het begin af wat ik met de robot moest doen en hoe ik het zou kunnen toepassen. Door de vragen uit de Wiki te beantwoorden vond ik hier gelukkig snel antwoord op. Om te beginnen ben ik naar de website http://edwareapp.com/#program gegaan om de Q-Edison te programmeren. Hier leerde ik verschillende programma’s samenstellen en programmeren middels een barcode die je kunt printen. Door de Q-Edison aan te sluiten aan de laptop, kon ik de taken installeren en leerde hij taken uitvoeren. We probeerde verschillende combinaties van taken en bedachten welke waarneembare gedragingen we bij de doelgroep kunnen opwekken. Ik wist niet dat er zoveel gedragingen op te wekken zijn met een robot. Het waren er meer dan ik had gedacht. Door het testen van de Q-Edison werd het analyseren van de inputs en outputs steeds gemakkelijker. Zien, horen en voelen zijn de zintuigen die wij kunnen aanspreken bij de doelgroep. Deze kennis zal goed helpen bij het prototypen, omdat ik nu ben gaan inzien hoe hij kan dienen als prototype platform. Tijdens het prototypen kunnen we de Q-Edison gebruiken om de zintuigen aan te spreken om daarmee het keuzeproces te beïnvloeden. We kunnen daarbij de gedragingen testen die opgewerkt worden tijdens het keuzeproces van een film. Het was een leerzame les! 
 
 ### Testen
-**#9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren**
+**#9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren**    
 In de testfase heb ik kennis opgedaan over gecontroleerde experimenten. We hebben eerst twee filmpjes gekeken en aantekeningen gemaakt. Ik heb geleerd uit welke basiselementen een gecontroleerd experiment bestaat: onafhankelijke variabelen (aanleiding), afhankelijke variabelen (gevolg) en gecontroleerde variabelen (contant). Zo heb ik geleerd dat als je het onafhankelijke variabelen opzettelijk verandert, dat de afhankelijke variabelen daarop reageren. Waardoor je uiteindelijk een goede vergelijking kunt maken en conclusies kunt trekken. Om goed te kunnen vergelijken heb ik geleerd dat je alle variabelen op een gelijk punt moet laten starten, zodat je een “fair test” hebt. Je test moet eerlijk zijn om gedragingen goed te kunnen analyseren en je zo betere conclusies over je hypothesis kunt trekken. Je hebt controle over de experimenten. 
 
 Met deze kennis hebben we een eigen hypothesis opgesteld en een test voorbereid met de Q-Edison. We hebben getest wat de snelste weg is (naar de parkeerplaats). We vroegen ons af of menselijke besturing beter is dan zelfsturing van de robot. We hebben de Q-Edsion op hetzelfde punt laten beginnen elke ronde een andere besturing getest. Door met de Q-Edison te testen, konden we de theorie direct in de praktijk toepassen. Dit vond ik een fijne methode om te leren, omdat je de theorie beter gaat begrijpen door het uit te voeren.
 
 ### Analyseren    
-**#7 Toepasselijkheid van menselijke maat op drones**
+**#7 Toepasselijkheid van menselijke maat op drones**    
 Dit was de eerste les analyseren. Ik vond het bijzonder interessant, omdat ik juist door alle praktijkvakken toe was aan theorie om mijn ontwerpkeuzes beter te kunnen ondebrouwen in de toekomst. Tijdens deze les heb ik informatie gekregen over de werking van sensoren van een robot en hoe de sensoren van de mens werken. Dit hebben we gedaan door een vergelijking te maken tussen de menselijke maat en de werking van een robot. Hier werd de Q-Edison bij betrokken. Robots kunnen niet voelen en geen emoties erkennen. Er kwamen termen als 'waarneming' en 'perfectie' aan bod. Ik heb geleerd wat het grote verschil is tussen perceptie en waarneming. Gewaarwording is sensorisch waarnemen van informatie door te meten en te registeren. Perceptie is het interpreteren van geregistreerde prikkels en een besluit nemen over wat er waargenomen is. De robot en mens blijken niet veel van elkaar verschillen, omdat we beide gedrag kunnen aanleren. Ze kunnen reageren op aangeleerde acties. 
 
 Deze theorie is zeer interessant binnen onze transitie, omdat Internet of Things erbij betrokken is en wij dus interactie gaan ontwerpen tussen robot en mens. Door de verschillen en overeenkomsten te hebben geleerd, kan ik deze kennis goed toepassing in ons concept. 
@@ -53,6 +53,33 @@ Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijke
 
 ### Analyseren   
 **#14 PERCEPTIE versus COGNITIE**   
+
+Tijdens deze analyse les zijn we ingegaan op psychologische 
+
+
+naar psychologische aspecten die gedrag van de mens kunnen beïnvloeden. Bijvoorbeeld het stroop effect, dit houdt in dat je verschillende informatie doorkrijgt. Bijvoorbeeld de kleur ‘rood’ geschreven in het geel. Hierdoor duurt het langer voor je een oordeel kan vellen. Ook hebben wij het gehad over lateralisatie, dat inhoud dat een van de hersenhelften dominanter is. Aan de hand van een test kwam naar voren dat mijn rechterhersenhelft dominanter is. Deze helft bevat het creatieve deel van de hersenen. Ik heb zelf ook een test uitgevoerd om te ontdekken welke hersenhelft dominanter is. De uitkomst van de test was dat mijn rechterhersenhelft dominanter is. Hieronder leest u mijn aantekeningen van de analyse les:
+
+![Uitslag brain test](https://www.dropbox.com/s/ynqphyu8l8ndqxl/Test.png?dl=0)
+
+**Aantekeningen tijdens de les:**
+
+Ieder oog registreert een eigen gedeelte van de wereld en stuurt dat naar de hersenhelften. Spraakcodering zit aan de linkerkant. je creativiteit zit aan de rechterkant. 
+
+_Cognitieve vaardigheden:_
+Cognitieve vaardigheden hebben te maken met het lerend vermogen van de mensen. Zoals: taal, lopen, denken, geheugen, stemming (emotie), waarnemen, autonome lichaamsfuncties (hartslag). Je emoties zijn aangeleerd en rationeel, omdat het denkproces dat eraan gekoppeld is rationeel is.
+
+Experiment uitvoeren op basis van een cognitief fenomeen: soopeffect. 
+
+Het kan iemand in een sociaal-culturele context helpen. 
+Het mentale model gaat over keuzes maken. 
+
+Sociale interactie: gevoelig voor omgeving voor de keuze. De gevoeligheid om aspecten in je op te nemen. 
+
+Welk cognitief fenomeen koppel je hieraan om de test te doen? = autisme (keuzes maken is heel moeilijk door sociaal vlak). of stemmingsgevoeligheid zoals bipolair. 
+
+Autisme een grote rol spelen bij ons concept om dat fenomeen te dempen.
+
+Cognitief disifonance fenomeen: verhaal verdraaien om achteraf het verhaal te vertellen.
 
 
 
@@ -153,6 +180,8 @@ Vervolgens hebben we voorbereidingen getroffen voor de expo. We bespraken hoe we
 
 **LoRa workshop**
 Daarnaast heb ik deze week de LoRa workshop gedaan (woensdag 30 maart). Isa en Nina hadden zich ook voor deze workshop ingeschreven, zodat wij konden nadenken hoe LoRa eventueel kon bijdragen aan ons concept. De workshop begon met een presentatie waarin alle mogelijkheden van LoRa geïntroduceerd werden. Hierdoor kregen wij een goed beeld hoe wij LoRa kunnen toepassen en wat de voordelen ervan zijn. Aan het einde van de workshop hebben we in kleine groepjes nog kunnen werken met LoRa. Samen met Nina en Isa heb ik haar in elkaar gezet. Dit was helaas erg complex. We besloten daarom niks met LoRa te gaan doen in ons concept. Ook was de workshop dicht op de expo gepland, waardoor we geen tijd meer hadden om eventueel wel LoRa te integreren in ons concept. 
+
+![Werken met LoRa tijdens workshop](https://www.dropbox.com/s/zl68ueiyn3ia0kb/IMG_20160330_134726.jpg?dl=0)
 
 # Week 8
 **Expo**
