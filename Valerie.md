@@ -92,15 +92,14 @@ Op basis van mijn Activity Diagram stel ik een aantal aannames.
 
 2. De tweede aanname is dat filteren op genre niet specifiek genoeg is om een goede keuze te kunnen maken.    
 
-3. 
+3. Mijn derde aanname is dat de omgeving de keuze beïnvloed. 
 
 **Testopstelling**    
-1. Om mijn aanname te testen, ga ik een Paper prototype maken en een interview afnemen. Ik ga de test uitvoeren bij 2 testpersonen, zodat ik kan vergelijken en kan bewijzen dat ik het fout heb.
-Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en geen laptop erbij te betrekken. Om dit te realiseren ga ik schermen schetsen van de verschillende activiteiten. 
+1. Om mijn aanname te testen, ga ik een Paper prototype maken. Ik ga de test uitvoeren bij 2 testpersonen, zodat ik kan vergelijken en kan bewijzen dat ik het fout heb. Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en geen laptop erbij te betrekken. Om dit te realiseren ga ik schermen schetsen van de verschillende activiteiten. 
 
-2. 
+2. De testopstelling die geschikt is om deze aanname te testen, is een testpersoon op Netflix of PopcornTime een film te laten kiezen. Ik zal "thinking out loud" toepassen om erachter te komen welke elementen echt van belang zijn om een goede keuze te maken. Daarbij kan ik met "thinking out loud" de gedachte en gevoelens van de testpersoon beter begrijpen en betere conclusies trekken.
 
-3. Ik ga de test uitvoeren in 3 verschillende ruimtes. In iedere ruimte wordt er twee keer getest: 1x is de testpersoon alleen en 1x is de testpersoon met meerdere mensen. Dit zou interessant zijn om te testen, omdat ik hieruit kan concluderen of de keuze afhangt van het gezelschap en omgeving.
+3. Ik ga de test uitvoeren in drie verschillende ruimtes. In iedere ruimte wordt er twee keer getest: 1x is de testpersoon alleen en 1x is de testpersoon met meerdere mensen. Dit zou interessant zijn om te testen, omdat ik hieruit kan concluderen of de keuze afhangt van het gezelschap en omgeving.
 
 De test kan bewijzen dat ik het fout heb, doordat de testpersonen niet doen wat ik gedacht had. Zij voeren andere handelingen uit en maken op een andere manier keuzes. Om erachter te komen hoe het kan dat ik het fout heb, ga ik de testpersonen na de test een aantal vragen stellen. Op deze manier kan ik achter komen wat de perceptie van de gebruiker is en kan ik het prototype verbeteren. Op deze wijze kan ik een betere oplossing bedenken voor het probleem.
 
@@ -118,8 +117,6 @@ Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijke
 
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
-
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
 **Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**    
 Zodat je gedragingen kunt verklaren, onderzoeken en cognitieve functies kunt aanspreken.
@@ -146,9 +143,7 @@ Fysiek
 Ja, op het gebied van waarnemen kun je een FILTER hebben op je cognitieve functies. Het kan namelijk zijn dat je iets wel waarneemt, maar niet begrijpt. 
 
 **Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**     
-* De muis fungeert als hand om een actie te voeren.
-
-
+De muis fungeert als hand om een actie te voeren.
 
 # Week 3
 ## ONTWERPFASE
@@ -193,31 +188,21 @@ De toegepaste onderzoeksmethode ‘Thinking Out loud’ (wizard of ozz) zorgde v
 ## ANALYSE
 **Communicatie als zuivere vorm van informatiedracht #23**
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
-
 **Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?**   
-Wij als designers zijn verantwoordelijk voor het goed overbrengen van de boodschap door middel van het ontwerpen van een helder medium. Op deze manier kunnen wij als designers inspelen de functies van "menselijke" communicatie. 
-
-Het is afhankelijk van de context, maar binnen de CMD-vakgebieden zijn de vakgebieden: 
-- interaction design (UX), omdat zij zich bezig houden met 
-- researchers
-- copy righters
-- concepter
-- webdevelopers
+Wij als CMD-ers zijn verantwoordelijk voor het goed overbrengen van de boodschap door middel van het ontwerpen van een helder medium. Wij ontwerpen de interactie tussen mens en machine. Op deze manier kunnen wij als designers inspelen de functies van "menselijke" communicatie. Als een mens goed een boodschap kan communiceren met een machine, zal de de ontvanger de boodschap goed interpreteren. Andere vakgebieden waarbij communicatie belangrijk is zijn bijvoorbeeld researchers, concepters, webdevelopers, marketing, advertising, psychologie en filosofie.
 
 **Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**   
 Het zender-ontvanger model gaat over het uitwisselen en interpreteren van signalen van de zender naar de ontvanger. De zender heeft een boodschap en verpakt deze in een medium. Dit medium brengt de boodschap naar de ontvanger, pakt het uit en ontvangt het. De communicatie verloopt goed wanneer er een klein verschil is tussen wat de zender bedoeld en wat de ontvanger interpreteert. 
 
 **Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**    
-Een voorbeeld van RUIS komt naar voren in de problematische situatie bij dit vak Ubipshy. Wat school School is de zender en verstuurt kennis (boodschap) via sheets (medium) naar de studenten. Wanneer de sheets niet duidelijk zijn, kan de kennis (boodschap) niet goed geïnterpreteerd worden door de CMD-studenten. Dit leidt tot grote problemen. 
+Ruis is een verzamelterm voor storingen in communicatie. Ruis kan een signaal verstoren en ervoor zorgen dat de boodschap minder goed overkomt. Als CMD-er is het belangrijk om te weten welke ruis het signaal kan verstoren, zodat je hierop in kunt spelen door de ruis te verkleinen. En het signaal juist te versterken. Een voorbeeld van ruis in ons vakgebied is het ontwerp voor de juiste doelgroep te ontwerpen en de juiste termen te gebruiken. Wanneer je je richt op kinderen en moeilijke woorden/content gebruikt in je design, zal het voor kinderen moeilijk te begrijpen zijn. 
 
 **Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
-Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Er is geen perceptie aanwezig. Sensory Gap is het waarnemen van een object waarbij je geen interpretatie hebt van het signaal.
-
-There is a gap between an object and a computer's ability to sense and describe the object 
-
-Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door geautomatiseerde mechanismen kunnen worden toegewezen of die anderszins ingebouwd zijn in de opslagformaat. De presentatie van het object kan makkelijk worden geïnterpreteerd en begrepen wat het object betekent. De semantische gap kan daarom het best aan de communicatieve aspecten worden gekoppeld. 
 De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal is.  
+
+- Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Er is geen perceptie aanwezig. Sensory Gap is het waarnemen van een object waarbij je geen interpretatie hebt van het signaal. 
+
+- De Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door geautomatiseerde mechanismen kunnen worden toegewezen of die anderszins ingebouwd zijn in de opslagformaat. De presentatie van het object kan makkelijk worden geïnterpreteerd en begrepen wat het object betekent. De Semantische Gap kan daarom het best aan de communicatieve aspecten worden gekoppeld. 
 
 # Week 5
 
