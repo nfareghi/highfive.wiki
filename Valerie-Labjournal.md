@@ -1,6 +1,6 @@
 # Week 1
 ### Ontwerpen
-**#3 ontwerpuitdagingen, vragen, testontwerp**
+**#3 ontwerpuitdagingen, vragen, testontwerp**    
 Op basis van de Kolb-test hebben we gelijkwaardige team gemaakt. Mijn leerstijl is de beslisser, daarom vormde ik een team met andere beslissers. Mijn teamgenoten zijn Isa van der Brugge en Nina Fareghi. Het samenwerken met mensen met dezelfde leerstijl is erg prettig, omdat je op dezelfde manier werkt waardoor het proces soepeler verloopt. 
 
 Omdat wij beslissers zijn, begonnen we ons ontwerpproces met ‘ontwerpen’. We kregen de opdracht 20 problematische overgangen per teamlid op te schrijven. Dit hebben wij aangepakt door deze per persoon op post-its te schrijven en vervolgens gezamenlijk een selectie te maken van de leukste overgangen. Ik vond het brainstormen middels post-its een prettige methode om op originele ideeën te komen, omdat de techniek heel vrij is en de kleuren je vrijer helpt denken en de creatieve geest stimuleert. Op het begin vond het wel lastig om problematische overgangen te beschrijven, omdat ik nog moest inkomen en ik nog binnen de kaders bleef denken. Docent Mio gaf tips over welke richting we op kunnen denken om originelere overgangen te verzinnen. Met die tip kwam ik tot leuke problematische overgangen. Het selecteren van de leukste problematische overgangen ging erg vlot, omdat we het snel met elkaar eens waren. We kozen uiteindelijk gezamenlijk een problematische overgang die dagelijks het meest bij ons van toepassing is en waar wij kansen in zien om een oplossing voor te ontwerpen.
@@ -9,7 +9,7 @@ Vervolgens moesten we per persoon 20 vragen voor de doelgroep formuleren. Het fo
 Om het project in goede banen te leiden hebben we een planning gemaakt voor dit ontwerpblok. Deze planning hebben we gemaakt aan de hand van de issues in Github. Deze hebben we globaal doorgenomen. Ik heb de planning geschreven. De planning was prettig om te hebben, zodat we weten waar we ongeveer aan toe zijn. Tot slot hebben we de ontwerpuitdaging beschreven inclusief een doelgroepbeschrijving. Dit bedachten we gezamenlijk, waarbij een teamlid het noteerde op de Wiki. Ik vond het prettig met deze beschrijvingen te starten, omdat je dan een lijndraad hebt en je project duidelijk inkadert. 
 
 ### Prototypen
-**#5 werken testen met Q Edison**
+**#5 werken testen met Q Edison**    
 Ik had nog geen kennis van de Q Edison, daarom vroeg ik mij op het begin af wat ik met de robot moest doen en hoe ik het zou kunnen toepassen. Door de vragen uit de Wiki te beantwoorden vond ik hier gelukkig snel antwoord op. Om te beginnen ben ik naar de website http://edwareapp.com/#program gegaan om de Q-Edison te programmeren. Hier leerde ik verschillende programma’s samenstellen en programmeren middels een barcode die je kunt printen. Door de Q-Edison aan te sluiten aan de laptop, kon ik de taken installeren en leerde hij taken uitvoeren. We probeerde verschillende combinaties van taken en bedachten welke waarneembare gedragingen we bij de doelgroep kunnen opwekken. Ik wist niet dat er zoveel gedragingen op te wekken zijn met een robot. Het waren er meer dan ik had gedacht. Door het testen van de Q-Edison werd het analyseren van de inputs en outputs steeds gemakkelijker. Zien, horen en voelen zijn de zintuigen die wij kunnen aanspreken bij de doelgroep. Deze kennis zal goed helpen bij het prototypen, omdat ik nu ben gaan inzien hoe hij kan dienen als prototype platform. Tijdens het prototypen kunnen we de Q-Edison gebruiken om de zintuigen aan te spreken om daarmee het keuzeproces te beïnvloeden. We kunnen daarbij de gedragingen testen die opgewerkt worden tijdens het keuzeproces van een film. Het was een leerzame les! 
 
 ### Testen
@@ -18,35 +18,35 @@ In de testfase heb ik kennis opgedaan over gecontroleerde experimenten. We hebbe
 
 Met deze kennis hebben we een eigen hypothesis opgesteld en een test voorbereid met de Q-Edison. We hebben getest wat de snelste weg is (naar de parkeerplaats). We vroegen ons af of menselijke besturing beter is dan zelfsturing van de robot. We hebben de Q-Edsion op hetzelfde punt laten beginnen elke ronde een andere besturing getest. Door met de Q-Edison te testen, konden we de theorie direct in de praktijk toepassen. Dit vond ik een fijne methode om te leren, omdat je de theorie beter gaat begrijpen door het uit te voeren.
 
-### Analyseren
+### Analyseren    
 
 
 
 # Week 2
-### Ontwerpen
-**#18 Probleem opdelen**
+### Ontwerpen   
+**#18 Probleem opdelen**    
 Het formuleren van een heldere begin- en doelsituatie vond ik prettig, omdat we hiermee beter het probleem konden opdelen. De doelsituatie gaf als het ware al een deel van de oplossing aan. Door vervolgens een activity diagram te maken, kon ik goed nadenken over de stappen die tot het doel zouden leiden. Ik wist nog hoe ik een activity diagram moest maken door het vak Building Behavior, waardoor het goed ging. Ik vind het een goede methode om een project mee te starten, omdat je hiermee inzicht krijgt in het proces tussen A en B. Het geeft ook veel inspiratie voor een concept door te kijken hoe je op een unieke manier van A naar B kunt gaan. Aan de hand van mijn activity diagram heb beschreven welke aannames ik doe en. Het is een goede opstap naar een volgende fase doordat je ziet op welke punten je nog informatie te kort komt en wat je dus nog zou moeten testen of onderzoeken. Vervolgens heb ik een testopstelling bedacht om mijn aanname te controleren. Hiermee kon ik bewijzen of ik ongelijk had. Ik vond het erg lastig om een geschikte testopstelling te bepalen, omdat ik rekening moest houden met het feit dat het prototype offline moest zijn aangezien ons product online is. Ik moest daarom goed nadenken over de essentie van mijn aanname en die op een simpele manier testen. Ook heb ik mijn aannames met Nina en Isa besproken en hebben we met elkaar meegedacht. Wat resulteerde in een aantal waardevolle testopstellingen die we goed kunnen testen in de volgende fase. 
 
 ### Prototypen
-**#12 Arduino vs. Q Edison **
+**#12 Arduino vs. Q Edison**   
 Tijdens de ontwerples hebben we gedacht wat we wilde gaan testen en hoe. Ik wilde testen of de omgeving/gezelschap het keuzeproces van de respondent beïnvloedt. Tijdens de prototypeles heb ik kunnen vergelijken of ik met Arduino of met de Q-Edison wil gaan testen. Door overeenkomsten en verschillen te analyseren, kon ik de meerwaarde en kracht van beide robots achterhalen. Hierdoor heb ik besloten om voor de Arduino te gaan, omdat je met Arduino meer mogelijkheden hebt door de uitbreiding van sensoren. Wat erg handig zal zijn bij het uitvoeren van onze test.
 
-### Testen
-**#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**
+### Testen  
+**#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**    
 Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijken hoe we LoRa kunnen toepassen binnen ons concept. Ik weet nog niet hoe ik LoRa kan programmeren en ik denk dat LoRa in de toekomst steeds grootser gaat worden. Daarom wilde ik graag hier kennis en ervaring mee opdoen.
 
-### Analyseren
-**#14 PERCEPTIE versus COGNITIE **
+### Analyseren   
+**#14 PERCEPTIE versus COGNITIE**   
 
 
 
 # Week 3
 ### Ontwerpen
-**Vul het vacuum #25**
+**Vul het vacuum #25**    
 Nu ons concept al meer vorm krijgt, werd het tijd om te kijken hoe ons concept onderdeel kan uitmaken van het ecosysteem van Internet of Things producten. Ik ben gestart met het bekijken van de periodieke tabel van enchanted objects. Ik heb een aantal objecten op Google opgezocht omdat bepaalde namen en vormen mij aanspraken. Uiteindelijk heb ik ervoor gekozen onderzoek te doen naar LoT product Philips Hue. Ik heb deze lampen thuis ook en ik vind het een erg interessant en slim systeem. Ik heb de functies opgezocht en video’s bekijken over de werking van het systeem. Het viel mij op dat je veel extra services (als Spotify, laatst bekeken tv-programma’s) kunt synchroniseren met de Philips Hue app om meer functies te kunnen gebruiken op basis van jouw persoonlijke data. Al deze gekoppelde data draaien mee in het ecosysteem. Dit inspireerde mij erg voor mijn eigen concept. Na het onderzoeken, deelde we onze kennis met elkaar en bedachten we IoT toepassingen voor ons concept. Het onderzoek was erg waardevol, omdat IoT de toekomst is en we hiermee ons product vanuit de digitale wereld met de fysieke wereld kunnen verbinden. Ik heb veel van deze les geleerd, omdat ik mij bewuster ben van de mogelijkheden.
 
 ### Prototypen
-**#27 Sensor, open u!**
+**#27 Sensor, open u!**    
 Nu ik weet wat ik wil testen en met welke robot, ben ik aan de slag gegaan om een unieke sensor te laten werken. Ik heb gekozen voor de LDR-sensor, omdat het licht kan meten (registreren) en ik benieuwd was wat de sfeer van de omgeving zou doen met de besluitvorming. Met licht kun je sfeer bepalen en wellicht kun je ook de keuze beïnvloeden ermee, waardoor beide gezelschap voor dezelfde film kiest. Na een korte introductie van Mio over de sensor, wist ik welke onderdelen in nodig had om de sensor te laten werken, en ook waarom ik die moet gebruiken. Ik heb geleerd hoe ik de LDR-sensor kan toepassen en hoe de sensor de lichtweerstand kan registreren. De sensor werkte, het lampje ging aan. Dat kwam omdat het licht boven een bepaalde waarde kwam. Ik ben veel wijzer geworden over het werkelijke gebruik van Arduino en hoe ik sensoren werkend krijg. Door deze oefening heb ik bijna mijn prototype testbaar gemaakt, ik ga de LDR sensor namelijk gebruiken in mijn test.
 
 ### Testen
@@ -60,6 +60,17 @@ In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjour
 ### Analyseren
 #23 Communicatie als zuivere vorm van informatiedracht
 
+Tijdens deze analyseer les heb ik kennis genomen van het onderwerp 'communicatie'. Door mijn vorige studie was ik al bekend met het Shannon-Weaver model (1940), ook wel "communicatie-model". Maar tijdens deze analyse les zijn we veel meer de diepte in gegaan hierover. In combinatie met het maken van de analyse opdracht ben ik tot het inzicht gekomen dat de mens en computer nooit hetzelfde zullen communiceren. Dit komt door de sensory gap en de semantische gap. Beide caps gaan over de communicatie tussen computer en mens en de interpretatie van het signaal. Computers kunnen een boodschap registreren, maar niet waarnemen. Mensen hebben een perceptie hierover en kunnen gedrag waarnemen. Mensen kunnen ook communiceren zonder boodschap uit te spreken, juist door het signaal dat je gedrag oproept. Dat maakt het verschil. Technologie ontwikkelt zich steeds sneller en verder, waarbij de vraag is of machines taal ooit zullen kunnen begrijpen. Ik heb geleerd dat de toekomst van Mens-Machine-Interactie ligt bij het Brein-Machine interactie. Deze interactie wordt gerealiseerd binnen multimedia als het 'user interface'. Het user interface is het medium tussen de zender en de ontvanger.
+
+Met deze kennis konden er goede conclusies getrokken worden over onze eerste test en concept. Het blijkt dat deze voornamelijk afhankelijk is van communicatie, omdat testpersonen bespreken welke film ze willen kijken. Er is sprake van stemgeluid (boodschap) maar ook van onbewuste communicatie in de zin van gedrag. Deze signalen vangen de testpersonen van elkaar op en interpreteren zij, dit is ook wat ik duidelijk zag tijdens de test. Doordat de ene testpersoon bepaalde signalen verzond en de andere testpersoon deze op basis van zijn perceptie interpreteerde, werd hij meegaander om het met elkaar eens te worden. Deze communicatie heeft dus invloed op de besluitvorming van de mens binnen het keuzeproces van een film. Binnen de eerste test was er ook sprake van ruis.
+
+Daarbij heb ik ook geleerd dat communicatie verstoort kan worden door ruis. Er zijn vier verschillende type ruis: 
+1. Fysieke ruis;
+2. Fysiologische ruis;
+3. (Sociaal)psychologische ruis; 
+4. Semantische Ruis. 
+
+In mijn persoonlijke Wiki zijn de antwoorden op de vragen te vinden: https://github.com/nfareghi/highfive/wiki/Valerie 
 
 
 # Week 5
