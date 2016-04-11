@@ -29,3 +29,9 @@ Men wordt bewust gemaakt van de fase waarin hij/zij zich bevindt binnen het keuz
   
 **Conceptposter**   
 [Bekijk onze conceptposter](https://www.dropbox.com/s/qn4lzujml8xrakk/poster%20ubi.pdf?dl=0)
+
+**Expo uitvoering**
+
+Tijdens de expo hebben we feedback ontvangen van meerdere [testpersonen](https://www.dropbox.com/s/s8qn6eyozcv5qd0/IMG_20160405_103433.jpg?dl=0) op ons concept 'Verlicht'. 
+
+
