@@ -29,9 +29,11 @@ Nu ons concept al meer vorm krijgt, werd het tijd om te kijken hoe ons concept o
 Nu ik weet wat ik wil testen en met welke robot, ben ik aan de slag gegaan om een unieke sensor te laten werken. Ik heb gekozen voor de LDR-sensor, omdat het licht kan meten (registreren) en ik benieuwd was wat de sfeer van de omgeving zou doen met de besluitvorming. Met licht kun je sfeer bepalen en wellicht kun je ook de keuze beïnvloeden ermee, waardoor beide gezelschap voor dezelfde film kiest. Na een korte introductie van Mio over de sensor, wist ik welke onderdelen in nodig had om de sensor te laten werken, en ook waarom ik die moet gebruiken. Ik heb geleerd hoe ik de LDR-sensor kan toepassen en hoe de sensor de lichtweerstand kan registreren. De sensor werkte, het lampje ging aan. Dat kwam omdat het licht boven een bepaalde waarde kwam. Ik ben veel wijzer geworden over het werkelijke gebruik van Arduino en hoe ik sensoren werkend krijg. Door deze oefening heb ik bijna mijn prototype testbaar gemaakt, ik ga de LDR sensor namelijk gebruiken in mijn test.
 
 ### Testen
+**#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service **
+
+
 
 In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
-
 
 
 ### Analyseren
@@ -49,7 +51,12 @@ In teamverband hebben we geverifieerd hoe ons concept voldoet aan de zeven abili
 Deze opdracht was niet van toepassing. Wij doen niks met een interface. Ons product is offline. Wij hebben deze les daarom besteedt aan het aanscherpen van het concept door conclusies uit de laatste test te integreren. 
 
 ### Testen
+**#32 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**
+Ik wilde met mijn team onze eerste hypothese testen: “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. Met deze testopstellingen spreken wij de verschillende cognitieve vaardigheden aan. De cognitieve vaardigheid die voornamelijk wordt aangesproken is waarnemen. Waarnemen in de vorm van zien en horen. De vaardigheid zien wordt aangesproken doormiddel van het zien van de filmcovers. Horen door middel van de meningen van anderen. De belangrijkste cognitieve functie in dit onderzoek is ‘besluitvorming’. Zonder deze cognitieve functie zou het experiment en het concept niet relevant zijn.
 
+Mijn rol in de test was het verzorgen van PopcornTime, het zoeken van testpersonen en het faciliteren van de test. Het faciliteren deed ik samen met Nina. Ik hield gedurende de test de tijd bij, dit was de gecontroleerde variabele. Voor de test vroeg ik de testpersoon hardop te denken en aan te geven hoe hij het opvat. Dit was volgens de onderzoeksmethode ‘Thinking Out loud’ (wizard of ozz). Deze onderzoeksmethode zorgde voor meer diepgang binnen de test. Deze onderzoeksmethode gaf inzicht in het mentale model van de respondent, de respondent vertelde namelijk letterlijk wat hij denkt en hoe hij/zij dingen interpreteert. Na de test stelde ik nog een aantal vragen om een verklaring te krijgen over het vertoonde gedrag en gemaakte keuzes. De "Thinking Out loud" onderzoeksmethode liet het gemakkelijk toe om door te vragen omdat je op dingen in kon halen, waardoor ik meer concrete resultaten kon verkrijgen. Deze onderzoeksmethode zou ik de volgende keer weer toepassen, deze test heeft weer bewezen dat het waardevolle conclusies oplevert.
+
+Het gecontroleerde experiment is uitgevoerd in een rumoerige ruimte op een bank met een tafel. De rumoerige ruimte was achteraf geen goede keuze, omdat het erg afleidend was en wij niet goed konden verstaan wat de testpersoon(en) zeiden, er was sprake van ruis overload. Ook zou ik de onafhankelijke variabele (het gezelschap) volgende keer uit meerdere mensen laten bestaan om te kijken of de keuze dan nog makkelijker wordt. Onze conclusie wijst namelijk nu uit dat door middel van Theory of Mind er samen een keuze gemaakt wordt. Omdat beide personen zich proberen in te leven in elkaar. 
 
 ### Analyseren
 **#29 Theory of Mind & Sociale Intelligentie**   
