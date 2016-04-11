@@ -19,8 +19,24 @@ In de testfase heb ik kennis opgedaan over gecontroleerde experimenten. We hebbe
 Met deze kennis hebben we een eigen hypothesis opgesteld en een test voorbereid met de Q-Edison. We hebben getest wat de snelste weg is (naar de parkeerplaats). We vroegen ons af of menselijke besturing beter is dan zelfsturing van de robot. We hebben de Q-Edsion op hetzelfde punt laten beginnen elke ronde een andere besturing getest. Door met de Q-Edison te testen, konden we de theorie direct in de praktijk toepassen. Dit vond ik een fijne methode om te leren, omdat je de theorie beter gaat begrijpen door het uit te voeren.
 
 ### Analyseren    
+**#7 Toepasselijkheid van menselijke maat op drones**
+Dit was de eerste les analyseren. Ik vond het bijzonder interessant, omdat ik juist door alle praktijkvakken toe was aan theorie om mijn ontwerpkeuzes beter te kunnen ondebrouwen in de toekomst. Tijdens deze les heb ik informatie gekregen over de werking van sensoren van een robot en hoe de sensoren van de mens werken. Dit hebben we gedaan door een vergelijking te maken tussen de menselijke maat en de werking van een robot. Hier werd de Q-Edison bij betrokken. Robots kunnen niet voelen en geen emoties erkennen. Er kwamen termen als 'waarneming' en 'perfectie' aan bod. Ik heb geleerd wat het grote verschil is tussen perceptie en waarneming. Gewaarwording is sensorisch waarnemen van informatie door te meten en te registeren. Perceptie is het interpreteren van geregistreerde prikkels en een besluit nemen over wat er waargenomen is. De robot en mens blijken niet veel van elkaar verschillen, omdat we beide gedrag kunnen aanleren. Ze kunnen reageren op aangeleerde acties. 
 
+Deze theorie is zeer interessant binnen onze transitie, omdat Internet of Things erbij betrokken is en wij dus interactie gaan ontwerpen tussen robot en mens. Door de verschillen en overeenkomsten te hebben geleerd, kan ik deze kennis goed toepassing in ons concept. 
 
+**Aantekeningen tijdens de les:**
+
+Er zijn meer zintuigen dan de bekende 5. 
+
+Sensorische leemte: oriëntatie, contrast en perspectief zijn belangrijk bij hou je iets waarneemt. 
+
+Gestalt laat zien dat de perceptie niet te verklaren is. Gestalt geeft aan hoe je de effecten van perceptie kunt indelen, maar het is geen verklaring er van. Pop-out fenomeen: door middel van kleur, wordt verwart met Gestalt
+
+Onze hersenen kunnen kans berekenen. 
+
+Waarnemen is switchen tussen gelijke waarschijnlijkheden. Perceptie is schaduwen zien; timing en gedragingen koppelen we.
+
+Illusies --> vertrouw niet je eigen waarneming!
 
 # Week 2
 ### Ontwerpen   
