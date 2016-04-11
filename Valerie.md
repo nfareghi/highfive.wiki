@@ -242,43 +242,19 @@ In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjour
 
 ## ANALYSE
 ### #29 Theory of Mind & Sociale Intelligentie
-
-**Reflecteer op de volgende vragen in je persoonlijke Labjournaal:**   
+  
 **1. Waarom is het van belang om kennis te hebben over ToM?**   
-**2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**     
+Theory of Mind is een menselijke behoefte om de ‘gedachten’ en ‘gevoelens’ van anderen te kunnen lezen en je in hen te verplaatsen. Het stelt je in staat om empatisch in te leven in een ander en te handelen. Empathy is een competentie van onze studie. Het is als CMD-er van belang dat je je inleeft in wat gebruikers voelen en denken, zodat we ze met onze producten kunnen helpen. Als je interactie wilt ontwerpen moet je kennis hebben van ToM, omdat je zo ook zintuigen moet prikkelen: neus, mond, oren. Door de gebruiker echt te begrijpen kun je waarde te creëren. 
+
+**2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**   
+- ToM Stories
+- Mind in Eye: Interpretation
+- Heider-Simmel (like) animations: gedrag en interactie herkennen, doordat onze ToM sterk ontwikkeld is
+- Faux pas
+- False-Belief-Task. 
+
 **3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**   
+Gaze betekent oogbeweging of kijkrichting. Voor mensen is de kijkrichting van belangrijk omdat ze hiermee emoties kunnen overbrengen en lezen. Experiment met chimpansees wijst uit dat Theory of Mind vooral plaatsvindt bij mensen. Voor chimpansees is het namelijk niet relevant, omdat ze er niet bewust van zijn dat iemand ze aankijkt. Ze volgen wel je kijkrichting om te zien of je naar iets interessants kijkt, zoals voedsel. Maar niet omdat ze van je gezicht af willen lezen wat je bedoeld. Dat kunnen ze niet. Hangt af van de cultuur hoe iemand interpreteert hoe je kijkt.
+
 **4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**   
-
-**Aantekeningen Theory of Mind**
-Autisme (niet goed kunnen lezen van sociale interacties) hangt samen met theory of mind, omdat er bij hun iets sociaals ontbreekt. 
-
-Theory of mind = een psychologisch model voor ‘de menselijke maat’, is in een innerlijke behoefte van sociale factoren. 
-Theory of mind = Is een menselijke behoefte om de ‘gedachten’ van andere (mens of dier) te kunnen lezen. Dit vermogen is essentieel om sociale relaties te onderhouden. Het stelt je in staat om empathisch in te leven in een ander.
-
-Dagelijkse sociale interactie met andere mensen is essentieel voor ons mens-zijn. Mensen met een affectie ontwikkelen dit niet goed en kunnen niet goed meegaan in groepen. Hoe meer interactie iemand heeft, hoe gelukkiger iemand is. 
-
-Experiment met chimpansees wijst uit dat theory of mind vooral plaatsvind bij mensen.
-
-Theory of Mind oogbewegingen (Gaze = oogbeweging)
-Hangt af van de cultuur hoe iemand interpreteert hoe je kijkt.
-
-Positieve emotie= ontspannen ogen en in het gezicht
-Negatieve emotie = spanning ogen en in het gezicht
-
-Beter concentreren als je minder oogbewegingen hoeft te maken!!! Lees om de 10 minuten een stuk, beter voor je concentratie.
-
-Mensen kijken eerst naar de ogen en dan naar de neus, deze maken iemand herkenbaar.
-
-Meten/ testen of ToM een rol spelen:
-- ToM Stories: 
-- Mind in Eye: 
-- Heider-Simmel (like) animations: gedrag en interactie herkennen, doordat onze ToM sterk ontwikkeld is 
-- Faux pas: 
-- False-Belief-Task: 
-
-Thinking bubble 
-
-**Hoe CMD gebruik kan maken van ToM?**
-De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Peer social skills, zijn de ontwikkeling van ToM. Dit is interessant, omdat je als CMD-er emoties kunt begrijpen en op in kunt spelen. Als je interactie wilt ontwerpen moet je kennis hebben van ToM. zintuigen prikkelen: neus, mond, oren. 
-
-Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
+Zelfs als de ToM niet volledig ontwikkeld is, kan een dier alsnog sociaal intelligent zijn. Dieren communiceren namelijk ook met elkaar en zijn sociaal.   
