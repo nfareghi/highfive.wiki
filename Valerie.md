@@ -199,9 +199,9 @@ Ruis is een verzamelterm voor storingen in communicatie. Ruis kan een signaal ve
 **Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
 De gap (kloof) geeft aan dat de technologie niet interpreteert wat het signaal is.  
 
-- Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Er is geen perceptie aanwezig. Sensory Gap is het waarnemen van een object waarbij je geen interpretatie hebt van het signaal. 
+- Sensory Gap is de kloof tussen het object en de mogelijkheid van de computer om te verklaren wat het object is. Er is geen perceptie aanwezig. Sensory Gap is het waarnemen van een object waarbij je geen interpretatie hebt van het signaal. De sensory cap van multimedia is dat een computer iets kan registreren, maar niet waarnemen wat het is. Een mens kan perceptie hebben hierover. Door deze 'gaten' kunnen computer en mens nooit op dezelfde wijze communiceren. 
 
-- De Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door geautomatiseerde mechanismen kunnen worden toegewezen of die anderszins ingebouwd zijn in de opslagformaat. De presentatie van het object kan makkelijk worden geïnterpreteerd en begrepen wat het object betekent. De Semantische Gap kan daarom het best aan de communicatieve aspecten worden gekoppeld. 
+- De Semantische Gap is de kloof tussen de beschrijvingen die mensen toewijzen en die door computers kunnen worden toegewezen of gecodeerd zijn. Het gaat om de communicatieve aspecten. Op het gebied van multimedia is dit de communicatie tussen mens en computer. De computer en de mens interpreteren communicatie op een andere wijze. De presentatie van het object kan makkelijk worden geïnterpreteerd en worden begrepen wat het object betekent. 
 
 # Week 5
 
