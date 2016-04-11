@@ -1,35 +1,113 @@
-# Ontwerpen
-### Week 1
+# Week 1
+### Ontwerpen
 
-### Week 2
+### Prototypen
 
-### Week 3
+### Testen
 
-### Week 5
+### Analyseren
 
-# Prototype
-### Week 1
 
-### Week 2
 
-### Week 3
+# Week 2
+### Ontwerpen
 
-### Week 5
+### Prototypen
 
-# Testen
-### Week 1
+### Testen
 
-### Week 2
+### Analyseren
 
-### Week 3
 
-### Week 5
+# Week 3
+### Ontwerpen
+**Vul het vacuum #25**
+Nu ons concept al meer vorm krijgt, werd het tijd om te kijken hoe ons concept onderdeel kan uitmaken van het ecosysteem van Internet of Things producten. Ik ben gestart met het bekijken van de periodieke tabel van enchanted objects. Ik heb een aantal objecten op Google opgezocht omdat bepaalde namen en vormen mij aanspraken. Uiteindelijk heb ik ervoor gekozen onderzoek te doen naar LoT product Philips Hue. Ik heb deze lampen thuis ook en ik vind het een erg interessant en slim systeem. Ik heb de functies opgezocht en video’s bekijken over de werking van het systeem. Het viel mij op dat je veel extra services (als Spotify, laatst bekeken tv-programma’s) kunt synchroniseren met de Philips Hue app om meer functies te kunnen gebruiken op basis van jouw persoonlijke data. Al deze gekoppelde data draaien mee in het ecosysteem. Dit inspireerde mij erg voor mijn eigen concept. Na het onderzoeken, deelde we onze kennis met elkaar en bedachten we IoT toepassingen voor ons concept. Het onderzoek was erg waardevol, omdat IoT de toekomst is en we hiermee ons product vanuit de digitale wereld met de fysieke wereld kunnen verbinden. Ik heb veel van deze les geleerd, omdat ik mij bewuster ben van de mogelijkheden.
 
-# Analyseren
-### Week 1
+### Prototypen
+**#27 Sensor, open u!**
+Nu ik weet wat ik wil testen en met welke robot, ben ik aan de slag gegaan om een unieke sensor te laten werken. Ik heb gekozen voor de LDR-sensor, omdat het licht kan meten (registreren) en ik benieuwd was wat de sfeer van de omgeving zou doen met de besluitvorming. Met licht kun je sfeer bepalen en wellicht kun je ook de keuze beïnvloeden ermee, waardoor beide gezelschap voor dezelfde film kiest. Na een korte introductie van Mio over de sensor, wist ik welke onderdelen in nodig had om de sensor te laten werken, en ook waarom ik die moet gebruiken. Ik heb geleerd hoe ik de LDR-sensor kan toepassen en hoe de sensor de lichtweerstand kan registreren. De sensor werkte, het lampje ging aan. Dat kwam omdat het licht boven een bepaalde waarde kwam. Ik ben veel wijzer geworden over het werkelijke gebruik van Arduino en hoe ik sensoren werkend krijg. Door deze oefening heb ik bijna mijn prototype testbaar gemaakt, ik ga de LDR sensor namelijk gebruiken in mijn test.
 
-### Week 2
+### Testen
 
-### Week 3
+In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
 
-### Week 5
+
+
+### Analyseren
+#23 Communicatie als zuivere vorm van informatiedracht
+
+
+
+# Week 5
+### Ontwerpen
+**Stip aan de horizon 1 #33**
+In teamverband hebben we geverifieerd hoe ons concept voldoet aan de zeven abilities van een enchanted object en deden we suggesties hoe het wel mogelijk zou zijn om hoger in de Ladder of enchantment te komen. We hebben de opdracht gezamenlijk uitgevoerd, omdat wij het prettig vinden om te discussiëren over de enchanted objects. We lazen eerst individueel de zeven abilities en bespraken toen na. Isa noteerde onze conclusies op de team Wiki. Ik heb veel geleerd van deze opdracht, omdat ik heb gemerkt dat het concept meer samenhangend en innovatiever wordt. Ook ontdekte ik wat er nog ontbrak in ons concept, waardoor we tot nieuwe ideeën kwamen. Dit vulde de kloven binnen ons concept op. Deze les heeft daarom veel betekend voor het vormen van ons concept. Ook had ik nog geen kennis van ladder van enchanted, waardoor dit voor mij een verrijking van mijn innovatie kennis was. Deze theorie en kennis wil ik toepassen in mijn toekomstige projecten. 
+
+### Prototypen
+**#35 arduino - pc interface #35**
+Deze opdracht was niet van toepassing. Wij doen niks met een interface. Ons product is offline. Wij hebben deze les daarom besteedt aan het aanscherpen van het concept door conclusies uit de laatste test te integreren. 
+
+### Testen
+
+
+### Analyseren
+**#29 Theory of Mind & Sociale Intelligentie**   
+Tijdens de analyse les hebben we kennisgenomen van de Theory of Mind. We hebben zelf een test uitgevoerd over sociale intelligentie, waarbij we de uitdrukking van de persoon moesten aangeven aan de hand van ooguitdrukkingen. Het was een lange test van 40 gezichtsuitdrukkingen. Je kon in totaal 40 punten scoren, ik scoorde uiteindelijk 29. Ik vond de test lastig, omdat de rest van het gezicht ontbrak. De spanning in het gezicht blijkt namelijk ook veel te zeggen over de emotie en betekenis. Daarom was de test extra lastig, omdat je nu alleen de ogen zag. Vervolgens hebben we een concentratie experiment gedaan, waarbij we in een bepaald tempo zinnen moesten lezen die op hetzelfde stuk geprojecteerd werden. Het blijkt dat je je beter kunt concentreren als je minder oogbewegingen hoeft te maken! Ik heb geleerd dat het daarom beter voor je concentratie is als je om de 10 minuten een stuk leest. Door deze voorbeeld experimenten heb ik de ToM beter leren begrijpen. 
+
+_Aantekeningen Theory of Mind_
+Autisme (niet goed kunnen lezen van sociale interacties) hangt samen met theory of mind, omdat er bij hun iets sociaals ontbreekt. 
+
+Theory of mind = een psychologisch model voor ‘de menselijke maat’, is in een innerlijke behoefte van sociale factoren. 
+Theory of mind = Is een menselijke behoefte om de ‘gedachten’ van andere (mens of dier) te kunnen lezen. Dit vermogen is essentieel om sociale relaties te onderhouden. Het stelt je in staat om empathisch in te leven in een ander.
+
+Dagelijkse sociale interactie met andere mensen is essentieel voor ons mens-zijn. Mensen met een affectie ontwikkelen dit niet goed en kunnen niet goed meegaan in groepen. Hoe meer interactie iemand heeft, hoe gelukkiger iemand is. 
+
+Experiment met chimpansees wijst uit dat theory of mind vooral plaatsvind bij mensen. Theory of Mind oogbewegingen (Gaze = oogbeweging) Hangt af van de cultuur hoe iemand interpreteert hoe je kijkt.
+
+Positieve emotie= ontspannen ogen en gezicht
+Negatieve emotie = spanning in de ogen en in het gezicht
+
+Beter concentreren als je minder oogbewegingen hoeft te maken!!! Lees om de 10 minuten een stuk, beter voor je concentratie.
+
+Mensen kijken eerst naar de ogen en dan naar de neus, deze maken iemand herkenbaar.
+
+Meten/ testen of ToM een rol spelen:
+- ToM Stories: 
+- Mind in Eye: 
+- Heider-Simmel (like) animations: gedrag en interactie herkennen, doordat onze ToM sterk ontwikkeld is 
+- Faux pas: 
+- False-Belief-Task: 
+
+Kennis hebben van Theory of Mind is erg van belang voor ontwerpers bij Persuasive Design. Het benutten van ToM kan bijvoorbeeld bij de interactie tussen mens en robot bijdragen aan een betere ervaring.
+
+**Hoe CMD gebruik kan maken van ToM?**   
+De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Peer social skills, zijn de ontwikkeling van ToM. Dit is interessant, omdat je als CMD-er emoties kunt begrijpen en op in kunt spelen. Als je interactie wilt ontwerpen moet je kennis hebben van ToM. zintuigen prikkelen: neus, mond, oren. 
+
+Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
+
+# Week 6
+In week 6 hadden we geen les, daarom heb ik met mijn team deze week gebruikt om een tweede test uit te voeren. Mijn rol was om de test voor te bereiden, te faciliteren en conclusies hierover te schrijven. De test bestond uit drie delen; een test zonder impulsen, test met geluid, test met lichttransities. Wij hebben hiervoor gekozen, omdat we op deze manier konden vergelijken welke invloed licht en geluid hebben op de besluitvorming binnen het keuzeproces van een film. Tijdens de test heb ik video opnames gemaakt, om naderhand goede conclusies te kunnen trekken. Deze hebben we verwerkt in de [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal).
+
+# Week 7
+**Github in orde maken**
+Deze week hadden we ook geen lees meer. Ik ben daarom met mijn team samengekomen om de Github Wiki door te lopen en alles compleet te maken. We hebben alle issues gestructureerd op chronologische volgorde en ingedeeld per week. Daarnaast hebben we aan al onze uitwerkingen van de opdracht de juiste naam van het issue toegevoegd. Op deze manier zal het duidelijker te volgen zijn voor de beoordelaars van onze Github. 
+
+**Expo voorbereiden**
+Vervolgens hebben we voorbereidingen getroffen voor de expo. We bespraken hoe we het gaan aanpakken en wat de benodigdheden zijn. Vervolgens heb ik een logo ontworpen (foto) voor ons concept ‘Verlicht’ en samen met Isa een conceptposter gemaakt. 
+
+**LoRa workshop**
+Daarnaast heb ik deze week de LoRa workshop gedaan (woensdag 30 maart). Isa en Nina hadden zich ook voor deze workshop ingeschreven, zodat wij konden nadenken hoe LoRa eventueel kon bijdragen aan ons concept. De workshop begon met een presentatie waarin alle mogelijkheden van LoRa geïntroduceerd werden. Hierdoor kregen wij een goed beeld hoe wij LoRa kunnen toepassen en wat de voordelen ervan zijn. Aan het einde van de workshop hebben we in kleine groepjes nog kunnen werken met LoRa. Samen met Nina en Isa heb ik haar in elkaar gezet. Dit was helaas erg complex. We besloten daarom niks met LoRa te gaan doen in ons concept. Ook was de workshop dicht op de expo gepland, waardoor we geen tijd meer hadden om eventueel wel LoRa te integreren in ons concept. 
+
+# Week 8
+**Expo**
+In week 8 vond de expo plaats. Hier hebben wij ons concept ‘Verlicht’ gepresenteerd. We hebben ons Arduino prototype in een doos geplaatst, zodat de omgeving donker is en de lichttransities beter zichtbaar zijn. Om de context van het product te verduidelijken hebben we dvd’s erbij gelegd en een aantal in de doos gezet. De testpersoon moest in de doos kiezen uit het aantal video’s binnen de tijd van de lichttransities. Tijdens de expo hebben we door middel van dit testbaar prototype feedback kunnen verkrijgen op ons product. We spraken mensen aan om ons prototype te testen. Uit de feedback van de testpersonen konden wij concluderen dat de testoptelling nog helemaal geschikt was. Dit kwam omdat de lampjes van de Arduino niet fel genoeg was, en de lichttransitie hierdoor niet optimaal te waarnemen was. Toch hadden de testpersonen wel het idee dat ze door de lichttransities sneller een keuze hebben gemaakt, omdat ze bewust werden van tijd. Ze zagen het als een spel, waardoor ze wilde proberen binnen de tijd te blijven. Hieruit kan ik concluderen dat het product een positief effect heeft op de problematische overgang en het keuzeproces wordt versneld. De volgende keer zou ik ook graag aan meerdere docenten feedback vragen, nu hebben we alleen feedback ontvangen van Raoul. Dit was erg fijne feedback, waardoor ik denk dat er meer kennis te vergaren was. Ook zou ik in het vervolg een product verder willen uitwerken, zodat het echt op een product lijkt en minder op een prototype. 
+
+# Reflectie module UbiPsy
+Op het begin van deze module was de insteek van het combineren van twee totaal verschillende vakken nog heel vaag in mijn ogen. Ik zag het verband niet helemaal tussen Ubicom en Design Psychologie. Dit omdat beide vakken ver uit elkaar liggen en ze beide op andere aspecten focussen. Dit vond ik erg zonde, omdat ik nu het idee heb dat ik beide vakken voor de helft heb geleerd en er meer kennis uit te halen was. 
+
+Ook moest ik op het beging erg wennen aan Github, omdat we nog geen duidelijke paginastructuur hadden en berichten door elkaar gingen posten. Dit hadden we vanaf het begin al per week in moeten delen. Ook ben ik van mening dat Github geen efficiënte blog is om je labjournals en opdrachten in bij te houden, omdat je geen dropdownmenu kunt maken. Dit maakt het onoverzichtelijk en chaotisch werken. Ik heb de meerwaarde van Github nog niet gezien, wellicht is die er zeker!
+
+De module was opgedeeld in de vier fases van het ontwerpproces. Dit was op het begin ook nog vrij onduidelijk, omdat ze eerst voor mijn gevoel niet samenhingen. Veel opdrachten waren gericht op het ontdekken van nieuwe ervaring, waarbij het concept minder betrokken werd. Als het vormen van je concept meer betrokken zou worden in de opdrachten, had ik het verband misschien denk ik sneller gezien. Op het gebied van Design Psychologie ging dit wel goed. Door de theorie toe te passen in het concept en robot, kon ik Design Psychologie wel gemakkelijker begrijpen. Hier was ik mij eerst nog niet bewust van, omdat alles nog nieuw was en de lessen onsamenhangend leken. Maar door de theory steeds weer in het concept toe te passen, heb ik het concept goed kunnen onderbouwen. Zo heb ik spelenderwijs veel geleerd!
+
+Het werken in de vier ontwerpfases vond ik steeds prettiger worden, omdat je iedere week een proces doorloopt en gemakkelijk kon itereren. Ik was mij door de aparte fases ook meer bewust van wat ik in elke fase moest doen, omdat hier een aparte les en omgeving voor was. Dat vond ik zeer positief! Het is jammer dat de samenhang op het begin ontbrak, want de insteek van de module vind ik nog best slim. Voor de volgende keer zou de samenhang duidelijker gemaakt moeten worden of een of andere manier.
