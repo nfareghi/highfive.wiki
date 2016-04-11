@@ -1,9 +1,22 @@
 # Week 1
 ### Ontwerpen
+**#3 ontwerpuitdagingen, vragen, testontwerp**
+Op basis van de Kolb-test hebben we gelijkwaardige team gemaakt. Mijn leerstijl is de beslisser, daarom vormde ik een team met andere beslissers. Mijn teamgenoten zijn Isa van der Brugge en Nina Fareghi. Het samenwerken met mensen met dezelfde leerstijl is erg prettig, omdat je op dezelfde manier werkt waardoor het proces soepeler verloopt. 
+
+Omdat wij beslissers zijn, begonnen we ons ontwerpproces met ‘ontwerpen’. We kregen de opdracht 20 problematische overgangen per teamlid op te schrijven. Dit hebben wij aangepakt door deze per persoon op post-its te schrijven en vervolgens gezamenlijk een selectie te maken van de leukste overgangen. Ik vond het brainstormen middels post-its een prettige methode om op originele ideeën te komen, omdat de techniek heel vrij is en de kleuren je vrijer helpt denken en de creatieve geest stimuleert. Op het begin vond het wel lastig om problematische overgangen te beschrijven, omdat ik nog moest inkomen en ik nog binnen de kaders bleef denken. Docent Mio gaf tips over welke richting we op kunnen denken om originelere overgangen te verzinnen. Met die tip kwam ik tot leuke problematische overgangen. Het selecteren van de leukste problematische overgangen ging erg vlot, omdat we het snel met elkaar eens waren. We kozen uiteindelijk gezamenlijk een problematische overgang die dagelijks het meest bij ons van toepassing is en waar wij kansen in zien om een oplossing voor te ontwerpen.
+
+Vervolgens moesten we per persoon 20 vragen voor de doelgroep formuleren. Het formuleren van vragen ging gemakkelijk, omdat ik tegelijkertijd interacteerde met PopcornTime en Netflix. Door in de juiste context te zitten kon mij beter inleven in het onderwerp en de problemen. Daarnaast discussieerde ik met mijn teamgenoten om tot andere denkrichtingen te komen. We inspireerde elkaar. Vervolgens hebben we de vragen samengevoegd en deze vragen geprioriteerd. Door het prioriteren van de vragen, krijg je meer inzicht in het belangrijkste aspect binnen het probleem en ontdekt je de kern. Dit is een goed startpunt voor ons ontwerp.
+Om het project in goede banen te leiden hebben we een planning gemaakt voor dit ontwerpblok. Deze planning hebben we gemaakt aan de hand van de issues in Github. Deze hebben we globaal doorgenomen. Ik heb de planning geschreven. De planning was prettig om te hebben, zodat we weten waar we ongeveer aan toe zijn. Tot slot hebben we de ontwerpuitdaging beschreven inclusief een doelgroepbeschrijving. Dit bedachten we gezamenlijk, waarbij een teamlid het noteerde op de Wiki. Ik vond het prettig met deze beschrijvingen te starten, omdat je dan een lijndraad hebt en je project duidelijk inkadert. 
 
 ### Prototypen
+**#5 werken testen met Q Edison**
+Ik had nog geen kennis van de Q Edison, daarom vroeg ik mij op het begin af wat ik met de robot moest doen en hoe ik het zou kunnen toepassen. Door de vragen uit de Wiki te beantwoorden vond ik hier gelukkig snel antwoord op. Om te beginnen ben ik naar de website http://edwareapp.com/#program gegaan om de Q-Edison te programmeren. Hier leerde ik verschillende programma’s samenstellen en programmeren middels een barcode die je kunt printen. Door de Q-Edison aan te sluiten aan de laptop, kon ik de taken installeren en leerde hij taken uitvoeren. We probeerde verschillende combinaties van taken en bedachten welke waarneembare gedragingen we bij de doelgroep kunnen opwekken. Ik wist niet dat er zoveel gedragingen op te wekken zijn met een robot. Het waren er meer dan ik had gedacht. Door het testen van de Q-Edison werd het analyseren van de inputs en outputs steeds gemakkelijker. Zien, horen en voelen zijn de zintuigen die wij kunnen aanspreken bij de doelgroep. Deze kennis zal goed helpen bij het prototypen, omdat ik nu ben gaan inzien hoe hij kan dienen als prototype platform. Tijdens het prototypen kunnen we de Q-Edison gebruiken om de zintuigen aan te spreken om daarmee het keuzeproces te beïnvloeden. We kunnen daarbij de gedragingen testen die opgewerkt worden tijdens het keuzeproces van een film. Het was een leerzame les! 
 
 ### Testen
+**#9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren**
+In de testfase heb ik kennis opgedaan over gecontroleerde experimenten. We hebben eerst twee filmpjes gekeken en aantekeningen gemaakt. Ik heb geleerd uit welke basiselementen een gecontroleerd experiment bestaat: onafhankelijke variabelen (aanleiding), afhankelijke variabelen (gevolg) en gecontroleerde variabelen (contant). Zo heb ik geleerd dat als je het onafhankelijke variabelen opzettelijk verandert, dat de afhankelijke variabelen daarop reageren. Waardoor je uiteindelijk een goede vergelijking kunt maken en conclusies kunt trekken. Om goed te kunnen vergelijken heb ik geleerd dat je alle variabelen op een gelijk punt moet laten starten, zodat je een “fair test” hebt. Je test moet eerlijk zijn om gedragingen goed te kunnen analyseren en je zo betere conclusies over je hypothesis kunt trekken. Je hebt controle over de experimenten. 
+
+Met deze kennis hebben we een eigen hypothesis opgesteld en een test voorbereid met de Q-Edison. We hebben getest wat de snelste weg is (naar de parkeerplaats). We vroegen ons af of menselijke besturing beter is dan zelfsturing van de robot. We hebben de Q-Edsion op hetzelfde punt laten beginnen elke ronde een andere besturing getest. Door met de Q-Edison te testen, konden we de theorie direct in de praktijk toepassen. Dit vond ik een fijne methode om te leren, omdat je de theorie beter gaat begrijpen door het uit te voeren.
 
 ### Analyseren
 
@@ -11,12 +24,20 @@
 
 # Week 2
 ### Ontwerpen
+**#18 Probleem opdelen**
+Het formuleren van een heldere begin- en doelsituatie vond ik prettig, omdat we hiermee beter het probleem konden opdelen. De doelsituatie gaf als het ware al een deel van de oplossing aan. Door vervolgens een activity diagram te maken, kon ik goed nadenken over de stappen die tot het doel zouden leiden. Ik wist nog hoe ik een activity diagram moest maken door het vak Building Behavior, waardoor het goed ging. Ik vind het een goede methode om een project mee te starten, omdat je hiermee inzicht krijgt in het proces tussen A en B. Het geeft ook veel inspiratie voor een concept door te kijken hoe je op een unieke manier van A naar B kunt gaan. Aan de hand van mijn activity diagram heb beschreven welke aannames ik doe en. Het is een goede opstap naar een volgende fase doordat je ziet op welke punten je nog informatie te kort komt en wat je dus nog zou moeten testen of onderzoeken. Vervolgens heb ik een testopstelling bedacht om mijn aanname te controleren. Hiermee kon ik bewijzen of ik ongelijk had. Ik vond het erg lastig om een geschikte testopstelling te bepalen, omdat ik rekening moest houden met het feit dat het prototype offline moest zijn aangezien ons product online is. Ik moest daarom goed nadenken over de essentie van mijn aanname en die op een simpele manier testen. Ook heb ik mijn aannames met Nina en Isa besproken en hebben we met elkaar meegedacht. Wat resulteerde in een aantal waardevolle testopstellingen die we goed kunnen testen in de volgende fase. 
 
 ### Prototypen
+**#12 Arduino vs. Q Edison **
+Tijdens de ontwerples hebben we gedacht wat we wilde gaan testen en hoe. Ik wilde testen of de omgeving/gezelschap het keuzeproces van de respondent beïnvloedt. Tijdens de prototypeles heb ik kunnen vergelijken of ik met Arduino of met de Q-Edison wil gaan testen. Door overeenkomsten en verschillen te analyseren, kon ik de meerwaarde en kracht van beide robots achterhalen. Hierdoor heb ik besloten om voor de Arduino te gaan, omdat je met Arduino meer mogelijkheden hebt door de uitbreiding van sensoren. Wat erg handig zal zijn bij het uitvoeren van onze test.
 
 ### Testen
+**#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**
+Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijken hoe we LoRa kunnen toepassen binnen ons concept. Ik weet nog niet hoe ik LoRa kan programmeren en ik denk dat LoRa in de toekomst steeds grootser gaat worden. Daarom wilde ik graag hier kennis en ervaring mee opdoen.
 
 ### Analyseren
+**#14 PERCEPTIE versus COGNITIE **
+
 
 
 # Week 3
