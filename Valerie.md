@@ -95,7 +95,7 @@ Op basis van mijn Activity Diagram stel ik een aantal aannames.
 3. Mijn derde aanname is dat de omgeving de keuze beïnvloed. 
 
 **Testopstelling**    
-1. Om mijn aanname te testen, ga ik een Paper prototype maken. Ik ga de test uitvoeren bij 2 testpersonen, zodat ik kan vergelijken en kan bewijzen dat ik het fout heb. Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en geen laptop erbij te betrekken. Om dit te realiseren ga ik schermen schetsen van de verschillende activiteiten. 
+1.  Om mijn aanname te testen, ga ik een Paper prototype maken. Ik ga de test uitvoeren bij 2 testpersonen, zodat ik kan vergelijken en kan bewijzen dat ik het fout heb. Het paper prototype ga ik low-fi uitvoeren door gebruik te maken van papier en geen laptop erbij te betrekken. Om dit te realiseren ga ik schermen schetsen van de verschillende activiteiten. 
 
 2. De testopstelling die geschikt is om deze aanname te testen, is een testpersoon op Netflix of PopcornTime een film te laten kiezen. Ik zal "thinking out loud" toepassen om erachter te komen welke elementen echt van belang zijn om een goede keuze te maken. Daarbij kan ik met "thinking out loud" de gedachte en gevoelens van de testpersoon beter begrijpen en betere conclusies trekken.
 
