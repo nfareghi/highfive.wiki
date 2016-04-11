@@ -179,11 +179,10 @@ Een andere sensor gebruiken of een andere technische opstellen toepassen
 
 ## TEST
 ### #21 Uitvoer gecontroleerde test van het IoT apparaat en/of service   
-_Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is._
-Het gecontroleerde experiment is uitgevoerd in een rumoerige ruimte op een bank met een tafel. De rumoerige ruimte was achteraf geen goede keuze, omdat het erg afleidend was en wij niet goed konden verstaan wat de testpersoon(en) zeiden, er was sprake van ruis overload.  
-Ik was verantwoordelijk voor het verzorgen van PopcornTime en het bijhouden van de tijd. Na de test stelden we nog een aantal vragen om een verklaring te krijgen van het vertoonde gedrag en gemaakte keuzes.
 
-De toegepaste onderzoeksmethode ‘Thinking Out loud’ (wizard of ozz) zorgde voor meer diepgang binnen de test. Deze onderzoeksmethode gaf inzicht in het mentale model van de respondent, de respondent verteld namelijk letterlijk wat hij denkt en hoe hij/zij dingen interpreteert. Het gaf ons ook de mogelijkheid door te vragen, waardoor je meer concrete resultaten kunt verkrijgen.
+In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
+
+In mijn [individuele labjournal](https://github.com/nfareghi/highfive/wiki/Valerie-Labjournal) is mijn reflectie te lezen.
 
 ## ANALYSE
 **Communicatie als zuivere vorm van informatiedracht #23**
@@ -220,9 +219,7 @@ Deze opdracht is niet van toepassing
 ## TESTEN
 ### #31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service
 
-In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
-
-### Reflectie test
+In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen. In mijn persoonlijke labjournal reflecteer ik op de test.
 
 
 ## ANALYSE
