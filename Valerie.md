@@ -55,7 +55,6 @@ Baby -> tiener
 ### #9 (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren
 
 [In team uitgevoerd](https://github.com/nfareghi/highfive/wiki/Week-1)    
-Reflecteren
 
 ## ANALYSE
 ### #7 Toepasselijkheid van menselijke maat op drones
@@ -114,8 +113,8 @@ https://github.com/nfareghi/highfive/wiki/Week-2
 Ik zou voor een toepassing van Arduino kiezen, omdat Arduino meerdere mogelijkheden heeft en je daarmee dus beter kunt prototypen. Met Arduino kun je je prototype namelijk zelf een eigen vorm geven doordat je hem letterlijk kunt bouwen met specifieke sensoren. De Q-Edison zie ik meer als een oefen-robot om alvast kennis te maken met Arduino, omdat hij simpeler is.
 
 ## TEST
-### #16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop    
-Reflecteer in je persoonlijk lab-journaal op het waarom van deze keuze en welke verwachting je daarbij hebt.
+### #16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop      
+Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijken hoe we LoRa kunnen toepassen binnen ons concept. Ik weet nog niet hoe ik LoRa kan programmeren en ik denk dat LoRa in de toekomst steeds grootser gaat worden. Daarom wilde ik graag hier kennis en ervaring mee opdoen.
 
 ## ANALYSE
 **PERCEPTIE versus COGNITIE #14**
