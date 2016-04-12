@@ -54,12 +54,10 @@ Ik heb gekozen voor de LoRa workshop, omdat het mij interessant leek om te kijke
 ### Analyseren   
 **#14 PERCEPTIE versus COGNITIE**   
 
-Tijdens deze analyse les zijn we ingegaan op psychologische 
+Tijdens deze analyse les zijn we ingegaan op psychologische aspecten van het cognitief model en het mentaal model. We bespraken de definitie ervan en de verschillen daartussen. Cognitief model gaat vooral over het lerend vermogen en mentaal model over het beeld dat iemand van de wereld heeft aan de hand van de sociale context. Daarbij kregen we ook theorie over de cognitieve functies, semiothiek en affordance. Zo heb ik geleerd dat het vermogen om te kunnen leren een cognitieve vaardigheid is. Zo moet valt symbolenleer onder semiotiek, omdat je de betekenis aangeleerd hebt. 
+Ik dacht altijd dat emoties met gevoel te maken hadden, maar dat is niet zo. Ik heb geleerd dat je emoties zijn aangeleerd en daarom rationeel zijn. Dit omdat het denkproces eraan gekoppeld is, wat het rationeel maakt. Maar waar je je zintuigen voor gebruikt heeft weer te maken met perceptie. Deze theorie vond ik nog erg lastig, omdat ik de verschillen en verbanden met de Arduino nog niet zo goed zag. Maar dit werd gelukkig steeds duidelijker door voorbeelden. 
 
-
-naar psychologische aspecten die gedrag van de mens kunnen beïnvloeden. Bijvoorbeeld het stroop effect, dit houdt in dat je verschillende informatie doorkrijgt. Bijvoorbeeld de kleur ‘rood’ geschreven in het geel. Hierdoor duurt het langer voor je een oordeel kan vellen. Ook hebben wij het gehad over lateralisatie, dat inhoud dat een van de hersenhelften dominanter is. Aan de hand van een test kwam naar voren dat mijn rechterhersenhelft dominanter is. Deze helft bevat het creatieve deel van de hersenen. Ik heb zelf ook een test uitgevoerd om te ontdekken welke hersenhelft dominanter is. De uitkomst van de test was dat mijn rechterhersenhelft dominanter is. Hieronder leest u mijn aantekeningen van de analyse les:
-
-![Uitslag brain test](https://www.dropbox.com/s/ynqphyu8l8ndqxl/Test.png?dl=0)
+Om kennis over hersenhelft dominantie 'lateralisatie' goed te begrijpen, hebben we een [test](https://www.dropbox.com/s/ynqphyu8l8ndqxl/Test.png?dl=0) op de computer gedaan. Het blijkt dat mijn rechter hersenhelft dominanter is. Dit is de creatievere hersenhelft. In de test kwam vaak een stroopeffect voor, je werd namelijk aangesproken op je cognitief model. Je kreeg informatie op twee manieren door, waardoor een besluit nemen over je waarneming langer duurde.  
 
 **Aantekeningen tijdens de les:**
 
@@ -68,7 +66,7 @@ Ieder oog registreert een eigen gedeelte van de wereld en stuurt dat naar de her
 _Cognitieve vaardigheden:_
 Cognitieve vaardigheden hebben te maken met het lerend vermogen van de mensen. Zoals: taal, lopen, denken, geheugen, stemming (emotie), waarnemen, autonome lichaamsfuncties (hartslag). Je emoties zijn aangeleerd en rationeel, omdat het denkproces dat eraan gekoppeld is rationeel is.
 
-Experiment uitvoeren op basis van een cognitief fenomeen: soopeffect. 
+Experiment uitvoeren op basis van een cognitief fenomeen: stroopeffect. 
 
 Het kan iemand in een sociaal-culturele context helpen. 
 Het mentale model gaat over keuzes maken. 
