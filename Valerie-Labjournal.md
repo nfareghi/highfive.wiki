@@ -103,8 +103,8 @@ Het gecontroleerde experiment hebben we uitgevoerd in een rustige open ruimte. H
 
 In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
 
-### Analyseren    
-#23 Communicatie als zuivere vorm van informatiedracht    
+# Analyseren    
+### #23 Communicatie als zuivere vorm van informatiedracht    
 
 Tijdens deze analyseer les heb ik kennis genomen van het onderwerp 'communicatie'. Door mijn vorige studie was ik al bekend met het Shannon-Weaver model (1940), ook wel "communicatie-model". Maar tijdens deze analyse les zijn we veel meer de diepte in gegaan hierover. In combinatie met het maken van de analyse opdracht ben ik tot het inzicht gekomen dat de mens en computer nooit hetzelfde zullen communiceren. Dit komt door de sensory gap en de semantische gap. Beide caps gaan over de communicatie tussen computer en mens en de interpretatie van het signaal. Computers kunnen een boodschap registreren, maar niet waarnemen. Mensen hebben een perceptie hierover en kunnen gedrag waarnemen. Mensen kunnen ook communiceren zonder boodschap uit te spreken, juist door het signaal dat je gedrag oproept. Dat maakt het verschil. Technologie ontwikkelt zich steeds sneller en verder, waarbij de vraag is of machines taal ooit zullen kunnen begrijpen. Ik heb geleerd dat de toekomst van Mens-Machine-Interactie ligt bij het Brein-Machine interactie. Deze interactie wordt gerealiseerd binnen multimedia als het 'user interface'. Het user interface is het medium tussen de zender en de ontvanger.
 
