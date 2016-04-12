@@ -91,9 +91,9 @@ Nu ons concept al meer vorm krijgt, werd het tijd om te kijken hoe ons concept o
 **#27 Sensor, open u!**    
 Nu ik weet wat ik wil testen en met welke robot, ben ik aan de slag gegaan om een unieke sensor te laten werken. Ik heb gekozen voor de LDR-sensor, omdat het licht kan meten (registreren) en ik benieuwd was wat de sfeer van de omgeving zou doen met de besluitvorming. Met licht kun je sfeer bepalen en wellicht kun je ook de keuze beïnvloeden ermee, waardoor beide gezelschap voor dezelfde film kiest. Na een korte introductie van Mio over de sensor, wist ik welke onderdelen in nodig had om de sensor te laten werken, en ook waarom ik die moet gebruiken. Ik heb geleerd hoe ik de LDR-sensor kan toepassen en hoe de sensor de lichtweerstand kan registreren. De sensor werkte, het lampje ging aan. Dat kwam omdat het licht boven een bepaalde waarde kwam. Ik ben veel wijzer geworden over het werkelijke gebruik van Arduino en hoe ik sensoren werkend krijg. Door deze oefening heb ik bijna mijn prototype testbaar gemaakt, ik ga de LDR sensor namelijk gebruiken in mijn test.
 
-### Testen     
-**#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service **
-De eerste test die we hebben uitgevoerd was bedoeld om onze eerste hypothese te testen:
+### Testen       
+**#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service**     
+De eerste test die we hebben uitgevoerd was bedoeld om onze eerste hypothese te testen:   
 
 >  “Het keuzeproces voor een film wordt gemakkelijker wanneer de gebruiker bewust wordt van tijdsdruk”.
 
@@ -103,8 +103,8 @@ Het gecontroleerde experiment hebben we uitgevoerd in een rustige open ruimte. H
 
 In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
 
-### Analyseren    
-**#23 Communicatie als zuivere vorm van informatiedracht **   
+### Analyseren     
+**#23 Communicatie als zuivere vorm van informatiedracht**   
 Tijdens deze analyseer les heb ik kennis genomen van het onderwerp 'communicatie'. Door mijn vorige studie was ik al bekend met het Shannon-Weaver model (1940), ook wel "communicatie-model". Maar tijdens deze analyse les zijn we veel meer de diepte in gegaan hierover. In combinatie met het maken van de analyse opdracht ben ik tot het inzicht gekomen dat de mens en computer nooit hetzelfde zullen communiceren. Dit komt door de sensory gap en de semantische gap. Beide caps gaan over de communicatie tussen computer en mens en de interpretatie van het signaal. Computers kunnen een boodschap registreren, maar niet waarnemen. Mensen hebben een perceptie hierover en kunnen gedrag waarnemen. Mensen kunnen ook communiceren zonder boodschap uit te spreken, juist door het signaal dat je gedrag oproept. Dat maakt het verschil. Technologie ontwikkelt zich steeds sneller en verder, waarbij de vraag is of machines taal ooit zullen kunnen begrijpen. Ik heb geleerd dat de toekomst van Mens-Machine-Interactie ligt bij het Brein-Machine interactie. Deze interactie wordt gerealiseerd binnen multimedia als het 'user interface'. Het user interface is het medium tussen de zender en de ontvanger.
 
 Met deze kennis konden er goede conclusies getrokken worden over onze eerste test en concept. Het blijkt dat deze voornamelijk afhankelijk is van communicatie, omdat testpersonen bespreken welke film ze willen kijken. Er is sprake van stemgeluid (boodschap) maar ook van onbewuste communicatie in de zin van gedrag. Deze signalen vangen de testpersonen van elkaar op en interpreteren zij, dit is ook wat ik duidelijk zag tijdens de test. Doordat de ene testpersoon bepaalde signalen verzond en de andere testpersoon deze op basis van zijn perceptie interpreteerde, werd hij meegaander om het met elkaar eens te worden. Deze communicatie heeft dus invloed op de besluitvorming van de mens binnen het keuzeproces van een film. Binnen de eerste test was er ook sprake van ruis.
