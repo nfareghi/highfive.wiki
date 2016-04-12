@@ -82,17 +82,16 @@ Autisme een grote rol spelen bij ons concept om dat fenomeen te dempen.
 Cognitief disifonance fenomeen: verhaal verdraaien om achteraf het verhaal te vertellen.
 
 
-
 # Week 3
 ### Ontwerpen
-**Vul het vacuum #25**    
+**Vul het vacuum #25**      
 Nu ons concept al meer vorm krijgt, werd het tijd om te kijken hoe ons concept onderdeel kan uitmaken van het ecosysteem van Internet of Things producten. Ik ben gestart met het bekijken van de periodieke tabel van enchanted objects. Ik heb een aantal objecten op Google opgezocht omdat bepaalde namen en vormen mij aanspraken. Uiteindelijk heb ik ervoor gekozen onderzoek te doen naar LoT product Philips Hue. Ik heb deze lampen thuis ook en ik vind het een erg interessant en slim systeem. Ik heb de functies opgezocht en video’s bekijken over de werking van het systeem. Het viel mij op dat je veel extra services (als Spotify, laatst bekeken tv-programma’s) kunt synchroniseren met de Philips Hue app om meer functies te kunnen gebruiken op basis van jouw persoonlijke data. Al deze gekoppelde data draaien mee in het ecosysteem. Dit inspireerde mij erg voor mijn eigen concept. Na het onderzoeken, deelde we onze kennis met elkaar en bedachten we IoT toepassingen voor ons concept. Het onderzoek was erg waardevol, omdat IoT de toekomst is en we hiermee ons product vanuit de digitale wereld met de fysieke wereld kunnen verbinden. Ik heb veel van deze les geleerd, omdat ik mij bewuster ben van de mogelijkheden.
 
 ### Prototypen
 **#27 Sensor, open u!**    
 Nu ik weet wat ik wil testen en met welke robot, ben ik aan de slag gegaan om een unieke sensor te laten werken. Ik heb gekozen voor de LDR-sensor, omdat het licht kan meten (registreren) en ik benieuwd was wat de sfeer van de omgeving zou doen met de besluitvorming. Met licht kun je sfeer bepalen en wellicht kun je ook de keuze beïnvloeden ermee, waardoor beide gezelschap voor dezelfde film kiest. Na een korte introductie van Mio over de sensor, wist ik welke onderdelen in nodig had om de sensor te laten werken, en ook waarom ik die moet gebruiken. Ik heb geleerd hoe ik de LDR-sensor kan toepassen en hoe de sensor de lichtweerstand kan registreren. De sensor werkte, het lampje ging aan. Dat kwam omdat het licht boven een bepaalde waarde kwam. Ik ben veel wijzer geworden over het werkelijke gebruik van Arduino en hoe ik sensoren werkend krijg. Door deze oefening heb ik bijna mijn prototype testbaar gemaakt, ik ga de LDR sensor namelijk gebruiken in mijn test.
 
-### Testen
+### Testen     
 **#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service **
 De eerste test die we hebben uitgevoerd was bedoeld om onze eerste hypothese te testen:
 
@@ -104,8 +103,8 @@ Het gecontroleerde experiment hebben we uitgevoerd in een rustige open ruimte. H
 
 In onze [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal) zijn alle aspecten van het gecontroleerde experiment te lezen.
 
-### Analyseren
-#23 Communicatie als zuivere vorm van informatiedracht
+### Analyseren    
+#23 Communicatie als zuivere vorm van informatiedracht    
 
 Tijdens deze analyseer les heb ik kennis genomen van het onderwerp 'communicatie'. Door mijn vorige studie was ik al bekend met het Shannon-Weaver model (1940), ook wel "communicatie-model". Maar tijdens deze analyse les zijn we veel meer de diepte in gegaan hierover. In combinatie met het maken van de analyse opdracht ben ik tot het inzicht gekomen dat de mens en computer nooit hetzelfde zullen communiceren. Dit komt door de sensory gap en de semantische gap. Beide caps gaan over de communicatie tussen computer en mens en de interpretatie van het signaal. Computers kunnen een boodschap registreren, maar niet waarnemen. Mensen hebben een perceptie hierover en kunnen gedrag waarnemen. Mensen kunnen ook communiceren zonder boodschap uit te spreken, juist door het signaal dat je gedrag oproept. Dat maakt het verschil. Technologie ontwikkelt zich steeds sneller en verder, waarbij de vraag is of machines taal ooit zullen kunnen begrijpen. Ik heb geleerd dat de toekomst van Mens-Machine-Interactie ligt bij het Brein-Machine interactie. Deze interactie wordt gerealiseerd binnen multimedia als het 'user interface'. Het user interface is het medium tussen de zender en de ontvanger.
 
@@ -119,18 +118,17 @@ Daarbij heb ik ook geleerd dat communicatie verstoort kan worden door ruis. Er z
 
 In mijn persoonlijke Wiki zijn de antwoorden op de vragen te vinden: https://github.com/nfareghi/highfive/wiki/Valerie 
 
-
-# Week 5
-### Ontwerpen
-**Stip aan de horizon 1 #33**
+# Week 5     
+### Ontwerpen    
+**Stip aan de horizon 1 #33**   
 In teamverband hebben we geverifieerd hoe ons concept voldoet aan de zeven abilities van een enchanted object en deden we suggesties hoe het wel mogelijk zou zijn om hoger in de Ladder of enchantment te komen. We hebben de opdracht gezamenlijk uitgevoerd, omdat wij het prettig vinden om te discussiëren over de enchanted objects. We lazen eerst individueel de zeven abilities en bespraken toen na. Isa noteerde onze conclusies op de team Wiki. Ik heb veel geleerd van deze opdracht, omdat ik heb gemerkt dat het concept meer samenhangend en innovatiever wordt. Ook ontdekte ik wat er nog ontbrak in ons concept, waardoor we tot nieuwe ideeën kwamen. Dit vulde de kloven binnen ons concept op. Deze les heeft daarom veel betekend voor het vormen van ons concept. Ook had ik nog geen kennis van ladder van enchanted, waardoor dit voor mij een verrijking van mijn innovatie kennis was. Deze theorie en kennis wil ik toepassen in mijn toekomstige projecten. 
 
-### Prototypen
-**#35 arduino - pc interface #35**
+### Prototypen     
+**#35 arduino - pc interface #35**     
 Deze opdracht was niet van toepassing. Wij doen niks met een interface. Ons product is offline. Wij hebben deze les daarom besteedt aan het aanscherpen van het concept door conclusies uit de laatste test te integreren. 
 
-### Testen
-**#32 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**
+### Testen     
+**#32 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**     
 Deze test hebben we uitgevoerd in week 6. Ik wilde met mijn team onze eerste hypothese testen: 
 
 > “Het keuzeproces voor een film wordt beïnvloed door het gezelschap”. 
@@ -141,8 +139,8 @@ Mijn rol in de test was het verzorgen van PopcornTime, het zoeken van testperson
 
 Het gecontroleerde experiment is uitgevoerd in een rumoerige ruimte op een bank met een tafel. De rumoerige ruimte was achteraf geen goede keuze, omdat het erg afleidend was en wij niet goed konden verstaan wat de testpersoon(en) zeiden, er was sprake van ruis overload. Ook zou ik de onafhankelijke variabele (het gezelschap) volgende keer uit meerdere mensen laten bestaan om te kijken of de keuze dan nog makkelijker wordt. Onze conclusie wijst namelijk nu uit dat door middel van Theory of Mind er samen een keuze gemaakt wordt. Omdat beide personen zich proberen in te leven in elkaar. 
 
-### Analyseren
-**#29 Theory of Mind & Sociale Intelligentie**   
+### Analyseren    
+**#29 Theory of Mind & Sociale Intelligentie**      
 Tijdens de analyse les hebben we kennisgenomen van de Theory of Mind. We hebben zelf een test uitgevoerd over sociale intelligentie, waarbij we de uitdrukking van de persoon moesten aangeven aan de hand van ooguitdrukkingen. Het was een lange test van 40 gezichtsuitdrukkingen. Je kon in totaal 40 punten scoren, ik scoorde uiteindelijk 29. Ik vond de test lastig, omdat de rest van het gezicht ontbrak. De spanning in het gezicht blijkt namelijk ook veel te zeggen over de emotie en betekenis. Daarom was de test extra lastig, omdat je nu alleen de ogen zag. Vervolgens hebben we een concentratie experiment gedaan, waarbij we in een bepaald tempo zinnen moesten lezen die op hetzelfde stuk geprojecteerd werden. Het blijkt dat je je beter kunt concentreren als je minder oogbewegingen hoeft te maken! Ik heb geleerd dat het daarom beter voor je concentratie is als je om de 10 minuten een stuk leest. Door deze voorbeeld experimenten heb ik de ToM beter leren begrijpen. 
 
 _Aantekeningen Theory of Mind_
@@ -176,14 +174,14 @@ De manier waarop de cognitieve functies zich ontwikkelen op welke leeftijden. Pe
 
 Hoe kun je empathie creëren in automatische interacties: door aspecten van ToM in te stoppen. Robot programmeren menselijk over te komen door aspecten. Mensen motiveren door te vertellen over peergroep, zodat ze erin mee kunnen gaan.
 
-# Week 6
+# Week 6    
 In week 6 hadden we geen les, daarom heb ik met mijn team deze week gebruikt om een tweede test uit te voeren. Mijn rol was om de test voor te bereiden, te faciliteren en conclusies hierover te schrijven. De test bestond uit drie delen; een test zonder impulsen, test met geluid, test met lichttransities. Wij hebben hiervoor gekozen, omdat we op deze manier konden vergelijken welke invloed licht en geluid hebben op de besluitvorming binnen het keuzeproces van een film. Tijdens de test heb ik video opnames gemaakt, om naderhand goede conclusies te kunnen trekken. Deze hebben we verwerkt in de [team labjournal](https://github.com/nfareghi/highfive/wiki/Team-labjournaal).
 
-# Week 7
-**Github in orde maken**
+# Week 7     
+**Github in orde maken**    
 Deze week hadden we ook geen lees meer. Ik ben daarom met mijn team samengekomen om de Github Wiki door te lopen en alles compleet te maken. We hebben alle issues gestructureerd op chronologische volgorde en ingedeeld per week. Daarnaast hebben we aan al onze uitwerkingen van de opdracht de juiste naam van het issue toegevoegd. Op deze manier zal het duidelijker te volgen zijn voor de beoordelaars van onze Github. 
 
-**Expo voorbereiden**
+**Expo voorbereiden**    
 Vervolgens hebben we voorbereidingen getroffen voor de expo. We bespraken hoe we het gaan aanpakken en wat de benodigdheden zijn. Vervolgens heb ik een logo ontworpen (foto) voor ons concept ‘Verlicht’ en samen met Isa een conceptposter gemaakt. 
 
 **LoRa workshop**
@@ -191,8 +189,8 @@ Daarnaast heb ik deze week de LoRa workshop gedaan (woensdag 30 maart). Isa en N
 
 [Foto: werken met LoRa tijdens de workshop](https://www.dropbox.com/s/zl68ueiyn3ia0kb/IMG_20160330_134726.jpg?dl=0)
 
-# Week 8
-**Expo**
+# Week 8   
+**Expo**     
 In week 8 vond de expo plaats. Hier hebben wij ons concept ['Verlicht' gepresenteerd](https://www.dropbox.com/s/ddagr2p9cujl712/IMG_20160405_103256.jpg?dl=0). We hebben ons Arduino [prototype in een doos](https://www.dropbox.com/s/y7ffd9fqyg1fim8/IMG_20160405_103224.jpg?dl=0) geplaatst, zodat de omgeving donker is en de lichttransities beter zichtbaar zijn. Om de context van het product te verduidelijken hebben we dvd’s erbij gelegd en een aantal in de doos gezet. 
 
 De testpersoon moest in de doos kiezen uit het aantal video’s binnen de tijd van de lichttransities. Tijdens de expo hebben we door middel van dit testbaar prototype feedback kunnen verkrijgen op ons product. We spraken mensen aan om ons prototype te testen. Uit de feedback van de testpersonen konden wij concluderen dat de testoptelling nog helemaal geschikt was. Dit kwam omdat de lampjes van de Arduino niet fel genoeg was, en de lichttransitie hierdoor niet optimaal te waarnemen was. Toch hadden de testpersonen wel het idee dat ze door de lichttransities sneller een keuze hebben gemaakt, omdat ze bewust werden van tijd. Ze zagen het als een spel, waardoor ze wilde proberen binnen de tijd te blijven. Hieruit kan ik concluderen dat het product een positief effect heeft op de problematische overgang en het keuzeproces wordt versneld. De volgende keer zou ik ook graag aan meerdere docenten feedback vragen, nu hebben we alleen feedback ontvangen van Raoul. Dit was erg fijne feedback, waardoor ik denk dat er meer kennis te vergaren was. Ook zou ik in het vervolg een product verder willen uitwerken, zodat het echt op een product lijkt en minder op een prototype. 
@@ -200,7 +198,7 @@ De testpersoon moest in de doos kiezen uit het aantal video’s binnen de tijd v
 [Testpersoon test ons prototype](https://www.dropbox.com/s/vm8i4iiwwokqlzt/IMG_20160405_103337.jpg?dl=0)
 
 
-# Reflectie module UbiPsy
+# Reflectie module UbiPsy    
 Op het begin van deze module was de insteek van het combineren van twee totaal verschillende vakken nog heel vaag in mijn ogen. Ik zag het verband niet helemaal tussen Ubicom en Design Psychologie. Dit omdat beide vakken ver uit elkaar liggen en ze beide op andere aspecten focussen. Dit vond ik erg zonde, omdat ik nu het idee heb dat ik beide vakken voor de helft heb geleerd en er meer kennis uit te halen was. 
 
 Ook moest ik op het beging erg wennen aan Github, omdat we nog geen duidelijke paginastructuur hadden en berichten door elkaar gingen posten. Dit hadden we vanaf het begin al per week in moeten delen. Ook ben ik van mening dat Github geen efficiënte blog is om je labjournals en opdrachten in bij te houden, omdat je geen dropdownmenu kunt maken. Dit maakt het onoverzichtelijk en chaotisch werken. Ik heb de meerwaarde van Github nog niet gezien, wellicht is die er zeker!
